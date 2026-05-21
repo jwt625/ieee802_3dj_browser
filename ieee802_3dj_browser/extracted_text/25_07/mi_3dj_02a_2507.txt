@@ -1,0 +1,87 @@
+Evaluation of Rpeak
+
+ Page 1
+
+Evaluation of Rpeak
+
+Xingxing Jiang, Chengcheng Wu, Guangcan Mi
+
+Huawei
+
+ Page 2
+
+Introduction
+
+• Rpeak is introduced to the module output electrical specification of 212G/L AUI C2M, examined at
+ TP4.The lower bound limit is currently set to 0.567, which seems a placeholder.
+• We used the MTF channel provided to 802.3dj to calculate Rpeak as a starting point.
+
+2
+
+ Page 3
+
+Preliminary simulation for Rpeak value
+
+ Rise time Mated test fixtures 4th order TX FFE Av Rpeak calculation filter S parameters Bessel Thomson filter
+ FIR = [0,0,1,0] Tr = 0.004ns 3dB BW = 60GHz
+ Preset 1
+ Ht(f) = exp( 2(π f Tr/1.6832)2)
+
+ MTF Ildd used in the simulation without BT filter with BT filter
+
+ Channel source :
+
+ 3
+
+ Page 4
+
+In mellitz 3dj 03 2505
+
+• The contribution was not about Rpeak, but the Rpeak range considered for the analysis was 0.5 0.57
+• The range is below the current min. Rpeak requirement.
+
+4
+
+ Page 5
+
+Is 0.5 good enough？
+
+• Probably not.
+• Some margin is needed for implementation w/ higher losses, and manufacturing variations.
+
+Minimum IL of these data set <10dB Minimum IL allowed 11dB
+
+ 5
+
+ Page 6
+
+Is 0.5 good enough？
+
+• Probably not.
+• Some margin is needed for implementation w/ higher losses, and manufacturing variations.
+
+ Pmax = 0.222
+ vf = 0.486
+ Rpeak = 0.457
+
+ Channel source :
+
+ 6
+
+ Page 7
+
+Summary
+
+• Current Rpeak min for AUI C2M seems an unreachable target.
+• Further analysis w/ more channel data is needed to arrive at a solid number.
+• Updating the current value of Rpeak min, if we need a place holder for now,
+
+ 0.567 0.456
+
+7
+
+ Page 8
+
+Bring digital to every person, home and
+ organization for a fully connected,
+ intelligent world.Thank you.

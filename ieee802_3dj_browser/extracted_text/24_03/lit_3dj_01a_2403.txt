@@ -1,0 +1,231 @@
+Update to 200Gbps/Lane Electrical Interface Link Simulation
+
+ Page 1
+
+Update to 200Gbps/Lane Electrical Interface
+Link Simulation
+
+Tobey P. R. Li
+
+MediaTek
+
+IEEE P802.3dj Task Force
+
+March 2024
+
+ Page 2
+
+Outline
+
+ Background and Introduction
+ Update to Electrical Interface Link Simulation
+ Further Investigation on CR Host IL Budget
+ Considerations on Reliable MLSE Improvement
+ Summary
+
+ 2
+
+ Page 3
+
+Background and Introduction
+
+• As in motions 3cwdfdj 2401 (Motion 10), TF adopted reference receiver framework of
+ RxFFE + 1 tap DFE along with
+
+ – New MMSE optimization procedure, see healey 3dj 01 2401
+ – COM progress update in lusted 3dj elec 01a 240229
+
+• This presentation updates link performance of 200Gbps/lane electrical interfaces with COM
+ 4.4beta to help progress
+
+ – Channel insertion loss for 200G/lane AUI C2M electrical interface
+ – Further study on CR host IL budget
+ – Incorporation of reliable MLSE improvement
+ – This is NOT a baseline proposal, further parameter adjustment is required with completed COM
+ modeling
+• From COM4.3 to COM 4.4beta
+ – Fix indexing bugs
+ – Refinement of floating FFE location search based on FOM optimization
+
+ 3
+
+ Page 4
+
+Channel Test Cases
+
+CR/KR Channel Source Test Cases C2M Channel Source Test Cases
+
+shanbhag 3dj 01 2305 6 rabinovich 3df 01 2209 3
+
+kocsis 3dj 02 2305 5 rabinovich 3df 02 2209 3
+
+lim 3dj 03 230629 1 rabinovich 3dj 02 230116 1
+
+lim 3dj 04 230629 1 rabinovich 3dj 03 230116 1
+
+lim 3dj 07 2309 1 shanbhag 3dj 03 2305 6
+
+akinwale 3dj 02 2311 4 akinwale 3dj 02 2307 28
+
+weaver 3dj 02 2311 12 akinwale 3dj 03 2307 27
+
+mellitz 3dj 02 elec 230504 27 akinwale 3dj 04 2307 28
+
+weaver 3dj 02 2305 36 lim 3dj 01 230629 1
+
+shanbhag 3dj 02 2305 4 lim 3dj 02 230629 1
+
+weaver 3dj elec 01 230622 4 weaver 3dj elec 02 230831 32
+
+akinwale 3dj 01 2310 7 lim 3dj 06 2309 1
+
+Total 108 gore 3dj elec 02 231026 18
+
+ karati 3dj elec 02 240111 60
+
+ Total 210 4
+
+ Page 5
+
+Package Test Cases
+
+ z p select [1 2] z p select [1 2 3 4]
+ .START PKG LowR CLASSA .START PKG HiR CLASSB
+ Table 93A–3 parameters Table 93A–3 parameters
+ Parameter Setting Parameter Setting
+package tl gamma0 a1 a2 [ 0.0005 0.00089 0.0002 ] package tl gamma0 a1 a2 [ 0.0005 0.00065 0.000293 ]
+ package tl tau 0.006141 package tl tau 0.006141
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] package Z c [87.5 87.5 ; 95 95 ; 100 100; 78 78]
+ R d [ 50 50 ] R d [ 50 50 ]
+ z p (TX) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] z p (TX) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ]
+ z p (NEXT) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] z p (NEXT) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ]
+ z p (FEXT) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] z p (FEXT) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ]
+ z p (RX) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] z p (RX) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ]
+ C p [0.4e 4 0.4e 4] C p [0.4e 4 0.4e 4]
+ A v [ 0.413 0.413 0.413 0.413] A v [ 0.413 0.413 0.413 0.413]
+ A fe [ 0.413 0.413 0.413 0.413] A fe [ 0.413 0.413 0.413 0.413]
+ A ne [ 0.600 0.600 0.600 0.600] A ne [ 0.600 0.600 0.600 0.600]
+ .END .END
+
+ .START PKG Module
+ Table 93A–3 parameters • CR & KR simulation Parameter Setting
+package tl gamma0 a1 a2 [ 0.0005 0.00089 0.0002 ] – TX & RX: PKG A/PKG B
+ package tl tau 0.006141
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] • C2M simulation R d [ 50 50 ]
+ z p (TX) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ]
+ – TX: PKG A/PKG B z p (NEXT) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ]
+ z p (FEXT) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] – RX: Module PKG
+ z p (RX) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ]
+ C p [0.4e 4 0.4e 4] 5
+ .END
+
+ Page 6
+
+Initial Look at Electrical Link Performance
+
+• Reference parameters highlight
+
+ – EQ parameter is NOT a baseline proposal, further adjustment is required with the completed COM
+ modeling
+
+ – See Appendix for detail COM setting
+
+ C2M CR & KR
+ DER 0 2.00E 05 2.00E 04
+ N b 1 1
+ b max (1) 0.75 0.75
+ ffe pre tap len 5 5
+ ffe post tap len 10 10
+ N bg 1 1
+ N bf 4 4
+ N f 60 60
+ eta 0 1.25E 08 6.00E 09
+ MLSE 0 0
+• Additional EQ capability required to provide 1dB COM margin in handling highly reflective channels
+• 5 6dB link budget difference between CR/KR & C2M under the same EQ complexity
+ 6
+
+ Page 7
+
+Further Investigation on CR Host IL Budget
+
+• Adopted CR host loss budget
+
+ – See motions 3cwdfdj 2311 (Motion 11)
+
+ Host Architecture PKG + Host PCB IL
+
+ Host Low (HL) 6.5 dB
+
+ Host Nominal (HN) 11.5 dB
+
+ Host High (HH) 16.5 dB
+
+• COM obviously splits into groups with host loss categories
+
+ – Anticipation of very different requirements on reference parameters or spec values
+
+• COM analysis and compliance validation shall be done for a subset of cases to enable
+ flexible host architecture
+
+ 7
+
+ Page 8
+
+MLSE in COM: Test Results based on U0
+
+• Adopted MLSE Equation U1.c in shakiba 3dj 01b 2401
+ slide 11 is WIP in COM
+
+• Key debates on reliable MLSE improvement
+
+ – Theoretic vs implementation gap
+
+ – No implementation penalty to RxFFE in COM
+
+ – MLSE gain is much less for reflection or crosstalk
+ dominated channels
+
+• Considerations of MLSE implementation penalty
+
+ – Higher implementation penalty with increasing
+ insertion loss is observed in real world conditions
+
+ – Don’t suggest using a constant MLSE gain or penalty for
+ all channels
+
+ 8
+
+ Page 9
+
+Summary
+
+• This presentation provided the initial look of link performance for 200G/lane electrical
+ interfaces with the latest COM update
+
+ – Further adjustment to reference parameters is required with the completed COM modeling and
+ the incorporation of MLSE
+
+• IL target for AUI C2M is expected to be 5dB less than CR & KR due to COM penalties
+ associated with higher DER0 and eta 0
+
+• Careful development of compliance definition is required for flexible link configurations
+
+ – Further works on COM analysis and compliance validation to be completed
+
+ 9
+
+ Page 10
+
+Appendix
+
+ Page 11
+
+COM Configuration
+
+ 11
+
+ Page 12
+
+Thank you
+Questions and Discussions

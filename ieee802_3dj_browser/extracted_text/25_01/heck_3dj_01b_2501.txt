@@ -1,0 +1,210 @@
+AUI C2C TBD Removal
+
+ Page 1
+
+AUI C2C TBD
+Removal
+Comments 548 551, 554 556
+
+H. Heck, TE Connectivity
+2025.01.21
+
+EVERY CONNECTION COUNTS
+
+ Page 2
+
+Supporters
+
+Mike Dudek, Marvell
+
+ © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 3
+
+Objective
+
+Provide proposed value for all Annex 176C TBDs in D1.3.
+
+ C SC Topic Location
+ 548 176C.4.3 TX SCMR Table 176C 1
+ 549 176C.4.3 TX RLcc Table 176C 1
+ 550 176C.4.3.4 TX SNRISI Text
+ 551 176C.4.3.5 TX ERL: N Table 176C 2
+ 554,555 176C.5.2 Channel ILdd Table 176C 5 & text
+ 556 176C.5.3 Channel ERL Table 176C 5 & text
+
+ © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 4
+
+176C.4.3
+ C 548
+SCMR
+
+Comment: Minimum signal to AC common mode noise ratio (SCMR) is TBD in D1.3.
+
+Proposal: Change TBD to 15 dB, consistent with KR (Table 178 6)
+
+ … …
+ … …
+
+ 15
+
+4 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 5
+
+176C.4.3
+ C 549
+TX RLcc
+
+Comment: Minimum common mode to common mode return loss (RLcc) is TBD in D1.3.
+
+Proposal: Change TBD to 3.25 dB, consistent with KR (Table 178 6)
+
+ … …
+ … …
+
+ 3.25
+
+5 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 6
+
+176C.4.3.4
+ C 550
+TX SNRISI
+
+• Comment: The method specified for signal to residual intersymbol interference ratio (SNR ISI) is defined in 179.9.4.3 with
+ exceptions TBD.
+
+• Proposal: Remove “with exceptions TBD” and remove editor’s note.
+
+ D1.3
+ Proposal
+
+ 176C.4.3.4 Signal to residual intersymbol interference ratio
+ Signal to residual intersymbol interference ratio, SNRISI, is defined by the method
+ specified in 179.9.4.3.
+ Signal to residual intersymbol interference ratio shall meet the specification for SNRISI
+ (min) in Table 176C 1.
+
+6 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 7
+
+176C.4.3.5
+ C 551TX/RX ERL Reflection Signal Length (N)
+
+• Comment: The length of the reflection signal, N, for ERL calculation is TBD.
+
+• Proposal: Change TBD to 400 UI, consistent with KR (Table 178 8). This is consistent with prior standards (.cd, .ck)
+ wherein the values for KR and C2C identical. The proposed value scales to account for the reduction in unit interval.
+
+ Clause Interface N Reference
+ 137 50G/lane KR 100 Table 137 5 400
+ 163 100G/lane KR 200 Table 163 7
+ 120F 100G/lane C2C 200 Table 120F 2
+ 178 200G/lane KR 400 Table 178 7
+
+7 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 8
+
+176C.5.2
+ C 554, 555Channel ILdd D1.3
+
+Comments:
+• Channel Ildd is TBD in Table 176C 5 and in
+ 176C.5.2.
+• 176C.5.2 also has a TBD frequency mask equation
+ and plot.
+
+Proposal:
+• Set recommended channel insertion loss = 32 dB in
+ Table 176 5 and in 176C.5.2.
+
+ • Based on slide 7 of heck 3dj 01a 2407.
+
+ • Comment 254 proposes the same value.
+• Remove equation (176C 4) and Figure 176C 6.
+
+ • Consistent with 178.10.3.
+
+ • Comment 449 also proposes to delete the equation
+ and figure.
+
+8 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 9
+
+176C.5.2
+ C 554, 555Channel ILdd
+
+ For reference, the changes made to
+ channel Ildd in D1.3, 178.10.3 are
+ shown to the right.
+
+9 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 10
+
+176C.5.2
+ C 554, 555Channel ILdd
+
+ Proposed
+
+ 176C.5.2 Channel insertion loss (recommended)
+
+ The recommended channel insertion loss, Ildd, is 32 dB at 53.125 GHz.
+
+ heck 3dj 01a 2407, slide 7
+
+10 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 11
+
+176C.4.4.4.3
+ C 553Ildd for Rx ITT
+
+If we adopt max IL recommendation of 32 dB for
+C2C
+• we can calculate the Test 2 IL targets as an 8
+ dB delta from the KR/CR max of 40dB.  = 8 dB
+ • Class A: 25.5 (min) 26.5 (max)
+
+ • Class B: 22 (min) 23 (max)
+
+• we can calculate the Test 1 IL based on a 16 dB
+ minimum loss (see previous slide), as a 16 dB
+ delta (for the min case relative to max case)
+
+ • Class A: 9.5 (min) 10.5 (max)
+
+ • Class B: 9.5 (min) 10.5 (max)
+
+11 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 12
+
+176C.5.3
+ C 556Channel ERL
+
+• Comment: In D1.3, 176C.5.3 lists the channel ERL as
+ TBD, while Table 176C 5 specifies a value of 9.7 dB
+ (minimum), which was the value adopted in the
+ resolution of comment 66 against D1.2.
+
+• Proposal: Set the minimum ERL in 176C.5.3 to a
+ value of 9.7 dB, consistent with Table 176C 5 per
+ comment 66 against D1.2.
+
+ 9.7
+
+12 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.
+
+ Page 13
+
+Thank you
+
+13 © 2024 TE Connectivity. Confidential & Proprietary. Do not reproduce or distribute externally including non authorized representatives and distributors. Create a sustainable future by limiting print copies, and recycling paper.

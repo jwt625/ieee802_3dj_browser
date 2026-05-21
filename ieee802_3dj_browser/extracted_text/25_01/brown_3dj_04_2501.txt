@@ -1,0 +1,120 @@
+PHY transmitter block error ratio
+
+ Page 1
+
+PHY transmitter block error
+ ratio
+ Draft 1.3 comment 8
+
+ Matt Brown, Alphawave Semi
+
+January 2025 IEEE 802.3dj Task Force 1
+
+ Page 2
+
+Supporters
+
+January 2025 IEEE 802.3dj Task Force 2
+
+ Page 3
+
+Introduction
+
+ In Draft 1.3, test methods and limits are provided to measure and constrain the •
+ block error ratio for a PHY receiver.
+ This method takes into account errors that might be added by the PHY •
+ transmitter at the other end of a link.
+ An analogous method is not provided to test and constrain a PHY transmitter. •
+ This contribution proposes a methodology and constraints for a PHY •
+ transmitter
+ Addresses Draft 1.3 comment 8. •
+
+January 2025 IEEE 802.3dj Task Force 3
+
+ Page 4
+
+Comment
+
+The transmit path on an PHY has errors due to the AUIs
+as follows:
+
+For electrical PHYs a single C2C AUI is permitted up to
+0.08E 4.
+
+For optical PHYs a combination of C2C and C2M AUI is
+permitted up to 0.32E 4 combined.
+
+There are no normative specifications to mandate this nor
+a related test method.
+
+ January 2025 IEEE 802.3dj Task Force 4
+
+ Page 5
+
+Test for PHY Rx
+
+174A.7 provides a test methodology to constrain the
+error contributions from a PHY receiver.
+
+A similar approach can be adopted for measuring
+and constraining the error ratio at the PHY
+transmitter.
+
+ This is specifically for the PHY receive
+ path
+
+ January 2025 IEEE 802.3dj Task Force 5
+
+ Page 6
+
+Proposed updates to Annex 174A
+
+ The figure to the left may be added to represent the test configuration for
+ a PHY transmitter. The method below can be added for measurement of A test for a PHY transmitter can be defined largely block error ratio for a PHY transmitter.
+ based upon the test for the PHY receiver.
+ 174A.7.1.5 PCS block error ratio test method for PHY transmitter
+
+ The following method is used to calculate the block error ratio for a PHY
+ transmitter using FEC bin counters provided in the PCS. PHY transmitter under test Test sink
+
+ a) Measure the error histogram Hm(k) using the method defined in 174A.7.1.3.
+ b) Calculate the histogram Ha(k) for the added BER using Equation (174A–3) function function with BER = BERadded. function xAUI n function function function function xAUI n 2 g) Assign the result of Equation (174A–5) and Equation (174A–6) to Hm(k)
+ or+or+ Benign channel PMA transmit receive substituting Hm(k) for Hx(k) and Ha(k) for Hy(k). receive receive transmit receive (conditional) h) The measured block error ratio is equal to Hm(16). transmit PMA PMA (conditional) 2 FEC FEC
+ 3x PCS PMD PMD PMA PCS Inner Inner The measured block error ratio is expected be less than 1.45 × 10–11.
+
+Scrambled idle pattern Histogram and block
+ error ratio calculation
+
+ Figure 174A x—Test configuration for a PHY transmitter
+
+ January 2025 IEEE 802.3dj Task Force 6
+
+ Page 7
+
+Proposed updates to PMD clauses
+
+ Change 178.2 and 179.2 as follows:
+
+ 178.2 Error ratio allocation
+ …
+ A PHY receiver is expected to meet the block error ratio specifications in 174A.7, measured at the PCS,
+ with BERadded equal to 8 × 10−6.
+ A PHY transmitter is expected to meet the block error ratio specifications in 174A.7, measured at the PCS,
+ with BERadded equal to 2.84 × 10−4.
+
+ Change 180.2, 181.2, 182.2, 183.2, and 185.2 as follows:
+
+ 180.2 Error ratio allocation
+ …
+ A PHY receiver is expected to meet the block error ratio specifications in 174A.7, measured at the PCS,
+ with BERadded equal to 3.2 × 10–5.
+ A PHY transmitter is expected to meet the block error ratio specifications in 174A.7, measured at the PCS,
+ with BERadded equal to 2.6× 10–4.
+
+January 2025 IEEE 802.3dj Task Force 7
+
+ Page 8
+
+Thanks
+
+January 2025 IEEE 802.3dj Task Force 8

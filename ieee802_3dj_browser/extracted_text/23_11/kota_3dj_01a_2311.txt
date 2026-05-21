@@ -1,0 +1,468 @@
+O band Optical Specifications for 800GBASE LR1
+
+ Page 1
+
+O band Optical Specifications for
+ 800GBASE LR1
+
+ Kishore Kota, Lenin Patra – Marvell
+
+ P802.3dj Plenary Meeting, Oahu, USA, November 2023
+
+ IEEE P802.3dj Task Force, Nov 2023 1
+
+ Page 2
+
+Supporters
+
+• Or Vidal – Alphawave
+• Ernest Muhigana Lumentum
+
+ IEEE P802.3dj Task Force, Nov 2023 2
+
+ Page 3
+
+Type 2 Type 3
+This proposal MAC/RS MAC/RS
+
+ 800GMII 800GMII
+
+ MII Extender 800GBASE R DTE XS
+• Provides optical specifications for an 800GMII PMA
+ 800GBASE LR1 PHY to support 10km 800GBASE R PCS 800GAUI
+ objective using single wavelength PMA PMA
+
+ 800GAUI coherent modulation in the O band 800GBASE R PHY XS
+ PMA 800GMII• Topics covered in this presentation
+ FEC Adaptation
+ • Channel Specifications 800GBASE R PCS
+ PMA
+ • TX Laser Specifications FEC Adaptation
+ PMD
+ • RX Optical Specifications PMA
+ • TX Optical Specifications MDI PMD
+
+ MDI
+
+ This
+ Proposal
+
+ IEEE P802.3dj Task Force, Nov 2023 3
+
+ Page 4
+
+O band considerations
+
+• DSP design can benefit from lower chromatic dispersion in O band
+ • Enables low latency, low power, time domain implementations
+ • C band would require frequency domain implementations to achieve low power. This
+ negates some of the low latency benefits.
+ • Future increases in symbol rates will make this comparison worse for C band.
+ • Fiber loss in C band can be lower. However, this does not provide enough relaxation
+ if end users care about the overall channel loss.
+• O band can leverage lasers developed for IMDD
+
+ O band is the better choice for 800GBASE LR1 from viewpoints
+ of low power, low latency and future backwards compatibility
+
+ IEEE P802.3dj Task Force, Nov 2023 4
+
+ Page 5
+
+PMD Baseline Requirements
+
+• Support single wavelength 800G coherent line interface
+• Support FLR targets when processed according to the adopted logic
+ baseline (kota 3dj 01a 2307) consistent with adopted DER0 target
+ for AUIs within a PHY
+• Support requirements which are unique to single wavelength
+ coherent interfaces (such as burst error tolerance, unequal bit error
+ rates, laser phase noise tolerance, ability to recover carrier offset etc.)
+
+ IEEE P802.3dj Task Force, Nov 2023 5
+
+ Page 6
+
+BER Requirements
+
+• FLR target for complete PHY
+ interface including the electrical
+ interfaces for 64 octet frames with
+ min IPG: 6.2×10 11
+ • DER0 of 2.67×10 5 (BER= 4×10 5 with
+ precoding ON) was previously
+ adopted as total allocation for AUIs
+ within a PHY for 200G/lane electrical
+ interfaces
+ • Therefore, BER target for the
+ FEC/PMA/PMD sublayers after
+ decoding the adopted BCH inner code
+ is 2×10 4
+ • BER target at the input of the BCH
+ inner code is 1×10 2
+
+ IEEE P802.3dj Task Force, Nov 2023 6
+
+ Page 7
+
+Fiber Optic Cabling (Channel) Characteristics
+
+Description 800GBASE LR1 Unit Based on prior clauses (100GBASE LR4,
+ 25GBASE LR, 50GBASE LR, 200GBASE LR4) for
+Operating Distance (max) 10 km
+ 10km objective
+Channel Insertion Loss (max) 6.3 dB
+
+Channel Insertion Loss (min) 0 dB
+Positive Dispersion (max) 10 ps/nm Based on a center frequency of 1311nm and
+ ITU T G.652D limits
+Negative Dispersion (min) 12 ps/nm
+
+DGD (max) 5 ps
+
+Optical Return Loss (min) 22 dB 200GBASE LR4 (Clause 122) uses 8ps.
+ However, 400G LR4 10 MSA uses 5ps
+
+ IEEE P802.3dj Task Force, Nov 2023 7
+
+ Page 8
+
+Specification Methodology
+ Min TX output power of an
+ Min TX output imperfect transmitter
+ power of a perfect
+ transmitter
+
+ (6.3db)
+ Loss
+ Link
+ Stressed RX sensitivity
+
+ Min RX sensitivity with ideal TX
+
+ IEEE P802.3dj Task Force, Nov 2023 8
+
+ Page 9
+
+Possible setup to measure TX Q metric
+
+ Define minimum requirements of Define bandwidth of filter
+ coherent receiver Define sampling requirements
+ Define number of taps of equalizer
+ Define min timing recovery bandwidth
+ Define min carrier recovery bandwidth
+ Sampler
+ Calibrated
+ DUT and Coherent
+ 800LR TX Offline Signal RX
+ Processing
+ Second option for transmitter
+ ASE OSA implementation penalty
+Define test channel LO Laser estimation is to use an ASE
+ requirements source and measure BER
+ directly
+ Reference Receiver Define minimum requirements of
+ laser
+
+ IEEE P802.3dj Task Force, Nov 2023 9
+
+ Page 10
+
+1311nm to match nominal frequency of multiple prior
+ clauses (e.g. 200GBASE LR4) near the center of the zero 
+ dispersion window
+ Transmit Characteristics
+
+Description 800GBASE LR1 Unit Laser absolute accuracy of ±10GHz to
+ enable use of low cost lasers (for e.g., DFB
+Signaling rate 123.6364±50ppm GHz lasers with TEC in non hermetically sealed
+ packaging). Propose that modulesModulation Format DP QAM16
+ independently adjust laser frequency at link
+Operating Frequency (absolute accuracy) 228833±10 GHz startup and stop the adjustments once the
+ frequencies are accurate within a dead zone
+Laser Frequency EOL drift relative to BOL (max) to specified accuracy relative to far end
+Laser Relative Frequency tracking accuracy ±0.5 GHz transmit laser
+(max)
+
+Laser linewidth (max) 1 MHz
+ Laser frequency drift limit of ±5GHz at
+Rate of laser frequency change (max) (100ns 1 THz/s end of life (EOL) relative to beginning of 
+averaging) life (BOL) frequency
+ Modules which share laser between TX
+Side mode suppression ratio (SMSR) (min) 30 dB and RX will need to adjust the laser if the
+Laser RIN (max) 145 dBc/Hz relative frequency drifts beyond a dead
+ zone. An example algorithm to be
+ provided in future contribution.
+
+ IEEE P802.3dj Task Force, Nov 2023 10
+
+ Page 11
+
+Receive Characteristics
+
+Description 800GBASE LR1 Unit
+
+Signaling rate 123.6364±50ppm GHz
+
+Modulation Format DP QAM16
+
+Operating Frequency (absolute 228833±10 GHz
+ Module may adjust transmit laser frequency
+accuracy)
+ during linkup and as needed during lifetime of
+LO frequency offset after linkup (max) ±0.5 GHz the link to reduce the relative LO frequency
+ offset to below a dead zone.
+
+ IEEE P802.3dj Task Force, Nov 2023 11
+
+ Page 12
+
+Laser Frequency Accuracy
+
+ Option A: ±3GHz each laser
+
+ • Requires etalon or wave locker in laser which adds cost
+ • Simplifies design of DSP and modules
+
+ Option B: ±10GHz at startup
+
+ • Enables use of lasers without wave locker
+ • DFB laser with TEC in a non hermetically sealed package for lowest cost
+ • Propose that modules independently adjust laser frequency at startup and stop once the
+ frequencies are accurate within a dead zone to achieve a target relative accuracy.
+ Further adjustments during life of the link may be needed to accommodate laser
+ frequency drift. This allows designers the flexibility to have either separate lasers for TX
+ and RX or share a single laser.
+
+ IEEE P802.3dj Task Force, Nov 2023 12
+
+ Page 13
+
+Receive Characteristics (contd)
+
+ Defining minimum receive optical power per
+ lane (XI/XQ/YI/YQ). This power can beDescription 800GBASE LR1 Unit
+ calculated by measuring the total receive
+Damage Threshold input power TBD dBm
+ power and measuring TX power imbalances
+Total average receive power (max) 6.7 dBm using an OMA or a receiver
+Receiver reflectance (max) TBD ( 26?) dB
+
+Receiver sensitivity (min)
+
+for TXQ<1.4dB 18 dBm
+
+for 1.4dB<TXQ<3.4dB 19.4 + TXQ dBm Minimum receive power per lane is defined
+ based on the transmitter Q penalty metric.Stressed receiver sensitivity, each lane 16 dBm
+ Transmitter Q penalty is the penalty (in dB)(min)
+ incurred by a transmitter at a reference
+Dispersion tolerance (min) 15 ps/nm receiver (TBD)
+SOP rate of change tolerance (min) 5 krad/s
+
+ IEEE P802.3dj Task Force, Nov 2023 13
+
+ Page 14
+
+Proposal for State of Polarization (SOP) tracking
+
+• 400ZR specification for receiver SOP tracking is 50krad/s.
+• Unfortunately, the data on polarization changes is sparse
+• Most data points to slow changes in SOP. The few extremely fast transients significantly
+ exceed 50krad/s
+• Our experience is that 50krad/s requires loops to run fast and contributes non negligible
+ power to the overall DSP
+• A factor of 10 reduction to 5krad/s would help to slow these loops and reduce power.
+ The data suggests there would not be a significant increase in outages from this
+ reduction in tracking speed.
+
+ Proposing a value of 5krad/s for SOP tracking
+
+ IEEE P802.3dj Task Force, Nov 2023 14
+
+ Page 15
+
+Transmit Characteristics (contd)
+
+Description 800GBASE LR1 Unit Defining minimum transmit optical power per
+ lane (XI/XQ/YI/YQ). This power can beTotal average launch power (max) 6.7 dBm
+ calculated by measuring the total power and
+Average launch power, each lane (max) 12.7 dBm
+ measuring lane power imbalances using an
+Average launch power, each lane (min) OMA or a receiver
+for TXQ<1.4dB 17.7 dBm
+
+for 1.4dB<TXQ<3.4dB 19.1 + TXQ dBm
+
+Difference in average launch power TBD dB
+between lanes (max)
+ Following IMDD/PAM4 methodology. Defining
+Transmit Q penalty (max) 3.4 dB
+ a TXQ metric for a transmitter. Minimum
+Transmit in band OSNR (min) 35 dB transmit power of a lane is a function of the
+ TXQ for that laneAverage launch power of OFF TBD ( 16?) dBm
+transmitter (max)
+
+Optical return loss tolerance TBD (15.6?) dB
+
+Transmitter reflectance TBD ( 26?) dB
+
+ IEEE P802.3dj Task Force, Nov 2023 15
+
+ Page 16
+
+TX and RX optical signal powers
+
+ • Example 1: TX with perfect
+ equalization and bandwidth
+ (TXQ=0dB)
+ • TX power (min): 11.7dBm
+ • RX power (min): 18dBm
+ • Example 2: TX with imperfect
+ equalization/bandwidth (TXQ=3.4dB)
+ • TX power (min): 9.7dBm
+ • RX power (min): 16dBm
+ • Example 3: TX with imperfect
+ equalization/bandwidth (TXQ=3.4dB)
+ and 3dB X Y power imbalance
+ • TX power (min): 7.9dBm
+ • RX power (min): 14.2dBm
+
+ IEEE P802.3dj Task Force, Nov 2023 16
+
+ Page 17
+
+Transmit Characteristics (impairments)
+
+Description 800GBASE LR1 Unit
+
+TX random jitter (max) assuming 3MHz 0.015 UIrms
+high pass filter
+
+TX bounded jitter (max) assuming 0.03 UIpp
+3MHz high pass filter
+ Relaxed X Y skew to reduce module calibrationI Q phase error (max) ±5 deg
+ requirements
+X Y Skew (max) 5 ps
+
+I Q Skew (max) 0.75 ps
+ Same specification as 400GBASE ZR. Increase in
+DC I Q offset (max) 26 dB symbol rate implies a relaxation in the
+ specification. This assumes receive sideI Q power imbalance (max) 1 dB
+ compensation§
+X Y power imbalance (max) 1.5 dB
+
+ § C. R. S. Fludger and T. Kupfer, "Transmitter Impairment Mitigation and Monitoring for High Baud Rate, High Order Modulation
+ Systems," ECOC 2016; 42nd European Conference on Optical Communication, Dusseldorf, Germany, 2016, pp. 1 3.
+
+ IEEE P802.3dj Task Force, Nov 2023 17
+
+ Page 18
+
+Summary
+
+• Proposing O band for 800GBASE LR1
+• Specification methodology follows PAM4 through the use of a
+ transmit Q metric (TXQ)
+• Proposed starting point of specifications to be further refined
+
+ IEEE P802.3dj Task Force, Nov 2023 18
+
+ Page 19
+
+Thank you!
+
+ IEEE P802.3dj Task Force, Nov 2023 19
+
+ Page 20
+
+Backup
+
+ IEEE P802.3dj Task Force, Nov 2023 20
+
+ Page 21
+
+SOP tracking spec for 800LR
+
+• 800ZR spec is 50krad/s derived from 400ZR specification
+• 800LR DSP can benefit from a lower spec. For e.g., slower tracking
+ requirements can save power from adaptive loops which do not need
+ to run at full speed
+• How much polarization tracking is “enough”?
+ • Polarization changes are the result of stress on fiber or vibrations from normal
+ events (for e.g., fans or temperature changes) or infrequent events (e.g., a
+ person or a tool striking the fiber during maintenance).
+ • Ideally, this data should be derived from datacenter deployments over
+ sufficient time to estimate polarization rotation speeds and calculate outage
+ probabilities
+ • Some previously published measurements on following slides
+
+ IEEE P802.3dj Task Force, Nov 2023 21
+
+ Page 22
+
+Measurements on an 1800km terrestrial link
+
+ L. E. Nelson, M. Birk, S. L. Woodward and P. Magill, "Field measurements of polarization transients on a long 
+ haul terrestrial link," IEEE Photonic Society 24th Annual Meeting, Arlington, VA, USA, 2011, pp. 833 834, doi:
+ 10.1109/PHO.2011.6110816.
+
+• Recorded 515 transients over 79 days on an 1800km link in the AT&T network
+• Some transients recorded with 5kHz sampling; others recorded at 50kHz
+• 1 transient measured at 50kHz sampling exceeded the measurement limit of 78krad/s
+• 3 additional transients measured at 5kHz sampling exceeded measurement limit of 7.8krad/s
+• 8 of the remaining 511 transients were between 175rad/s – 790rad/s
+• Rest of the transients were under 175rad/s
+
+ IEEE P802.3dj Task Force, Nov 2023 22
+
+ Page 23
+
+Measurements in a datacenter
+
+ A. Nespola et al., "Proof of Concept of Polarization Multiplexed
+ PAM Using a Compact Si Ph Device," in IEEE Photonics
+ Technology Letters, vol. 31, no. 1, pp. 62 65, 1 Jan.1, 2019, doi:
+ 10.1109/LPT.2018.2882888.
+
+ • Measurements made on installed cable in a datacenter of length 1280m
+ by looping back signal over 10 fibers in the cable and SOP monitored over
+ 48hrs
+ • A couple of transient events were detected corresponding to a peak of
+ 110rad/s and the timing matched a manual maintenance procedure when
+ the fiber was hit by a tool
+
+ IEEE P802.3dj Task Force, Nov 2023 23
+
+ Page 24
+
+C. Doerr et. al. “Proposal for 800G LR4 Optical PMD Based on DP PAM4”, P802.3df contribution,
+https://www.ieee802.org/3/df/public/22 0609/doerr 3df 01a 220609.pdf
+
+Arguing for a 200rad/s for 800G 10km application
+
+ IEEE P802.3dj Task Force, Nov 2023 24
+
+ Page 25
+
+Other References
+
+• 40km fiber along a train route
+ • Peter Barcik and Petr Munster, "Measurement of slow and fast polarization transients on a fiber optic testbed," Opt.
+ Express 28, 15250 15257 (2020)
+ • Largest SOP transients (upto 3.6krad/s) recorded when the trains passed bridges where the buried cable was routed in a tray
+ on the bridge
+• Controlled test with a hammer
+ • J. E. Simsarian and P. J. Winzer, "Shake before break: Per span fiber sensing with in line polarization monitoring," 2017
+ Optical Fiber Communications Conference and Exhibition (OFC), Los Angeles, CA, USA, 2017, pp. 1 3.
+ • Test used a robotic hammer to strike an optical fiber
+ • Measured transients less than 4krad/s
+• Measurement of fast changes in DCF spools
+ • P. M. Krummirich and K. Kotten, "Extremely fast (microsecond timescale) polarization changes in high speed long haul WDM
+ transmission systems," Optical Fiber Communication Conference, 2004. OFC 2004, Los Angeles, CA, USA, 2004, pp. 3 pp.
+ vol.2 .
+ • This paper examined effects of mechanical disturbances such as dropping spools of fiber on table, hitting the cage with the
+ fiber spool or hitting the fiber with various mechanical tools
+ • Spools of standard mode fiber showed polarization changes on the order of 6krad/s
+ • Spools of DCF showed polarizations changes as high as 280krad/s!
+
+ IEEE P802.3dj Task Force, Nov 2023 25

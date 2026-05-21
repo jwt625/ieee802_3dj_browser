@@ -1,0 +1,207 @@
+Additional optical specifications for 800GBASE LR1 PMD
+
+ Page 1
+
+Additional optical specifications
+ for 800GBASE LR1 PMD
+
+ Kishore Kota – Marvell
+
+ P802.3dj Plenary Meeting, Montreal, Canada, July 2024
+
+ IEEE P802.3dj Task Force, Jul 2024 1
+
+ Page 2
+
+Agenda
+
+• TQM based TX and RX Specifications
+
+ IEEE P802.3dj Task Force, Jul 2024 2
+
+ Page 3
+
+Current baseline for 800GBASE LR1
+
+ • Coherent specifications to date have been
+ targeted at DWDM applications and the same
+Description Value Unit methodology has been carried over to Clause
+ 185
+ • However, 800GBASE LR1 is a point to point Transmitter Specifications
+ technology and does not have the same
+ constraints as DWDM.Average channel output power (min) TBD dBm
+ • There is significant opportunity for a different
+I Q amplitude imbalance (mean) 1 dB specification style which is borrowed from IMDD
+ which can simplify at scale manufacture of
+ coherent modules
+Power difference between X and Y 1.5 dB
+ Problem 1: Specification of a min TX powerpolarizations (max) •
+ and RX sensitivity which is independent of
+Transmit Quality Metric TBD TBD TQM results in an overspecification and takes
+ SNR margin from the module manufacturers
+ Receiver Specifcations • Problem 2: I Q imbalance of 1dB is very tight
+ and requires calibration to maintain it over
+ life and voltage and temperature changesAverage receive power (min) TBD dBm
+
+ IEEE P802.3dj Task Force, Jul 2024 3
+
+ Page 4
+
+Two keys to the alternative methodology
+
+• TX and RX power specifications • Specify the minimum per lane TX
+ which are a function of TQM power instead of minimum total TX
+ • TQM represents the sensitivity impact power
+ (in dB) of a given transmitter • Coherent transmitters have 4 lanes
+ • Similar to the SECQ/TECQ/TDECQ which will not match because of
+ methodology, the TX and RX powers manufacturing variability
+ and sensitivities should be tied to • A tight I Q imbalance specification
+ TQM forces reduction in power of other
+ • This ensures module manufacturers lanes to match the worst lane
+ have the flexibility to make the • In a point to point link this represents
+ necessary design tradeoffs to improve a net loss in link budget
+ the ability to scale the manufacture
+ of coherent modules
+
+ IEEE P802.3dj Task Force, Jul 2024 4
+
+ Page 5
+
+TQM based Methodology
+ Min TX output power of an
+ Min TX output imperfect transmitter
+ power of a perfect
+ transmitter
+
+ (6.3db)
+ Loss
+ Link
+ Stressed RX sensitivity
+
+ Min RX sensitivity with ideal TX
+
+ IEEE P802.3dj Task Force, Jul 2024 5
+
+ Page 6
+
+RX Specs using alternate methodology
+
+Description 800GBASE LR1 Unit
+
+Receiver sensitivity (min)
+
+for TXQ<1.4dB 18 dBm
+
+for 1.4dB<TXQ<3.4dB 19.4 + TXQ dBm
+
+Stressed receiver sensitivity (min) 16 dBm
+ Minimum receive power per lane is defined
+ based on the transmitter Q penalty metric.
+ Transmitter Q penalty is the penalty (in dB)
+ incurred by a transmitter at a reference
+ receiver (TBD)
+
+ IEEE P802.3dj Task Force, Jul 2024 6
+
+ Page 7
+
+Transmit Characteristics (contd)
+
+Description 800GBASE LR1 Unit Defining minimum transmit optical power per
+ lane (XI/XQ/YI/YQ). This power can beAverage launch power, each lane (max) 12.7 dBm
+ calculated by measuring the total power and
+Average launch power, each lane (min)
+ measuring lane power imbalances using an
+for TXQ<1.4dB 17.7 dBm OMA or a receiver
+for 1.4dB<TXQ<3.4dB 19.1 + TXQ dBm
+
+Difference in average launch power 3 dB
+between lanes (max)
+
+Transmit Q penalty (max) 3.4 dB
+ Following IMDD/PAM4 methodology. Defining
+ a TXQ metric for a transmitter. Minimum
+ transmit power of a lane is a function of the
+ TXQ for that lane
+
+ IEEE P802.3dj Task Force, Jul 2024 7
+
+ Page 8
+
+TX and RX optical signal powers
+
+ • Example 1: TX with perfect
+ equalization and bandwidth
+ (TXQ=0dB)
+ • TX power (min): 11.7dBm
+ • RX power (min): 18dBm
+ • Example 2: TX with imperfect
+ equalization/bandwidth (TXQ=3.4dB)
+ • TX power (min): 9.7dBm
+ • RX power (min): 16dBm
+ • Example 3: TX with imperfect
+ equalization/bandwidth (TXQ=3.4dB)
+ and 3dB X Y power imbalance
+ • TX power (min): 7.9dBm
+ • RX power (min): 14.2dBm
+
+ IEEE P802.3dj Task Force, Jul 2024 8
+
+ Page 9
+
+Analysis of TX power & imbalance
+specification styles
+• Proposal from oif2023.506.04 • This proposal
+ • Ptx (min): 9dBm • Ptx lane(min): 16dBm
+ • IQ imbalance (max): 1dB • Lane mismatch (max): 3dB
+ • XY=Imbalance (max): 1.5dB • Examples of per lane power without
+ calibration which can meet this spec• Example of per lane power without
+ calibration which can meet this spec • Mean: 14.5dBm, sigma: 0.5dB
+ • Mean: 14.5dBm, sigma: 0.16dB • Per lane 3sigma range: [ 13, 16]dBm
+ • Per lane 3sigma range: [ 14, 15]dBm • Other examples could have systematic
+ mismatches between polarizations, but• Other options with calibration can accept
+ a higher sigma and reduce the gain of the with a tighter sigma
+ channel with higher power to meet the I • There is a clear manufacturing cost Q imbalance and PDL specs benefit from this approach to
+ specification• Higher sigma is also acceptable with a
+ different yield target
+
+ IEEE P802.3dj Task Force, Jul 2024 9
+
+ Page 10
+
+Monte Carlo Simulations
+
+• Simulation to compare impact of the two
+ TX specification styles:
+ • Case 1:
+ • Average TX power set to 9dBm
+ • I/Q imbalance limited to 1dB,
+ • X/Y imbalance limited to 1.5dB
+ • Case 2:
+ • Min TX lane set to 9dBm 6dB = 15dBm
+ • Power mismatch between lanes limited to 3dB
+• RX receives the TX signal after a insertion
+ loss matching the desired link budget
+• All the other channel, TX and RX
+ parameters are varied to mimic variations
+ expected to see in the system
+• eSNR is computed from the measured
+ BER in each simulation
+
+ IEEE P802.3dj Task Force, Jul 2024 10
+
+ Page 11
+
+Summary
+
+• Proposing TQM based methodology for 800GBASE LR1
+• A point to point link such 800GBASE LR1 can benefit from such a
+ change
+
+ IEEE P802.3dj Task Force, Jul 2024 11
+
+ Page 12
+
+Thank you!
+
+ IEEE P802.3dj Task Force, Jul 2024 12

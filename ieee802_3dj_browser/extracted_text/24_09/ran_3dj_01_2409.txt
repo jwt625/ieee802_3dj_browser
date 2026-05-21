@@ -1,0 +1,535 @@
+Proposed frequency mask equations and figures for electrical PMDs, AUIs, and text fixtures
+
+ Page 1
+
+Proposed frequency mask equations and figures
+ for electrical PMDs, AUIs, and test fixtures
+
+ Associated comments: 374, 527, 378, 379, 380, 387, 388, 393, 445
+ Adee Ran, Cisco
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 1
+
+ 
+
+ Page 2
+
+Supporter’s corner
+
+ • Howard Heck, Intel
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 2
+
+ 
+
+ Page 3
+
+Goal and disclaimers
+
+ • Provide proposed equations and figures for frequency mask parameters,
+ replacing TBDs
+ • Some of the proposed equations are based on existing ones in 802.3ck, with
+ frequency scaling
+ • Others are based on mated test fixtures S parameters contributed by Steve Sekel and
+ Ray Schmelzer (sekel 3dj 02 2407)
+ • DUT specs should be relaxed relative to test fixture specs
+ • Frequency masks extend up to 60 GHz
+ • Based on value adopted for 178.9.2.3, following comment 242 against D1.0
+ • Note that the recommendation for channel measurements may be to a higher
+ frequency, e.g. 67 GHz. These are not necessarily related
+ • No analysis was done on the combined effect of different specs
+ • This presentation does not address the importance of specific masks,
+ feasibility of meeting them, or completeness of the specifications.
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 3
+
+ 
+
+ Page 4
+
+Comment 374: 178.9.3.6, KR Receiver RLcd
+
+ Proposed Equation (178–4): Corresponding equation and figure in clause 163:
+ 𝑹𝑹𝑹𝑹𝒄𝒄𝒄𝒄𝒇𝒇≥ቊ𝟐𝟐𝟓𝟓−𝟐𝟐𝟐𝟐(𝒇𝒇/𝟏𝟏𝟏𝟏𝟏𝟏. 𝟐𝟐𝟐𝟐) 𝟎𝟎. 𝟎𝟎𝟎𝟎≤𝒇𝒇≤𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏 𝟏𝟏𝟏𝟏 𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Comment 527 suggests the same equation with
+ upper frequency limit of 106.25 GHz
+ 0
+
+ 5
+
+ 10
+ (dB)
+ Frequency 15
+ scaling RLcd
+
+ 20
+ Meets equation constraints 25
+
+ 30
+ 0 5 10 15 20 25 30 35 40 45
+ Frequency (GHz)
+
+ Figure 178–5 Figure 163–5
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 4
+
+ 
+
+ Page 5
+
+Comment 378: 178.10.4, KR channel RLcd
+
+ Proposed Equation (178–6): Corresponding equation and figure in clause 163:
+ 𝑹𝑹𝑹𝑹𝒄𝒄𝒄𝒄𝒇𝒇≥ ቊ𝟐𝟐𝟐𝟐−𝟏𝟏𝟏𝟏(𝒇𝒇/𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏) 𝟎𝟎. 𝟎𝟎𝟎𝟎≤𝒇𝒇≤𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏 𝟏𝟏𝟏𝟏−𝟑𝟑(𝒇𝒇/𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏) 𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ 8 10
+
+ 10
+ 12
+ 12
+ 14
+ 14
+ 16 (dB) (dB) Frequency 16
+ scaling RLcd RLcd 18 18
+
+ 20 20
+ Meets equation constraints 22 22
+
+ 24
+ 24 0 5 10 15 20 25 30 35 40
+ 0 5 10 15 20 25 30 35 40 45 50 55 60
+ Frequency (GHz)
+ Frequency (GHz)
+
+ Figure 178–7 Figure 163–5
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 5
+
+ 
+
+ Page 6
+
+Comment 379: 178.10.5, KR channel ILcd ILdd
+
+ Proposed Equation (178–7): Corresponding equation and figure in clause 163:
+ 𝑰𝑰𝑰𝑰𝒄𝒄𝒄𝒄𝒇𝒇−𝑰𝑰𝑰𝑰𝒅𝒅𝒅𝒅𝒇𝒇≥𝜟𝜟𝜟𝜟𝜟𝜟𝒇𝒇
+ 𝟏𝟏𝟏𝟏 𝟎𝟎. 𝟎𝟎𝟎𝟎≤𝒇𝒇≤𝟐𝟐𝟐𝟐. 𝟓𝟓𝟓𝟓𝟓𝟓𝟓𝟓
+ 𝜟𝜟𝜟𝜟𝜟𝜟𝒇𝒇= ቊ
+ 𝟏𝟏𝟏𝟏−𝟖𝟖 (𝒇𝒇−𝟐𝟐𝟐𝟐. 𝟓𝟓𝟓𝟓𝟓𝟓𝟓𝟓) ∕𝟓𝟓𝟓𝟓. 𝟏𝟏𝟏𝟏𝟏𝟏 𝟐𝟐𝟐𝟐. 𝟓𝟓𝟓𝟓𝟓𝟓𝟓𝟓≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 0
+ 4
+ 2
+ 5
+ 4
+ 6
+ 6
+ (dB) 7 8
+ Frequency ILdd (dB)
+ IL 8 scaling 10 Δ ILcd
+ 12 9
+ 14
+ 10
+ 16 Meets equation constraints 11
+ 18
+ 0 5 10 15 20 25 30 35 40 12
+ 0 5 10 15 20 25 30 35 40 45 50 55 60 Frequency (GHz)
+ Frequency (GHz)
+ Figure 178–8 Figure 163–8
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 6
+
+ 
+
+ Page 7
+
+Comment 380: 178.10.6, KR channel ILdc ILdd
+
+ Proposed: Corresponding equation and figure in clause 163:
+ Re use the 𝜟𝜟𝜟𝜟𝜟𝜟𝒇𝒇 equation and figure from ILcd Ildd
+ Merge 178.10.5 and 178.10.6 into one subclause
+
+ 0
+
+ 2
+
+ 4
+
+ 6
+ (dB)
+ 8
+ ILdd
+ 10
+ ILdc
+ 12
+
+ 14
+
+ 16
+
+ 18
+ 0 5 10 15 20 25 30 35 40
+ Frequency (GHz)
+
+ Figure 163–9
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 7
+
+ 
+
+ Page 8
+
+Comment 387: CR and C2M RLcc
+
+ • The comment notes that in clause 162, the PMD Tx RLcc mask is piecewise 
+ linear, with limits ranging from 2 to 4.5 dB, based on reasoning provided in
+ dawe 3ck 01 0422 , including measurements of mated test fixtures.
+ • MTF RLcc was not addressed by the comment.
+ • Recently provided measurements of mated test fixture (sekel 3dj 02 2407) show
+ RLcc with somewhat different characteristics from the ones contributed to 802.3ck.
+ HCB (SCC11) and MCB (SCC22) show quite similar RLcc.
+ • The proposed MTF mask is a modified version of that of Annex 162B. It has a
+ minimum distance of 0.45 dB from RLcc of the MCB (at a single frequency point); the
+ distance is larger for the HCB.
+ • It is suggested to use one RLcc mask for both sides of the MTF, and another
+ mask for host, module, and cable assembly, relaxed by 1 dB.
+ • Adjustments of the masks for specific interfaces can be made later if needed.
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 8
+
+ 
+
+ Page 9
+
+Proposed RLcc masks in comparison to
+ measured MTF (sekel 3dj 02 2407)
+
+ Host, module, CA mask
+ MTF mask
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 9
+
+ 
+
+ Page 10
+
+Comment 387: 179B.4.4, MTF RLcc
+
+ Proposed Equation (179B–7): Corresponding equation and figure in Annex 162B:
+ 𝟑𝟑 𝟎𝟎. 𝟎𝟎𝟎𝟎≤𝒇𝒇≤𝟒𝟒
+ 𝑹𝑹𝑹𝑹𝒄𝒄𝒄𝒄𝒇𝒇≥ ൞ 𝟑𝟑+ 𝟐𝟐/𝟒𝟒𝟒𝟒(𝒇𝒇−𝟒𝟒) 𝟒𝟒≤𝒇𝒇≤𝟒𝟒𝟒𝟒
+ 𝟓𝟓+ 𝟐𝟐/𝟏𝟏𝟏𝟏(𝟒𝟒𝟒𝟒−𝒇𝒇) 𝟒𝟒𝟒𝟒≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Not included in the original suggested remedy
+
+ 0 0
+
+ 2
+ 1
+ 4
+
+ 2 6
+ (dB) (dB) 8
+ 3 RLcc RLcc 10
+ 4
+ 12
+
+ 5 14 Meets equation constraints
+
+ 6 0 5 10 15 20 25 30 35 40 45 50
+ 0 5 10 15 20 25 30 35 40 45 50 55 60 Frequency (GHz)
+ Frequency (GHz)
+
+ Figure 179B–4 Figure 162B–4
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 10
+
+ 
+
+ Page 11
+
+Comment 387: 179.9.4.9, CR+C2M RLcc
+ (Host/module)
+ Proposed Equation (179–9): Corresponding equation and figure in clause 162:
+ 𝟐𝟐 𝟎𝟎. 𝟎𝟎𝟎𝟎≤𝒇𝒇≤𝟒𝟒
+ 𝑹𝑹𝑹𝑹𝒄𝒄𝒄𝒄𝒇𝒇≥ ൞ 𝟐𝟐+ 𝟐𝟐/𝟒𝟒𝟒𝟒(𝒇𝒇−𝟒𝟒) 𝟒𝟒≤𝒇𝒇≤𝟒𝟒𝟒𝟒
+ 𝟒𝟒+ 𝟐𝟐/𝟏𝟏𝟏𝟏(𝟒𝟒𝟒𝟒−𝒇𝒇) 𝟒𝟒𝟒𝟒≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 0 0
+
+ 1 1
+
+ 2
+ 2
+ (dB) (dB)
+ 3 RLcc RLcc 3
+
+ 4
+
+ 4 Meets equation constraints 5
+
+ 5
+ 6 0 5 10 15 20 25 30 35 40
+ 0 5 10 15 20 25 30 35 40 45 50 55 60 Frequency (GHz)
+ Frequency (GHz)
+
+ Figure 179–4 Figure 162–4
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 11
+
+ 
+
+ Page 12
+
+Comment 387: 179.9.4.9, CR+C2M RLcc
+ (Cable assembly)
+ Proposed Equation (179–9): Corresponding equation and figure in clause 162:
+ 𝟐𝟐 𝟎𝟎. 𝟎𝟎𝟎𝟎≤𝒇𝒇≤𝟒𝟒
+ 𝑹𝑹𝑹𝑹𝒄𝒄𝒄𝒄𝒇𝒇≥ ൞ 𝟐𝟐+ 𝟐𝟐/𝟒𝟒𝟒𝟒(𝒇𝒇−𝟒𝟒) 𝟒𝟒≤𝒇𝒇≤𝟒𝟒𝟒𝟒
+ 𝟒𝟒+ 𝟐𝟐/𝟏𝟏𝟏𝟏(𝟒𝟒𝟒𝟒−𝒇𝒇) 𝟒𝟒𝟒𝟒≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 0
+
+ 1
+
+ 2
+
+ (dB)
+ 3
+ RLcc
+
+ 4
+ Meets equation constraints 5
+
+ 6
+ 0 5 10 15 20 25 30 35 40 45 50 55 60
+ Frequency (GHz)
+
+ Figure 179–4 Figure 162–13
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 12
+
+ 
+
+ Page 13
+
+Comments 388, 393: RLdc and RLcd
+
+ • The comments note that in Clause 162, the PMD Tx RLdc mask is the same as the
+ cable assembly RLcd, which is based on reasoning provided in
+ diminico 3ck 01 1020 including measured cable assemblies (see also comment
+ resolution slide 4 in brown 3ck 03 0121).
+ • MTF RLcd/RLdc were not addressed by these comments.
+ • Recently provided measurements of mated test fixture (sekel 3dj 02 2407) show similar
+ characteristics to the RLcd mask used in Annex 162B, with MCB side (SDC22/SCD22)
+ somewhat better than HCB side (SDC11/SCD11).
+ • On each interface, the RLdc and RLcd are identical.
+ • The proposed MTF mask is identical to that of Annex 162B extended to 60 GHz. It has
+ minimum distance of 1.4 dB from RLdc/RLcd of the HCB; the distance is larger for the MCB.
+ • It is suggested to use one RLdc mask for both sides of the MTF, and another mask
+ for host (CR and C2M) and module, relaxed by 2 dB.
+ • As in clause 162, Tx has an RLdc mask and Rx has an RLcd mask.
+ • Adjustments of the masks for specific interfaces can be made later.
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 13
+
+ 
+
+ Page 14
+
+Proposed RLdc masks in comparison to
+ measured MTF (sekel 3dj 02 2407)
+
+ Host and module mask 1.4 dB MTF mask
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 14
+
+ 
+
+ Page 15
+
+Comments 445: 179B.4.4, MTF RLdc
+
+ Proposed Equation (179B–8):
+ Corresponding equation and figure in Annex 162B: 𝟑𝟑𝟎𝟎−𝟏𝟏𝟏𝟏( 𝒇𝒇𝟏𝟏𝟐𝟐.⁄ 𝟖𝟖𝟖𝟖) 𝟎𝟎. 𝟎𝟎𝟏𝟏≤𝒇𝒇≤𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖
+ 𝑹𝑹𝑹𝑹𝒅𝒅𝒅𝒅𝒇𝒇≥ ൞𝟏𝟏𝟏𝟏− (𝒇𝒇−𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖) ∕(𝟑𝟑𝟑𝟑−𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖) 𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖≤𝒇𝒇≤𝟑𝟑𝟑𝟑
+ 𝟏𝟏𝟏𝟏 𝟑𝟑𝟑𝟑≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 0
+
+ 5 10
+
+ 10
+ 15
+ (dB) 15 (dB) Range 20
+ extended RLdc 20 RLdc
+
+ 25 25
+ 30 Meets equation constraints 30
+
+ 35
+ 35 0 5 10 15 20 25 30 35 40 45 50
+ 0 5 10 15 20 25 30 35 40 45 50 55 60
+ Frequency (GHz)
+ Frequency (GHz)
+
+ Figure 179B–4 Figure 162B–5
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 15
+
+ 
+
+ Page 16
+
+Comment 388: 179.9.4.10, Tx RLdc
+
+ Proposed Equation (179–10): Corresponding equation and figure in Clause 162:
+
+ 𝟐𝟐𝟖𝟖−𝟏𝟏𝟏𝟏 𝒇𝒇𝟏𝟏𝟏𝟏.⁄ 𝟖𝟖𝟖𝟖 𝟎𝟎. 𝟎𝟎𝟏𝟏≤𝒇𝒇≤𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖
+ 𝑹𝑹𝑹𝑹𝒅𝒅𝒅𝒅𝒇𝒇≥ ൞ 𝟏𝟏𝟏𝟏−𝟔𝟔𝒇𝒇−𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖/(𝟑𝟑𝟑𝟑−𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖) 𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖≤𝒇𝒇≤𝟑𝟑𝟑𝟑
+ 𝟖𝟖 𝟑𝟑𝟑𝟑≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 8
+
+ 10 8
+
+ 12
+ 12
+ 14
+ (dB)
+ (dB) 16 16
+ RLcd RLdc 18
+ 20
+ 20
+ 24 Meets equation constraints 22
+
+ 24 28
+ 0 5 10 15 20 25 30 35 40
+ 0 5 10 15 20 25 30 35 40 45 50 55 60 Frequency (GHz)
+ Frequency (GHz)
+ Figure 179–5 Figure 162–5
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 16
+
+ 
+
+ Page 17
+
+Comment 393: 179.9.5.6 and 176E.6.3, Rx RLcd
+
+ Proposed Equations (179–21) and (176E–2): Corresponding equation and figure in Clause 162:
+
+ 𝟐𝟐𝟖𝟖−𝟏𝟏𝟏𝟏 𝒇𝒇𝟏𝟏𝟏𝟏.⁄ 𝟖𝟖𝟖𝟖 𝟎𝟎. 𝟎𝟎𝟏𝟏≤𝒇𝒇≤𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖
+ 𝑹𝑹𝑹𝑹𝒄𝒄𝒄𝒄𝒇𝒇≥ ൞ 𝟏𝟏𝟏𝟏−𝟔𝟔𝒇𝒇−𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖/(𝟑𝟑𝟑𝟑−𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖) 𝟏𝟏𝟏𝟏. 𝟖𝟖𝟖𝟖≤𝒇𝒇≤𝟑𝟑𝟑𝟑
+ 𝟖𝟖 𝟑𝟑𝟑𝟑≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 8
+
+ 8 10
+
+ 12
+ 12
+ 14
+ (dB) (dB) 16 16
+ RLcd RLcd
+ 18 20
+
+ 20
+ 24 Meets equation constraints 22
+
+ 28 24
+ 0 5 10 15 20 25 30 35 40
+ 0 5 10 15 20 25 30 35 40 45 50 55 60
+ Frequency (GHz)
+ Frequency (GHz)
+
+ Figures 179–5 and 176E–6 Figure 162–7
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 17
+
+ 
+
+ Page 18
+
+Proposed ILdc mask in comparison to
+ measured MTF (sekel 3dj 02 2407)
+
+ MTF mask
+ 5 dB
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 18
+
+ 
+
+ Page 19
+
+TBC
+ Comment 445: 179B.4.3, MTF ILdc
+ Proposed Equations (179B–6) :
+ Corresponding equation and figure in Clause 162: 𝟑𝟑𝟑𝟑−𝟏𝟏𝟏𝟏 𝒇𝒇𝟐𝟐𝟐𝟐⁄ 𝟎𝟎. 𝟎𝟎𝟏𝟏≤𝒇𝒇≤𝟐𝟐𝟐𝟐
+ 𝑰𝑰𝑰𝑰𝒅𝒅𝒅𝒅𝒇𝒇≥ ൞𝟏𝟏𝟏𝟏−𝟓𝟓(𝒇𝒇−𝟐𝟐𝟐𝟐) ∕𝟑𝟑𝟑𝟑 𝟐𝟐𝟐𝟐≤𝒇𝒇≤𝟓𝟓𝟓𝟓
+ 𝟏𝟏𝟏𝟏 𝟓𝟓𝟓𝟓≤𝒇𝒇≤𝟔𝟔𝟔𝟔
+
+ Equation modified from the suggested remedy
+
+ 10
+ 12
+ 10
+ 14
+ 16
+ 15
+ 18
+ (dB) 20 (dB)
+ 20 ILdc 22 ILdc
+ 24
+ 25 26
+ 28 Meets equation constraints
+ 30 30
+ 32
+ 0 5 10 15 20 25 30 35 40 45 50
+ 0 5 10 15 20 25 30 35 40 45 50 55 60 Frequency (GHz)
+ Frequency (GHz)
+
+ Figure 179B–3 Figure 162–7
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 19
+
+ 
+
+ Page 20
+
+Summary
+
+ • Equations and figures provided for replacing several TBDs.
+ • Content enclosed in green boxes on slides 4 6, 10 12, 15 17, and 19 is
+ proposed to be adopted.
+ • These slides can be used for resolution of comments 374, 527, 378, 379, 380,
+ 387, 388, 393, and 445.
+ • The proposed equations and figures may not be the final word, but
+ replacing TBDs with values moves us forward.
+ • Everything is open for future comments.
+ • Having specific limits will enable work on providing improved ones.
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 20
+
+ 
+
+ Page 21
+
+That’s all
+ Questions?
+
+ September 2024 IEEE P802.3dj Task Force interim meeting, Hamburg 21

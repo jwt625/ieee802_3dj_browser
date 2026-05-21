@@ -1,0 +1,874 @@
+Update
+
+ Page 1
+
+802.3dj D1.0
+ Comment Resolution Electrical track
+
+ Adee Ran, Cisco
+
+June 2024 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Introduction
+
+ ● This slide package was assembled by the 802.3dj electrical editorial team to provide
+ background and detailed resolutions to aid in comment resolution.
+ ● Acknowledgement to Howard Heck, Adam Healey, Chris Diminico, Mike Dudek, Matt
+ Brown, and Kent Lusted for reviewing and contributing to this work.
+ ● Text in red indicates editors’ explanation of the comments. Italics indicate an editor’s
+ observation which might be subjective.
+ ● The responses to the comments may point to the slides for reference but the
+ comment report is the official record.
+
+June 2024 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+Cross Clause topics
+
+June 2024 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Bessel Thomson measurement filter bandwidth Done
+ [15 comments, 178/179/176D/176E] Comment 60 is against 178.9.2 (Transmitter characteristics) and suggests 67 GHz.
+ Comment 32 proposes a similar bandwidth for receiver test calibration (178.9.3.3).
+ The reasoning for both is that “The Bessel Thomson filter should track fr”.
+ Comments 131 and 133 against 176E suggest 58.4375 GHz with similar reasoning based
+ on different assumed f r.
+
+ Note that there has never been a requirement to have the bandwidth of the measurement
+ B T filter equal to the COM f r parameter (part of the Rx model).
+ (4 comments)
+
+ Comment 230 and comment 245 suggest 65 GHz with reasoning based on connector
+ availability.
+ Note that the B T filter is implemented in the test equipment and the cost of other setup
+ components is likely less significant.
+ (2 comments)
+
+ Comment 225 highlights an error in D1.0 the value 40 GHz appears once although it has
+ not been part of the baseline (and thus has not been adopted).
+ The proposed value here and in 217 is 65 GHz based on “test equipment capabilities and
+ demonstrated channel rolloff”.
+ Comments 124 and 388 also address the same issue but suggest changing to TBD.
+ (4 comments)
+
+ Comments 399, 410, 412, 422, 425 suggest the value 62 GHz.
+ (5 comments)
+
+ Summary: The suggested values are 58.4375, 62, 65, and 67 GHz.
+
+ Editorial team proposal: use a BW of X GHz for signal measurements in 178,
+ 179, 176D, 176E. Replace all TBDs and the “40 GHz” that wasn’t adopted.
+ Proposed value for X is 65.
+
+June 2024 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+ERL (14 comments, 178/179/179B) Done
+
+ There are several similar comments:
+ 29 against 178.9.2.2 (KR Tx/Rx ERL) with N=400 (x2 of 802.3ck)
+ 28 against 178.9.2.1.2 (KR test fixture ERL) with N=400 (x2 of 802.3ck)
+ 43 against 178.10.3 (KR channel ERL) with N=7000 (x2 of 802.3ck)
+ 48 against 179.9.4.8 (CR Tx/Rx ERL) with N=1600 (x2 of 802.3ck)
+ 51 against 179.11.3 (CR cable assembly ERL) with N=4500 (same as 802.3ck)
+ 58 against 179B.4.2 (Mated test fixtures ERL) with N=1600 (x4 of 802.3ck),
+ tw=1, DER0=2e 5
+
+ All propose values for ERL parameters, dividing T r by 2 and multiplying N by as noted
+ above, relative to the values in 802.3ck (100G).
+
+ Additional comments 237, 238, 239, 240 (Tr, beta x, rho x, N for KR Tx/Rx ERL,
+ respectively) suggest some of the ERL parameters with the same values as above:
+
+ Other comments
+ 241 proposes 44 for N bx for KR Tx/Rx ERL
+ 231 and 244 propose 3 dB for min dERL (KR Tx/Rx)
+ 252 proposes 11 dB for min ERL (KR channel)
+
+ The justification provided for ERL parameters is very basic but may be sufficient.
+ (are the values of N in consensus?)
+ No comments address ERL parameters in Annex 176D (C2C component and channel)
+ and 176E (C2M host and module) which are mostly TBD.
+
+ Editorial team proposal:
+ Accept the suggested remedies of comments 28, 29, 43, 48, 51, 58, 241, 244, 252
+ Refer 237, 238, 239, 240 to 29
+ Use the suggested values from clause 178 and 179 to fill in TBDs for annex 176D and annex 176E respectively, except for
+ the value of N and minimum ERL/dERL which will stay TBD.
+
+June 2024 IEEE P802.3dj Task Force 5
+
+ Page 6
+
+ERL Tfx (5 comments, 179/176E) Done
+
+ The comment suggests that the value 0.2 ns may not be correct.
+
+ There are several similar comments:
+ 227 against 179.9.4.8 (CR host transmitter ERL)
+ 218 against 179.11.3 (CR cable assembly ERL)
+ 219 against 179.9.5.5 (CR host receiver ERL)
+ 220 against 176E.3.3.3 (C2M Host output ERL)
+ 221 against 176E.3.4.2 (C2M Module output ERL)
+
+ Effect of the suggested change:
+179.9.4.8 Transmitter effective return loss (ERL)
+ For module:
+The ERL of the transmitter at TP2 is defined by the procedure in 93A.5 using the values in Table 179–9 and
+ “module facing”
+Table 179–15, and with the value of Tfx equal to twice the delay between the test fixture connector and the For cable assembly:
+test fixture host facing connection minus 0.2 ns or as needed to remove test fixture discontinuities from the “cable facing”
+ERL result"
+
+ Note that the 0.2 in the existing text is a reduction from “twice the delay between the test fixture connector and the test fixture host facing connection”.
+ This means the measurement is time gated to remove reflections from the whole text fixture except for a length equivalent 0.1 ns (assuming “twice” has precedence over “minus”).
+ 0.1 ns is approximately 17 mm, so for hosts, the time domain response starts at 17 mm before the HCB’s card end, and likely includes the pad and via. Using different values may
+ cause the via to be excluded, which may affect the ERL result.
+ For modules and cable assemblies, the MCB has a receptacle, which may require different time gating, but the proposal would leave Tfx open for interpretation and creates ambiguity.
+
+ Editorial team proposal: REJECT 218, 220, 227, 219, 221.
+ For host ERL, the existing specification of Tfx is appropriate.
+ For module and cable assembly ERL, the proposal is not specific enough.
+
+ June 2024 IEEE P802.3dj Task Force 6
+
+ Page 7
+
+COM (minimum/target value) Done
+ [13 comments, 178/179/179A/176D] This comment and multiple others suggest using 3 dB as the minimum COM for channels
+ ● 178.10 channel: 33, 250, 402, 253
+ ● 179.11 cable assembly: 50, 413
+ ● 176D.4 channel: 430
+ ● 179A.7 TP0d TP5d: 57
+ 3 dB is also suggested for Rx test channel calibration:
+ 178.9.3.3: 249, 400
+ 179.9.5.3: 49, 411
+ 176D.3.4.4: 427
+
+The referenced presentation, https://www.ieee802.org/3/dj/public/24 05/lim 3dj 01 2405.pdf, does
+not include a rationale for the proposed value of COM
+
+ The minimum COM should be based on expected implementation penalty with respect to the new reference receiver, for which many
+ parameters are TBD. Specifically, the presentations https://www.ieee802.org/3/dj/public/24 05/healey 3dj 01b 2405.pdf and
+ https://www.ieee802.org/3/dj/public/24 05/shakiba 3dj 02 2405.pdf are relevant in this context.
+
+ However, the same value is proposed in several comments, so it may be in consensus and enable moving forward.
+
+ Editorial team proposal: Use the value X for minimum COM for channels and
+ for test setup calibration in KR/CR/C2C.
+ Proposed value for X is 3 dB.
+
+ June 2024 IEEE P802.3dj Task Force 7
+
+ Page 8
+
+Reference impedance for specifications In agenda
+ [2 comments, 178/179]
+
+ 2 comments ( 395, 387) about the reference impedance for specifications suggest that it should
+ match the system impedance, and that 46 Ohm (92 Ohm differential) is a possible value.
+
+ The reference impedance for specifications (not R 0) affects ERL and other RL results (S parameter
+ values depend on the reference impedance), and if test equipment is matched to this impedance it will
+ also affect time domain measurements (R peak, SNR ISI).
+ Designs may take this into consideration, and it would be preferable if these specs do not penalize
+ components matched to the “system impedance” (assumed impedance of the other system
+ components). ⇒ see next slide.
+
+June 2024 IEEE P802.3dj Task Force 8
+
+ Page 9
+
+COM R d parameter In agenda
+ [8 comments, 178/179/176D/176E]
+
+ This comment and 3 similar ones ( 396, 397, 391, 392) are about the R d parameter, which is
+ used as the terminations (Tx and Rx) in the COM pulse response calculation.
+ The value in the suggested remedy seems to be differential, and would become 46 Ohm single ended.
+
+ Other comments suggest different values:
+ 255, 256: 46.25 Ohm
+ 141, 137: 50 Ohm
+
+ The value of R d affects the reference ERL (and thus dERL) and the reflections within the reference
+ package (and thus COM and dR peak).
+
+ ERL is also affected by the reference impedance for measurements (which is now, effectively, 50
+ Ohm single ended see previous slide) so these specifications are closely tied with each other.
+
+ Note that if R d is different from the termination used in time domain measurements (e.g. scope) then
+ A v, A fe and A ne need to change to create the minimum compliant v f when measured on a scope.
+ Additionally, Tx output specifications may need to be changed.
+
+ Editorial team proposal:
+ Change Rd (both t and r) from TBD to X Ohm in COM device parameters tables (Table 178–12, Table 179–15, Table 176D).
+ Change the reference impedance statements (178A.1.3, 178.9.1, 179.9.3, 179.11.1, and 176D.3.2) to define a reference single ended impedance of X
+ Ohm for all specifications, e.g., insertion loss, return loss, and ERL. Add a similar statement in 176E.
+ Proposed value for X: 46 Ohm.
+
+ If X is different from 50 Ohm, add a NOTE that s parameter measurements may be made with a different impedance and converted mathematically to that
+ reference. Add an editor’s note that output waveform measurements on 50 Ohm scopes need to be addressed.
+
+ If the reference impedance is different from R d, add an editor’s note after each COM parameter table, noting that the values of A v, A ne and A fe need
+ confirmation.
+
+June 2024 IEEE P802.3dj Task Force 9
+
+ Page 10
+
+COM R 0 parameter In agenda
+ [9 comments, 178/179/176D/176E]
+
+ 2 comments ( 35, 52) suggests that R 0 should not affect COM result.
+
+ 7 comments ( 254, 403, 414, 141, 431, 136, 438) suggest the value 50 Ohm for R 0, as used
+ in previous projects.
+
+ Note that the reference impedance for specifications is stated explicitly in 178.9.1, 179.9.3, 179.11.1,
+ and 176D.3.2 (see previous slide), and does not refer to R 0.
+
+ 178A.1.3 already defines the reference impedance for s parameters (effectively 50 Ohm single ended).
+ We should consider defining the value fo R 0 and the reference impedance for s parameters once (as
+ one parameter).
+
+ Editorial team proposal:
+ Align the value of R 0 with the reference impedance for specifications in
+ all COM tables. Use the table as a specification and refer to it from the
+ subclauses that define the reference impedance for specifications
+ (178.9.1, 179.9.3, 179.11.1, 176D.3.2).
+ Delete the statement about reference impedance for measurements of
+ S parameters in 178A.1.3.
+ Add an informative NOTE as in the suggested remedy in those
+ subclauses.
+
+June 2024 IEEE P802.3dj Task Force 10
+
+ Page 11
+
+COM Tx FFE In agenda
+ [10 comments, 178/179/176D/176E] The comment suggests that COM should use no Tx equalization.
+
+ The contributions so far are not sufficient evidence for not needing a Tx FFE as suggested in
+ comment 37. The chosen Tx FFE values (“no equalization”) in analysis presented so far is
+ due to the unlimited Rx FFE coefficients used in the analysis, but these limits are still TBD.
+ The possible inclusion of an ADC model (with dynamic range dependent quantization noise),
+ presented in https://www.ieee802.org/3/dj/public/24 05/healey 3dj 01b 2405.pdf, may
+ change the chosen Tx FFE.
+
+ There are several proposals in different sets of
+ comments on the same topic
+ However, it may be possible to reach
+Coefficient 37 142, 138 258 262 405, 416 consensus and enable moving forward.
+ (C178) (A176D, A176E) (C178) (C178, C179)
+ c( 3) 0 0.06 : 0.02 : 0
+ c( 2) 0 0 : 0.02 : 0.14 0 : 0.02 : 0.16 0 : 0.02 : 0.12
+ c( 1) 0 0.3 : 0.02 : 0 0.4 : 0.02 : 0 0.34 : 0.02 : 0
+ c(0) 1 0.65 0.54 0.5
+ c(1) 0 0.14 : 0.02 : 0.14 0.2 : 0.02 : 0 0.2 : 0.02 : 0
+
+ Editorial team proposal:
+ Adopt the highlighted values in the tables above for the COM tables in 178, 179, 176D, and 176E
+ no c( 3)
+
+ June 2024 IEEE P802.3dj Task Force 11
+
+ Page 12
+
+COM f r parameter In agenda
+ [9 comments, 178/179/176D/176E]
+
+ Comment 36 suggests that the values 0.5, 0.55. 0.58 and 0.6 are candidates, and suggests 0.6.
+ The suggested relationship between f r and measurement bandwidth has not been established.
+
+ Several values are suggested in various comments:
+ 36, 53: 0.6
+ 404, 415, 432, 439: 0.58 (no rationale)
+ 137, 141: 0.55 (no rationale)
+ 257: 0.5 (refers to lim 3dj 01 2405, but no rationale in this presentation)
+
+ Previous reference receivers used the value 0.75, but several past contributions suggest that a lower
+ value would both be more realistic and yield better COM results.
+ No comment suggests that there should be a difference between interfaces.
+
+ With not too different values proposed in several comments, it may be possible to reach consensus
+ and enable moving forward.
+
+ Editorial team proposal:
+ Use f r = X f b as reference receiver bandwidth for all electrical interfaces
+ (Table 178 13, Table 179 16, Table 176D 6, and Table 176E–7).
+ Proposed value of X: 0.55
+
+June 2024 IEEE P802.3dj Task Force 12
+
+ Page 13
+
+COM Rx FFE length parameters Done
+ [9 comments, 178/179/176D/176E] 5 separate comments against COM Rx FFE length
+ parameters in clause 178:
+ d w ( 274)
+ N fix ( 275)
+ N g ( 276)
+ N f ( 277)
+ N max ( 278)
+
+ Comments 42 (178) and 54 (179) suggest multiple
+ choices for many parameters (not a specific proposal).
+
+ Comment 140 proposed Rx FFE parameters for 176E
+ reference receiver, and 144 proposes the same
+ parameters for C2C COM reference receiver.
+
+ Comments 504 (176D), 70 (179), 71 (178), and 72
+ (176E) propose values for some of these parameters along
+ with many others.
+
+ Additional proposals for these parameters are included in consensus presentations, see
+ https://www.ieee802.org/3/dj/public/24 05/lusted 3dj 07 2405.pdf and
+ https://www.ieee802.org/3/dj/public/24 06/lusted 3dj 01a 2406.pdf
+
+ Editorial team proposal:
+ Use d w=5 (as proposed in lusted 3dj 07 2405), N fix=14, N g=2, N f=4, and N max=50 (as proposed in lusted 3dj 01a 2406) to replace TBDs in Table
+ 176D–7 and Table 176E–7.
+ Add editor's notes similar to that in slide 4 of lusted 3dj 07 2405 and slide 5 of lusted 3dj 01a 2406 to denote that these values need further analysis.
+ Keep these values TBD in clauses 178 and 179.
+
+June 2024 IEEE P802.3dj Task Force 13
+
+ Page 14
+
+COM Rx FFE and DFE coefficient limits In agenda
+ [14 comments, 178/179/176D/176E]
+
+ 4 separate comments against COM Rx FFE coefficient limits in clause 178:
+ Wmax: 0.7 ( 279) and Wmin: 0.7 ( 280)
+ bmax : 0.85 ( 281) and bmin: 0.3 ( 282)
+ Floating tap min/max ( 283 and 284)
+
+ For bmax, comment 140 (176E) and 144 (176D) propose 0.75 (but also d w)
+
+ Comments 42 (178) and 54 (179) suggest multiple choices for many parameters (not a specific
+ proposal).
+
+ Comments 504 (176D), 70 (179), 71 (178), and 72 (176E) propose values for some of these
+ parameters along with many others.
+ The presentation https://www.ieee802.org/3/dj/public/24 05/heck 3dj 01b 2405.pdf was provided in
+ The referenced presentation, lim 3dj 01 2405, does not include an support of 504. Slides 25 26 include proposed values for Wmin/Wmax (per index) and Bmax=0.75
+ explanation of the proposed value.
+ A wide range allowed for FFE coefficients, combined with not accounting for quantization noise, effectively
+ assumes a high resolution ADC and causes the Tx FFE coefficients not to be utilized in COM optimization.
+ This implies that receivers do not need Tx equalization. The penalties of real receivers having more limited
+ FFE equalization, which would some Tx equalization, have not been analyzed.
+ Further analysis in this area is encouraged.
+
+ However, if consensus can be achieved, having numbers instead of TBDs is a step forward.
+
+ Editorial team proposal:
+ Use the proposed values of w max, w min, b max, b min in comments 279 282 to replace TBDs in COM tables in 178, 179, 176D, and COM table + reference
+ receiver in 176E.
+ Add editor's notes similar to that in slide 4 of https://www.ieee802.org/3/dj/public/24 05/lusted 3dj 07 2405.pdf to denote that these values need further analysis.
+
+June 2024 IEEE P802.3dj Task Force 14
+
+ Page 15
+
+COM CTLE parameters Done
+ [6 comments, 178/176D/176E]
+
+ 4 separate comments against COM CTLE parameters in Table 178 13 (non TBD):
+ g1: 15:1:0 ( 263) ( 15 instead of 20)
+ g2: 5:1:0 ( 264) ( 5 instead of 6)
+ fz1, fz2: fb/4.233, fb/80 ( 265) (fb/4.233 instead of fb/2.5)
+ fp1, fp2, fp3: fb/1.8973, fb/2.6562, fb/80 ( 266) (fb/1.8973 instead of fb/2.5 and fb/2.6562 instead
+ of fb)
+ The referenced presentation https://www.ieee802.org/3/dj/public/24 05/lim 3dj 01 2405.pdf does not
+ include a rationale for the proposed changes (highlighted) to the existing values of these COM
+ parameters, nor clarifies why they should be made different from those of clause 179.
+
+ Comment 433 suggests changes in Table 176D–6 (C2C) to align it with Table 178 13 (KR)
+ Suggests fz2 = fb/80 (replacing TBD)
+ Suggests fp3 = fb/80
+
+ Comment 440 suggests CTLE parameters for the C2M reference receiver in Table 176E–7 (all
+ currently TBD) that are aligned with the COM parameters of clause 178 and 179.
+
+ In addition, the editorial team noticed that Table 176D 7 includes the parameter fLF which is not
+ defined in Annex 176A (it is replaced by fp3 and fz2).
+
+ Editorial team proposal:
+ Use the identical CTLE parameters from Table 178 13 and Table 179 16,
+ without change, in C2C (Table 176D 6) and C2M (Table 176E–7)
+ Align fp1, fz1, fp2, fz2, fp3 in all tables
+ Remove fLF from Table 176D 7
+ (AIP 433, AIP 440, REJECT 263 266)
+
+June 2024 IEEE P802.3dj Task Force 15
+
+ Page 16
+
+COM T r parameter In agenda
+ [6 comments, 178/179/176D/176E]
+
+ This comment suggests that the transition time T r used in COM should be scaled down from
+ the value 7.5 ps used in 802.3ck, resulting in 3.75 ps; and states that “this is not the Tr at TP0d”.
+
+ Other comments ( 268, 407, 418, 435, 441) suggest the value 4 ps instead.
+
+ Note that T r (modeled prior to the device termination) contributes to the transition time at TP0d
+ (after the device termination), and will therefore affect Tx specifications at TP0v (specifically, the
+ reference R peak). The sensitivity of these specifications to the suggested values of T r
+ (combined with the device and package model) has not been addressed by any contributions.
+ Further analysis in this area is encouraged.
+
+ However, having numbers instead of TBDs is a step forward, if consensus can be achieved.
+
+ Editorial team proposal:
+ Change T r from TBD to X ps in Table 178–13, Table 179–15, Table 176D–7, and Table 176E–7.
+ Add editor's notes similar to that in slide 4 of https://www.ieee802.org/3/dj/public/24 05/lusted 3dj 07 2405.pdf to
+ denote that this value needs further analysis.
+ Proposed value of X: 4
+
+June 2024 IEEE P802.3dj Task Force 16
+
+ Page 17
+
+SNDR/SCMR/SNR TX In agenda
+ [6 comments, 178/179]
+
+ The following presentation was reviewed by the task force at the May interim meeting:
+ https://www.ieee802.org/3/dj/public/24 05/mellitz 3dj 02 2405.pdf
+ The presentation suggested effectively changing the definition of the “signal” component of
+ SNDR as shown in the excerpts below.
+ The motivation is that this way the SNDR measurement at different losses between the source
+ and the measurement point yield consistent results.
+
+ The presentation suggests a specific way of writing this definition as a correction factor “So we
+ don’t change prior standards”, but this can be done specifically for the clauses in this project
+ without affecting other standards.
+
+ Comment 47 seems to suggests essentially the same change.
+
+ If the proposal is adopted, implementing this proposal would preferably done with
+ broad editorial license.
+
+ Other comments (shown on subsequent slides) are based on this proposed
+ change.
+
+June 2024 IEEE P802.3dj Task Force 17
+
+ Page 18
+
+SNDR/SCMR/SNR TX In agenda
+ [6 comments, 178/179]
+
+ 27 suggests setting the minimum SNDR in clause 178 to 33.5 dB based on the
+ expected improvement from the new definition.
+ 41 suggests using the same value for SNR TX.
+ 31 suggests that the correction factor (essentially the new numerator) be applied to
+ SCMR in clause 178.
+ 270 suggests 33 dB for SNDR in clause 178 (not related to the proposed redefinition
+ of SNDR).
+
+ Editorial team proposal:
+ For 45:
+ Change the definitions of SNDR in 179.9.4.6 and SCMR in 178.9.2.6 to use a numerator based on the suggested
+ equations in https://www.ieee802.org/3/dj/public/24 05/mellitz 3dj 02 2405.pdf slides 12 and 13, with editorial license.
+ Change SNDR (min) to X in transmitter characteristics in 178, 179, and 176D.
+ Change SNR TX in COM tables to X.
+ Suggested value for X: 33.5 dB.
+
+ 47, 31, 27, 41, 270: resolve using the response to 45.
+
+June 2024 IEEE P802.3dj Task Force 18
+
+ Page 19
+
+Jitter In agenda
+ [4 comments, 178/179]
+ 236 refers to the following presentations:
+ https://www.ieee802.org/3/dj/public/24 03/lim 3dj 01a 2403.pdf,
+ https://www.ieee802.org/3/dj/public/24 05/lim 3dj 01 2405.pdf
+ 204 refers to
+ https://www.ieee802.org/3/dj/public/adhoc/electrical/24 0104/calvin 3dj elec 01a 240104.p
+ df and the detailed proposal mentioned is
+ https://www.ieee802.org/3/dj/public/24 05/ran 3dj 03 2405.pdf.
+ 271 and 272 suggest A DD=0.02 UI and sigma RJ=0.01 UI.
+
+ Both 236 and 204 (in ran 3dj 03 2405) suggest using jitter specifications based on the
+ dual Dirac model with parameters in 271 and 272. As a result, both proposals have
+ approximately the same JRMS. EOJ is also similar.
+
+ The main difference is that comment 236 suggests using a new parameter J2.7u, while 204
+ (in ran 3dj 03 2405) suggests using J3u and J6u, measured only on the R03/F30 edges.
+
+ Additional relevant presentation was reviewed in the May interim meeting:
+ https://www.ieee802.org/3/dj/public/24 05/zivny 3dj 01a 2405.pdf, suggesting changes to the
+ measurement method to potentially improve the precision. The following straw poll was taken
+ after the presentation:
+
+ Straw Poll 8
+ I would support the approach for the C2M and CR measurement specifications in zivny 3dj 01a 2405
+ Y: 12, N: 11 , NMI: 22 , A: 36
+
+ The results show support for the proposed jitter measurement methodology changes, but consensus is
+ not obvious.
+
+June 2024 IEEE P802.3dj Task Force 19
+
+ Page 20
+
+Jitter (cont.) In agenda
+ [4 comments, 178/179]
+
+ Based on the results reported on slide 7 of zivny 3dj 01a 2405, it is technically feasible to make jitter measurements after a channel with 33 dB IL using the “large
+ transitions” (e.g. L3 to L0). Including smaller transitions would degrade the results.
+
+ In previous projects we had slightly higher J3u/J3u03 limits at TP2 (CR) than in TP0a/TP0v (KR/C2C), to account for degradation due to the host channel loss.
+
+Table 163 5 Table 162 11
+
+ In this project we have two Tx package classes for TP0v and three host classes for TP2 with different loss to the measurement test point.
+ Following the same reasoning, the jitter specs may be different in each case.
+
+ June 2024 IEEE P802.3dj Task Force 20
+
+ Page 21
+
+Jitter (cont.) In agenda
+ [4 comments, 178/179]
+
+ A possible set of limits for measurements using only R03/F30 transitions is shown in the tables below.
+ The highlighted values are the same as in 802.3ck KR/CR.
+
+ Interface Max JRMS Max EOJ Max J3u Max J6u Interface Max JRMS Max EOJ Max J3u Max J6u
+ C2C and KR transmitter class A 0.023 0.025 0.106 0.138 C2M module output (TP4) 0.023 0.025 0.106 0.138
+ (TP0v) C2M host output (TP1a) 0.023 0.025 0.124 0.156
+ C2C and KR transmitter class B 0.023 0.025 0.108 0.140
+ (TP0v)
+ CR transmitter, host low (TP2) 0.023 0.025 0.115 0.147
+ CR transmitter, host nom (TP2) 0.023 0.025 0.122 0.154
+ CR transmitter, host high (TP2) 0.023 0.025 0.128 0.160
+
+ To unify and simplify the specifications, it is suggested that the combination of J3u
+ and J6u is sufficient for AUI specifications; there is no need to specify J4u (or
+ similar specs) for AUI C2C, nor for AUI C2M.
+
+ Editorial team proposal:
+ For clauses 178 and 179 and Annex 176D, adopt the limits in the left table, measured only on R03/F30 edges, for the following parameters:
+ JRMS
+ EOJ
+ J3u
+ J6u
+ For Annex 176E (comments 186 and 187), adopt the limits in the right table.
+ Add editor’s notes that the jitter limits need confirmation.
+ For measurement over all 12 edges, encourage additional contributions for feasible values.
+
+June 2024 IEEE P802.3dj Task Force 21
+
+ Page 22
+
+Pulse response linear fit In agenda
+ [5 comments, 178/179/176E]
+
+ Dp 4/8
+ Nv=400 Np=400
+
+June 2024 IEEE P802.3dj Task Force 22
+
+ Page 23
+
+Pulse response linear fit (cont.) In agenda
+ [5 comments, 178/179/176E]
+
+ 179.9.4.1.1 Linear fit to the measured waveform
+
+ <... 
+
+ Dp is the number of precursor in the linear fit and has traditionally been the 1 plus
+ the number of precursor Tx FFE taps, enabling measurement of the coefficients.
+
+ Np is the linear fit pulse response length in UI.
+ Nv is the length in UI taken for calculation of the steady state voltage vf.
+176E.5.2 Output signal measurement method
+
+<... Parameter 137.9.2, 136.9.3.1 (163.9.2.4) (162.9.4.1)
+ 120D.3.1
+
+ Np 200 200 200 200
+
+ Nv 13 13 200 200
+
+ Dp 2 3 4 4
+
+ Editorial team proposal:
+ Use Np=200, Nv=200, and Dp=4 for all interfaces.
+ In 178.9.2.4, change TBD to 200.
+
+ June 2024 IEEE P802.3dj Task Force 23
+
+ Page 24
+
+RX ITOL/JTOL In agenda
+ Comment 246
+
+The comment addresses an inconsistency between FEC SER and DER.
+This is a cross clause topic:
+ For CR, the same value 1e 3 appears in Table 179 11.
+ For C2C, Table 176D 4 has TBD instead.
+ For C2M, the stressed input subclauses 176E.3.5.5 and 176E.3.6.5 have “The host under test shall meet the requirements in 176E.2”...
+ 176E.2 says “A 200 Gb/s per lane AUI C2M component shall meet the error ratio requirements specified in 174A.X when it operates in DATA
+ mode”.
+
+In conjunction with this topic, comment 205 has been resolved with an update of Annex 174A which will specify the data reliability requirement from PMDs and
+AUIs using the probability of uncorrectable FEC codewords with additional errors (option B). See ran 3dj 04a 2405 slide 11 (PMDs) and slide 13 (AUIs).
+
+The response to 205 says “Update clauses/annexes 171, 178, 179, 179D, 179E, 180 to 183, 185, 187 appropriately”.
+The updates of electrical clauses/annexes will include the receiver test requirements.
+
+ Editorial team proposal:
+ Resolve 246 using the response to comment 205.
+
+ June 2024 IEEE P802.3dj Task Force 24
+
+ Page 25
+
+Multiple COM parameters
+ [6 comments, 178/179/176D/176E]
+
+ Comments 70 and 71 propose a large set of COM parameter values together for CR and KR,
+ respectively.
+ Comment 72 proposes a similar set for C2M and suggests adding a table instead of referring to the
+ parameters of C2C.
+
+ The referenced presentation, https://www.ieee802.org/3/dj/public/24 01/healey 3dj 01 2401.pdf,
+ does not provide rationale for the suggested remedies of these comments. Specifically, slide 18
+ states that the values used are not a baseline proposal.
+
+ Comment 504 proposes a set of parameters for C2C, following analysis in
+ https://www.ieee802.org/3/dj/public/24 05/heck 3dj 01b 2405.pdf.
+ Comments 42 and 54 do not include a specific proposal (but suggest a series of straw polls).
+
+ There are multiple other comments that may result in adopting values for some of the proposed parameters. These comments may to
+ be resolved partially by the responses to the other comments.
+
+ Note that the presentations cited did not examine the effect of constraining the Rx FFE parameters (Wmin/Wmax), and disabled Tx
+ equalization (c(i)). The assumption that receiver can operate with large Rx FFE coefficient values and without Tx FFE equalization
+ may not be in consensus.
+
+Editorial team proposal:
+ REJECT comments 42 and 54 (no actionable remedy within the draft).
+ Resolve the other comments after all other electrical comments, to possibly adopt values for parameters that have not been addressed by other comments and
+ may be in consensus.
+ Consider adding a COM table in Annex 176E as suggested by comment 72.
+ If necessary, add editor's notes similar to that in slide 4 of https://www.ieee802.org/3/dj/public/24 05/lusted 3dj 07 2405.pdf to denote values that need further
+ analysis.
+
+June 2024 IEEE P802.3dj Task Force 25
+
+ Page 26
+
+Clause 178
+
+June 2024 IEEE P802.3dj Task Force 26
+
+ Page 27
+
+Clause 178, RLcc ( 232, 242) In agenda
+
+ Table 178–6—Summary of transmitter specifications at TP0v
+
+ The measurement bandwidth for other specifications is addressed by
+ comment 60, which was resolved with a bandwidth of 60 GHz.The referenced presentation (200G/Lane KR Baseline for 802.3dj,
+https://www.ieee802.org/3/dj/public/24 03/lim 3dj 01a 2403.pdf) does not
+include an explanation of the proposed values. It seems that specifications of Tx RLcc should be within the same
+ bandwidth.
+The value suggested by 232 is the same as in 802.3ck, Table 163–5.
+
+ Editorial team proposal:
+ Accept 232.
+ Resolve 242 using the response to comment 60.
+
+ June 2024 IEEE P802.3dj Task Force 27
+
+ Page 28
+
+June 2024 IEEE P802.3dj Task Force 28
+
+ Page 29
+
+Annex 176E
+
+June 2024 IEEE P802.3dj Task Force 29
+
+ Page 30
+
+Annex 176E, C2M channel ILdd Done
+ Comments 129, 130, 73, 134
+
+ 21.4 3.6
+
+ Proposed response Host package and PCB ILdd Module package and PCB ILdd
+
+ 3
+
+ 28
+
+ The referenced presentation is https://www.ieee802.org/3/dj/public/24 05/ghiasi 3dj 02a 2405.pdf.
+ It analyzes specific channels with unspecified module PCB loss and “8 mm CDR” module package.
+ Several COM parameters used in this presentation have not been adopted.
+
+ The referenced presentation is https://www.ieee802.org/3/dj/public/24 01/lusted 3dj 03 2401.pdf.
+ The comment is against 176E.4.1 (Recommended channel characteristics/Insertion loss), which has
+ an equation for the ILdd limit. The suggested remedy does not address the equation.
+ The proposed value for this TBD (Channel ILdd) is 33 dB.
+ Comment 134 suggests 28 dB for the same TBD.
+
+ Editorial team proposal:
+Reject 130, 73 and 134 due to the large difference. Continue working toward consensus loss budget for C2M in conjunction with COM parameters.
+
+June 2024 IEEE P802.3dj Task Force 30
+
+ Page 31
+
+Annex 176E, Input specs ( 188, 189) In agenda
+
+ The detailed proposal mentioned is https://www.ieee802.org/3/dj/public/24 05/ran 3dj 01 2405.pdf.
+
+ The presentation addressed both host input and module input, and proposes using a methodology based on the CR
+ Amplitude tolerance, Interference tolerance, and Jitter tolerance tests for these specifications, with appropriate
+ changes to the host/module test setups.
+
+ The specific proposals are on slides 6 9.
+
+ The following straw poll was taken in the May 2024 interim meeting:
+
+ Straw Poll 2
+ I would support the approach for the AUI C2M host and module input specifications outlined in ran 3dj 01 2405
+ Results (all) Y: 31, N: 15, NMI: 6, A: 39
+
+ The results show significant support for using the CR methodology for AUI C2M host and module input specs.
+
+ Note that https://www.ieee802.org/3/dj/public/24 06/dawe 3dj 01a 2406.pdf seems to oppose this direction, but no
+ other comments related to input specifications were submitted.
+
+ Editorial team proposal:
+ Implement the proposed changes on slides 6 9 of ran 3dj 02 2405 with editorial license.
+
+June 2024 IEEE P802.3dj Task Force 31
+
+ Page 32
+
+Annex 176E, Output specs ( 186, 187, 203) In agenda
+
+ The detailed proposal mentioned is https://www.ieee802.org/3/dj/public/24 05/ran 3dj 02 2405.pdf.
+
+ The presentation addressed both host output and module output, and proposes using the CR methodology for these
+ specifications and rewriting the “Measurement methodology” section 176E.5. The specific proposals are on slides 6,
+ 8, 10, and 11.
+
+June 2024 IEEE P802.3dj Task Force 32
+
+ Page 33
+
+Annex 176E, Output specs ( 65, 132, 139, 365, 522) In agenda
+
+Other comments related to the EH/VEC methodology may be OBE if the CR methodology is
+adopted.
+
+ June 2024 IEEE P802.3dj Task Force 33
+
+ Page 34
+
+Annex 176E, Output specs In agenda
+
+ The following straw poll was taken in the May 2024 interim meeting:
+
+ Straw Poll 3
+ I would support the approach for the AUI C2M host and module output specifications outlined in ran 3dj 02 2405
+ Results (all): Y: 38, N: 9, NMI: 9, A: 42
+
+ The results show significant support for using the CR methodology for AUI C2M host and module output specs.
+
+ Note that https://www.ieee802.org/3/dj/public/24 06/dawe 3dj 01a 2406.pdf seems to oppose this direction.
+
+ Editorial team proposal:
+ In response to 186, implement the proposed changes on slides 6, 8, 10, and 11 of ran 3dj 02 2405 with editorial license.
+ For jitter method and parameters: Use the values on slide 21 (jitter comments) or leave the limits TBD if there is no consensus.
+ For 187 and 203, resolve using the response to 186.
+ For 65, 132, 139, 365, and 522, the text subject of the comment will be replaced by the response to 186.
+
+June 2024 IEEE P802.3dj Task Force 34
+
+ Page 35
+
+Annex 178A
+
+June 2024 IEEE P802.3dj Task Force 35
+
+ Page 36
+
+Annex 178A, DER0 (1 of 2) Done
+ Comments 285, 362
+
+ It may not be clear that the solution for y0 = P−1(DER0) is less than 0 for any
+ DER0 < 0.5
+
+ It is specified that the magnitude of the result is used
+
+ Expressions like y0 = P−1(1−DER0) or DER0 = 1−P(y0) are used elsewhere in
+ Annex 178A to make y0 greater than 0
+
+ Although also correct, use of different forms may lead to further confusion
+
+ It would be better to add clarity to, and consistently use, an expression to
+ map between a CDF value and the corresponding amplitude value
+
+ In addition, there has been confusion about the relationship between DER0
+ and PAM L symbol error ratio (or BER) and it has been suggested that this
+ relationship be clarified
+
+June 2024 IEEE P802.3dj Task Force 36
+
+ Page 37
+
+Annex 178A, DER0 (2 of 2) Done
+
+ Editorial team proposal: Comments 285, 362
+ Implement the changes shown in this slide, with editorial license.
+
+ 178A.1.10.2 Noise and interference amplitude
+
+ The probability distribution function of the noise and interference amplitude is calculated using the procedure defined in 93A.1.7.3 using the
+ sampled time domain responses and noise variance defined in 178A.1.9. The corresponding cumulative distribution function is defined by
+ Equation (178A–35).
+
+ [Use dummy variable in integrand.]
+ (178A–35)
+
+ [Re write to clarify that the expected result is a positive number.]
+ The noise and interference amplitude, Ani, is a positive value that satisfies the relationship P(−Ani) = DER0 where DER0 is the target detector error
+ ratio.
+
+ [Add note to clarify the relationship between DER and other error ratio metrics.]
+ NOTE 2—The target detector error ratio DER0 is SER1 x L/(2L−2) where SER1 is the maximum allowed probability of the initial error in a PAM L
+ error burst.
+
+ [Change Equations (178A–36) and (178A–37), as (178A–36)
+ modified by comments 211, 212, 286, and
+ 287, to use expressions similar to what is used in
+ 178A.1.10.2.]
+ (178A–37)
+
+June 2024 IEEE P802.3dj Task Force 37
+
+ Page 38
+
+Clause xxx, <topic 
+ Comment <n 
+
+June 2024 IEEE P802.3dj Task Force 38

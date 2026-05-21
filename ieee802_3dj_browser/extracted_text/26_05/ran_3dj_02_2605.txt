@@ -1,0 +1,332 @@
+Handling loss of signal in the ILT/RTS functions
+
+ Page 1
+
+Handling loss of signal in the
+ ILT/RTS functions
+ (addressing comment I 109)
+ Adee Ran, Cisco Tom Huber, Nokia Gary Nicholl, Cisco
+ Leon Bruckman, NVIDIA Mike Dudek, Marvell Sebastien Gareau, Ciena
+ Luz Osorio, Nokia Marco Mascitto, Nokia Xianyun Meng, HPE
+ Jeff Slavick, Broadcom Mike Sluyski, Cisco Arun Kumar Alapati, HPE
+ Matt Brown, Qualcomm Jeffery Maki, HPE
+
+May 2026 interim meeting IEEE P802.3dj 1
+
+ Page 2
+
+Background polls 178b 260414
+
+• Previous ad hoc presentations:
+ • Part 1 (ran 178b 01 260414)
+ presented the problem – LOS is
+ not addressed by the D3.0
+ polls 178b 260422 specification.
+ • Part 2 (ran 178b 01a 260422)
+ presented possible solutions.
+ • Straw polls indicated support for
+ addressing the problem with a
+ solution that enables choice
+ between several behaviors polls 178b 260422
+ (“Option Y”).
+
+May 2026 interim meeting IEEE P802.3dj 2
+
+ Page 3
+
+Goals
+
+• Add specifications in Annex 178B to:
+ • Enable a receiver in PMD/AUI to handle detection of LOS by either:
+ • Restarting training
+ • Recovering when the signal reappears without re training
+ • Ensure restarting causes the peer to restart too
+ • Define the behavior of the adjacent interface
+• Address various application needs
+• Maintain interoperability between devices even if they use
+ different options
+
+May 2026 interim meeting IEEE P802.3dj 3
+
+ Page 4
+
+Observations
+
+• When LOS is detected, restarting training is the safe way to recover
+ • Provided that it causes the peer to restart too
+ • If this is the only specified behavior, it requires restarting APSU on the whole
+ path
+ • Proposed as default behavior
+• Some applications may benefit from recovery without retraining
+ • Behavior needs to be specified
+ • This should be required to implement but optional to use enabled by
+ management
+• Transition to FAIL requires management to restart
+ • This makes restarting required, but without a specified time
+ • Consistent with previous training specifications
+ • Enables implementation flexibility
+
+May 2026 interim meeting IEEE P802.3dj 4
+
+ Page 5
+
+Proposed changes
+(details in the backup section)
+
+May 2026 interim meeting IEEE P802.3dj 5
+
+ Page 6
+
+Split the training control
+ state diagram into two parts
+ This is “part 1” (Figure 178B 10a)
+
+ Minor changes in this part:
+
+ “C” pointers go to a new state
+ ISL FAIL (separate from training)
+
+“B” pointers go to the existing PATH READY
+
+ FAIL state split into two; TRAIN FAIL only
+ applies when mr training enable=true, then
+ goes to ISL FAIL
+
+ May 2026 interim meeting IEEE P802.3dj 6
+
+ Page 7
+
+Existing transitions to PATH READY
+Additions to Figure 178B 10
+to enable either restart or
+recovery from LOS
+(using squelch or replacement
+signal on adjacent interface)
+ (“Option Y”)
+
+ New
+
+ Transitions from “part 1”
+
+ May 2026 interim meeting IEEE P802.3dj 7
+
+ Page 8
+
+local rx ready
+Needs to be set to false if the peer restarts – which creates a QUIET period of at least 100 ms
+ • In 178B.8.3.1, change the definition of local rx ready :
+ Boolean variable that is set to true when the receiver on a lane of the
+ interface has determined that the peer interface transmitter is transmitting a
+ PAM4 signal, that the remote transmit has been optimized if
+ mr training enable is true, the local receive equalizers have been optimized,
+ and that no further adjustments are required for normal data transmission.
+ The specific conditions for setting this variable to true are implementation
+ dependent. It shall be set to false when an input signal corresponding to
+ tx disable=true in the peer is received for 100 ms (the minimum duration of
+ the quiet timer) or longer.
+
+ May 2026 interim meeting IEEE P802.3dj 8
+
+ Page 9
+
+remote rx ready
+Needs to be set to true when not in training
+ • Change the definition of remote rx ready in 178B.8.3.1:
+ Boolean variable that indicates the value of local rx ready on a
+ lane of the peer interface. If mr training enable is true and
+ training is true, it is derived from the receiver ready bit of the
+ status field of received training frames on the corresponding lane
+ of the interface. Otherwise it is set to true.
+
+ May 2026 interim meeting IEEE P802.3dj 9
+
+ Page 10
+
+In this proposal we address the “unrecoverable
+faults”, and we see no more “live lock” concern.
+• In 178B.8.2.1, delete the second and third sentences in the note
+ after the definition of mr restart:
+
+ NOTE — There is no specified time limit for the APSU. Restarting APSU might
+ result in live lock situation, thus APSU should only be restarted if there is an
+ indication of an unrecoverable fault. The definition of unrecoverable fault is
+ beyond the scope of this standard.
+
+May 2026 interim meeting IEEE P802.3dj 10
+
+ Page 11
+
+mr adj los mode
+New variable
+ • Add a new variable definition in 178B.8.3.1:
+mr adj los mode
+ Enumerated variable that controls the behavior of the training
+ control state diagram (Figure 178B 10) in PATH UP state when
+ local rts becomes false. This variable is assigned by management
+ and can take one of the following values: FAIL, SQ, or LP. The
+ default value is FAIL.
+
+ May 2026 interim meeting IEEE P802.3dj 11
+
+ Page 12
+
+Backup
+
+May 2026 interim meeting IEEE P802.3dj 12
+
+ Page 13
+
+Interoperability
+
+• The variable mr adj los mode (choice between FAIL, SQ or LP)
+ affects the behavior of the adjacent interface.
+ • The value FAIL will also cause the interface that experienced LOS to
+ restart.
+• The values SQ and LP enable recovery without restart if other
+ devices in the path also support it:
+ • If an interface that always restarts (FAIL) is connected to a peer that
+ supports recovery (SQ or LP), the peer will see the QUIET period followed
+ by training frames – which will cause a restart.
+ • If the adjacent interface is squelched and its peer has
+ mr adj los mode=FAIL, it will restart and cause the adjacent interface to
+ restart too.
+
+May 2026 interim meeting IEEE P802.3dj 13
+
+ Page 14
+
+LOS at the input
+ of this interface
+• LOS needs to be communicated to the adjacent
+ interface to enable auto squelch.
+• In PATH UP, when loss of signal event is detected,
+ !local rx ready transition to a new state LOSS OF SIGNAL.
+• In this state: lane training statusLOSS OF SIGNAL⇐ FAIL
+ • lane training status becomes FAIL local tf lock
+ • This is communicated to the adjacent interface via SIGNAL OK local rx ready! local tf lock 
+ • The output of this interface is not squelched, to enable Remote Fault
+ signaling to be used (it is squelched only if ISL FAIL is reached).
+ (ISL FAIL)
+ addition to Figure 178B–10
+
+ May 2026 interim meeting IEEE P802.3dj 14
+
+ Page 15
+
+Recovery from LOS at the input
+ of this interface
+• Signal re appearing is indicated by local rx ready
+ • The timing and conditions to declare local rx ready is not specified.
+ It should indicate “good data”.
+• If the signal is not training frames (PAM4, mission data):
+ • Return to PATH UP !local rx ready
+ • lane training status=OK propagates through service interface
+ LOSS OF SIGNAL
+• If it is training frames (PAM2): lane training status ⇐ FAIL
+ • This means positively that the peer has restarted training local tf lock local rx ready 
+ • We must restart training too (no other way to recover) ! local tf lock 
+ • Transition to ISL FAIL, which requires mr restart to exit
+ • Note: indicated in the diagram as local tf lock, but could be
+ detected by other means, e.g. not detecting AMs in the PMA/PCS. (ISL FAIL)
+• Management can always restart training (mr restart) addition to Figure 178B–10
+ • For example, if the signal does not re appear within some time
+
+ May 2026 interim meeting IEEE P802.3dj 15
+
+ Page 16
+
+Recovery from adjacent interface LOS
+
+• When SIGNAL OK on the service interface (from
+ the adjacent interface) recovers to OK…
+ • adjacent intf rx ready becomes true
+ • The RTS update state diagram advances from START
+• The state diagram needs to set local rts=true to
+ make the local interface unsquelch (slide 20).
+• If mr training enable=false, the transition is
+ unconditional.
+• But if mr training enable=true:
+ • If a recovered clock is used (module/retimer) it needs
+ isl ready (local rx ready remote rx ready on all lanes)
+ to advance to SWITCH CLOCK
+ • In data mode, training frames are not received, so
+ remote rx ready is irrelevant. It should be set to true in
+ its definition.
+
+May 2026 interim meeting IEEE P802.3dj 16
+
+ Page 17
+
+Option X – Option Y interoperability – Case A
+ Restart
+
+ PRBS31 Squelch
+ LOS
+ Host Module Module Host1 Squelch Opt. X Opt. Y B A
+ Restart
+
+ ILT frames PRBS31 Squelch ILT frames
+ Restart
+ Host Module Module Host2 Squelch ILT frames Opt. X Opt. Y B A
+
+ PRBS31
+ ILT frames
+ Restart
+ Host Module Module Host APSU2 APSU A Opt. X Opt. Y B
+
+ May 2026 interim meeting IEEE P802.3dj 17
+
+ Page 18
+
+Option X – Option Y interoperability – Case B
+ Restart
+
+ PRBS31
+ Squelch
+ Restart
+ Host Module Module Host1 Squelch Opt. X Squelch Opt. Y B A
+ Restart LOS
+
+ ILT frames PRBS31 Squelch ILT frames
+ Restart
+ Host Module Module Host2 ILT frames ILT frames Opt. X Opt. Y B A
+
+ PRBS31
+ ILT frames
+ Restart
+ Host Module Module Host APSU2 APSU A Opt. X Opt. Y B
+
+ May 2026 interim meeting IEEE P802.3dj 18
+
+ Page 19
+
+Option X – Option Y interoperability – Case C
+
+ PRBS31
+ Squelch
+ Restart LOS
+ Host Module Module Host1 Squelch Opt. X Opt. Y B A
+ Restart LOS X
+
+ ILT frames PRBS31 Squelch ILT frames
+ Restart
+ Host Module Module Host2 Squelch ILT frames Opt. X Opt. Y B A
+
+ PRBS31
+ ILT frames
+ Restart
+ Host Module Module Host APSU2 APSU A Opt. X Opt. Y B
+
+ May 2026 interim meeting IEEE P802.3dj 19
+
+ Page 20
+
+Option X – Option Y interoperability – Case D
+
+ PRBS31
+ X LOS
+ Host Module Module Host1 RF Opt. Y B A A
+
+ Host Module Module Host2 A A Opt. Y B
+
+ May 2026 interim meeting IEEE P802.3dj 20

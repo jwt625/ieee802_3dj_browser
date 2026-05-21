@@ -1,0 +1,224 @@
+COM 4.2 Update
+
+ Page 1
+
+COM update 4.2
+
+Richard Mellitz, Samtec
+Brandon Gore, Samtec
+Adam Gregory, Samtec
+
+Janua24ry 204
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+
+ Page 2
+
+Highlights
+
+❑New Keywords:
+ • Time Axis
+ • Txpskew, Txnskew, Rxpskew, Pxnskew
+ • PKG NAME, .START, .END
+❑New output
+ • SCMR dB
+❑Rx FFE Bug fix
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 2
+
+ Page 3
+
+Equalization Display and RxFFE Floating taps
+
+C O M 4 . 2 U P D AT E S
+
+Keywords:
+❑Time Axis : UI or S
+ • X axis annotation.
+ • Updated figure display (on right)
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 3
+
+ Page 4
+
+Rx FFE Bug fix
+
+C O M 4 . 2 U P D AT E S
+
+ ❑Bug Fix: Problem resolved: RxFFE fails for channel with short delay or
+ large RxFFE ranges and for COM using pulse response input
+ ❑The fix is just added some 0 voltage pre delay to the pulse response
+ ❑Applicable to most Rx FFE optimization methods implimentations
+ ❑Used for
+ • https://www.ieee802.org/3/dj/public/adhoc/electrical/23 1026/mellitz 3dj 
+ elec 01 231026.pdf
+ and
+ • https://www.ieee802.org/3/dj/public/adhoc/electrical/23 1026/mellitz 3dj 
+ elec 02 231026.pdf
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 4
+
+ Page 5
+
+COM 4.2 updates
+
+❑Keywords: Txpskew, Txnskew, Rxpskew, Pxnskew
+ • Units are picoseconds (can be negative)
+ • Add port delay to tp0 tp5 channel
+ • See:
+ https://www.ieee802.org/3/dj/public/adhoc/electrical/23 1207/mellitz 3dj elec 01 23
+ 1207.pdf
+❑Added output SCMR dB as in mellitz 3dj elec 01 231207
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 5
+
+ Page 6
+
+Package “A” and “B” support
+
+ C O M 4 . 2 U P D AT E S
+
+❑Support for different Tx and Rx package
+ types in the same config sheet
+❑New keywords and syntax
+
+ PKG NAME PKGA 2023 PKGM TX RX
+
+❑PKG NAME corresponds to .START and Table 93A–3.STARTparameters PKG HiR CLASSB [2.8 5.6 6.7 9.4] dB
+ Parameter Setting Units Information .END package sections
+ package tl gamma0 a1 a2 [ 0.0005 0.00065 0.000293 ]
+ package tl tau 0.006141 ns/mm • Two names exact name required separated
+ by white spec (no brackets) package Z c [87.5 87.5 ; 95 95 ; 100 100; 78 78] Ohm
+ R d [ 50 50 ] Ohm [TX RX]
+❑.START and .END must be z pz p(NEXT)(TX) [[ 88 2424 3030 4545 ;; 22 22 22 2;2; 1.31.3 1.31.3 1.31.3 1.31.3 ;; 1.51.5 1.51.5 1.51.5 1.51.5 ]] mmmm [test[test cases]cases]
+ z p (FEXT) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] • in column A and in rows after the main body
+ z p (RX) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases]
+ C p [0.4e 4 0.4e 4] nF [TX RX] • in upper case
+ A v [ 0.4049 0.4114 0.4132 0.4173 ] V Vf=0.400
+ A fe [ 0.4049 0.4114 0.4132 0.4173 ] V Vf=0.399❑Original package sections are required
+ A ne [ 0.600 0.600 0.600 0.600] V Vf=0.400
+ but not used if PKG NAME is used .END
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 6
+
+ Page 7
+
+Main body for configurable packages
+
+ C O N F I G U R AT I O N S H E E T
+
+ Table 93A 1 parameters I/O control Table 93A–3 parameters
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units Information
+ f b 106.25 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [5e 4 0.00065 0.0003] rqd syntx
+ f min 0.05 GHz CSV REPORT 0 logical package tl tau 0.006141 ns/mm rqd syntx
+ Delta f 0.01 GHz RESULT DIR .\results\C2M {date}\ package Z c [92 92 ; 70 70; 80 80; 100 100] Ohm rqd syntx
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical z p select [3] rqd syntx
+ L s [0.13 0.15 0.14; 0.13 0.15 0.14 ] nH [TX RX] Port Order [ 1 3 2 4 ] z p (TX) [ 8 24 30 45 ; 1 1 1 1; 1 1 1 1 ; 0.5 0.5 0.5 0.5 ] mm rqd syntx
+ C b [0.3e 4 0.3e 4 ] nF [TX RX] RUNTAG C2M TP1a COM model z p (NEXT) [ 8 8 8 8; 0 0 0 0 ;0 0 0 0 ;0 0 0 0 ] mm rqd syntx
+ R d [ 50 50 ] Ohm [TX RX] COM CONTRIBUTION 0 logical z p (FEXT) [ 8 24 30 45 ; 1 1 1 1; 1 1 1 1 ; 0.5 0.5 0.5 0.5 ] mm rqd syntx
+ R 0 50 Ohm Operational z p (RX) [ 8 8 8 8; 0 0 0 0 ;0 0 0 0 ;0 0 0 0 ] mm rqd syntx
+ PKG NAME PKG HiR CLASSB PKG Module TX RX ERL Pass threshold 10 dB C p [0.4e 4 0.4e 4] nF rqd syntx
+ A v 0.413 V rqd syntx COM Pass threshold 3 db Floating Tap Control
+ A fe 0.413 V rqd syntx N bg 0 0 1 2 or 3 groups
+ A ne 0.608 V rqd syntx DER 0 2.00E 05 N bf 4 taps per group
+ L 4 T r 4.00E 03 ns N f 120 UI span for floating taps
+ M 32 FORCE TR 1 logical bmaxg 0.2 max DFE value for floating taps
+ filter and Eq Min VEO Test 0 mV B float RSS MAX 0.1 rss tail tap limit
+ f r 0.55 fb PMD type C2C N tail start 25 (UI) start of tail taps limit
+ c(0) 0.55 min Filter: Rx FFE
+ c( 1) [ 0.4:0.02:0 ] [min:step:max] ffe pre tap len 8 UI
+ c( 2) [ 0:.02:0.1 ] [min:step:max] T O 50 mUI ffe post tap len 24 UI
+ c( 3) 0 [min:step:max] samples for C2M 100 samples/UI ffe tap step size 0
+ c( 4) 0 [min:step:max] ffe main cursor min 1
+ c(1) 0 [min:step:max] EW 0 ffe pre tap1 max 1
+ N b 1 UI MLSE 0 ffe post tap1 max 1
+ b max(1) 0.75 As/dffe1 ffe tapn max 1
+ b max(2..N b) 1 As/dfe2..N b Noise, jitter UI ffe backoff 0
+ b min(1) 0 As/dffe1 sigma RJ 0.01 UI
+ b min(2..N b) 0.15 S As/dfe2..N b A DD 0.02 V^2/GHz TDR and ERL options
+ g DC [ 15:1:0] dB [min:step:max] eta 0 1.25E 08 dB TDR 1 logical
+ f z 59.03 GHz SNR TX 33 ERL 1 logical
+ f p1 59.03 GHz R LM 0.95 ERL ONLY 0 ns
+ f p2 106.25 GHz TR TDR 0.01
+ g DC HP [ 5:1:0] [min:step:max] minutes 3cwdfdj 2309 unapproved N 1000 logical
+ f HP PZ 1.328125 GHz benartsi 3dj 01 2311 TDR Butterworth 1
+ Butterworth 1 logical include in fr mli 3df 02 220316 beta x 0
+ Local Search 2 rho x 0.618
+sample adjustment [ 24 24] [ mn max ] TDR W TXPKG 0 UI
+ ts anchor 1 N bx 20
+ fixture delay time [ 0 0 ]
+ Tukey Window 1
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 7
+
+ Page 8
+
+Package spec is below the main body
+ C O N F I G U R AT I O N S H E E T
+
+ .START PKG LowR CLASSA [2.44 5.7] dB .START PKG Module
+
+ Table 93A–3 Table 93A–3 parameters
+ parameters
+ Parameter Setting Units Information Parameter Setting Units Information
+package tl gamma0 
+ [ 0.0005 0.00089 0.0002 ] package tl gamma0 a1 a2 [ 0.0005 0.00089 0.0002 ]
+ a1 a2
+ package tl tau 0.006141 ns/mm package tl tau 0.006141 ns/mm
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] Ohm package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] Ohm
+ R d [ 50 50 ] Ohm [TX RX] R d [ 50 50 ] Ohm [TX RX]
+ z p (TX) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] z p (TX) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (NEXT) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (NEXT) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] z p (RX) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ C p [0.4e 4 0.4e 4] nF [TX RX] z p (RX) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ A v [ 0.4057 0.4143 0.4143 0.4143] V Vf=0.400 C p [0.4e 4 0.4e 4] nF [TX RX]
+ A fe [ 0.4057 0.4143 0.4143 0.4143] V Vf=0.399 A v [ 0.4057 0.4057 0.4057 0.4057] V Vf=0.400
+ A ne [ 0.600 0.600 0.600 0.600] V Vf=0.400 A fe [ 0.4057 0.4057 0.4057 0.4057] V Vf=0.399
+ .END A ne [ 0.600 0.600 0.600 0.600] V Vf=0.400
+ .END
+ .START PKG HiR CLASSB [2.8 5.6 6.7 9.4] dB
+ Table 93A–3 .START PKG Null
+ parameters
+ Parameter Setting Units Information Table 93A–3 parameters
+package tl gamma0 
+ [ 0.0005 0.00065 0.000293 ] Parameter Setting Units Information
+ a1 a2
+ package tl tau 0.006141 ns/mm package tl gamma0 a1 a2 [5e 4 0.001 0.03]
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 78 78] Ohm
+ package tl tau 0.006141 ns/mm R d [ 50 50 ] Ohm [TX RX]
+ package Z c [92 92 ; 70 70; 80 80; 100 100] Ohm
+ z p (TX) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases]
+ R d [ 50 50 ] Ohm [TX RX]
+ z p (NEXT) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] z p (TX) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (NEXT) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] z p (FEXT) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (RX) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (RX) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases]
+ C p [0 0 ] nF [TX RX]
+ C p [0.4e 4 0.4e 4] nF [TX RX] A v 0.5 V Vf=0.400
+ A v [ 0.4049 0.4114 0.4132 0.4173 ] V Vf=0.400
+ A fe 0.5 V Vf=0.400
+ A fe [ 0.4049 0.4114 0.4132 0.4173 ] V Vf=0.399
+ A ne 0.61 V A ne [ 0.600 0.600 0.600 0.600] V Vf=0.400
+ .END .END
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 8
+
+ Page 9
+
+Summary
+
+❑Syntax added align capability for packages to baseline
+❑Other syntax added to improve TF investigations toward baseline
+❑Bug fix for Rx FFE
+ • not core to optimization method.
+❑Rx FFE hooks for next beta version added but not specified yet
+ • For consensus activity
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 9
+
+ Page 10
+
+Thank You!
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force

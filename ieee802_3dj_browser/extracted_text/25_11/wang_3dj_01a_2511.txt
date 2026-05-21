@@ -1,0 +1,98 @@
+Consideration of max wait timer
+
+ Page 1
+
+Consideration of max wait timer
+
+ Comment 315
+
+ Xuebo Wang, Guangcan Mi
+ Huawei
+
+November 2025 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Background
+
+• ILT function defined in Annex 178B relies on the
+ training control state diagram.
+
+• Necessity of timers during training has been widely
+ discussed via a list of contributions:
+ slavick 3dj 01 2501
+ ran 3dj 02a 2505
+ slavick 3dj 02 2507
+ lusted 3dj 02a 2509
+
+• max wait timer was added in D2.2 draft to limit the
+ time spent from TRAIN START to ISL READY.
+
+ November 2025 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+Potential Issues of max wait timer
+
+ Several cases are considered:
+ • No worries before ISL READY. Time spent from
+ TRAIN LOCAL to ISL READY with potential recovery is
+ included.
+ Dead loop may happen!
+ • Once entering ISL READY, no timer used to bound
+ ISL READYPATH READY. If local rts or remote rts keeps
+ false due to disconnected interfaces or broken ISLs elsewhere
+ over the path,
+  Path start up cannot be achieved before debugging.
+  A dead loop may exist when training frame lock is often lost and its
+ No timer！ recovery time never exceeds the limit of recovery timer with
+ max recovery events = 0.
+ (ISL READYRECOVERYTRAIN LOCAL…ISL READY)
+
+ How to solve these issues?
+
+ November 2025 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Possible Solution
+
+ Changes:
+ • Stop max wait timer in PATH READY instead of
+ ISL READY.
+ • Add “!max wait timer done” condition for the transition
+ from ISL READY to PATH READY or RECOVERY.
+ • Add new transition from ISL READY to FAIL when
+ max wait timer done = true.
+
+ Advantages:
+ • Indicate users to debug if ISL READY PATH READY
+ 
+ !max wait timer done has timeout to FAIL. !max wait timer done
+  Training will restart only after debugging. max wait timer done
+ A stop max wait timer
+ • max wait timer done makes effect for all possible
+ recovery loops.
+ • Minimum change to FSM.
+
+ November 2025 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+Summary
+
+• When local rts or remote rts keeps false due to disconnected interfaces or broken ISLs
+ elsewhere over the path, path start up cannot be achieved and a dead loop may exist.
+
+• Timeout for ISL READY PATH READY is helpful, indicating users to debug what
+ happens in the path. Training shall restart after debugging.
+
+• Proposal to solve the issues have been presented per slide 4.
+
+ November 2025 IEEE P802.3dj Task Force 5
+
+ Page 6
+
+Thanks!
+
+November 2025 IEEE P802.3dj Task Force 6

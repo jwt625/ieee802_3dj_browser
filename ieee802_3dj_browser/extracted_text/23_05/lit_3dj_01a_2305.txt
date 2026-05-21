@@ -1,0 +1,237 @@
+200 Gbps/Lane AUI C2C Considerations
+
+ Page 1
+
+200Gbps/Lane AUI C2C Considerations
+
+Tobey P. R. Li, Mau Lin Wu
+
+MediaTek
+
+IEEE P802.3dj Task Force
+
+May 2023
+
+ Page 2
+
+Supporter
+
+• Ali Ghiasi – Ghiasi Quantum/Marvell
+• Richard Mellitz – Samtec
+• Rick Rabinovich – Keysight Technologies
+
+ 2
+
+ Page 3
+
+Outline
+
+ AUI BER Status Recap
+ C2C Technical Considerations
+ Example of COM Parameters
+ Proposed Straw Poll
+
+ 3
+
+ Page 4
+
+Introduction
+
+• Current focus of AUI BER targets
+ – Trade off between AUI BER limit and
+ PMD BER limit
+
+ – Relationships among C2M BER
+ realistic, C2M channel characteristics,
+ and the C2M TX/RX complexity
+• Requirement of compatible host BER
+ budgets for both optic and DAC to
+ support “universal switch port”
+• This presentation will discuss the work
+ and decisions needed to progress C2C
+ interface type towards a baseline https://www.ieee802.org/3/dj/public/adhoc/electrical/23 0420/straw polls 3df
+ elec adhoc 230420.pdf
+ proposal
+
+ 4
+
+ Page 5
+
+Common C2C Applications
+
+ Require either intermediate retimers or intra box cabling
+• Extend pluggable module range
+
+ – Requirement of up to 10” electrical trace for
+ 51.2T switch with 90x90 package per
+ recommendation ghiasi 3df 01 2211
+• Support mezzanine card
+
+ Optical Module/Cu DAC
+
+ Host ASIC
+ Retimer
+ C2C C2M/CR
+
+ Optical Module/ Cu DAC
+ Retimer in the path for
+ Retimer
+ C2C C2M/CR • Optical ports: At least two AUIs (C2C+C2M) required
+ • Copper ports: At least one AUI C2C required
+
+ Host ASIC
+ Mezzanine
+ C2M/CR
+
+ 5
+
+ Page 6
+
+C2C BER Consideration: ASIC CDR Interconnection
+ Source: gustlin 3dj 01 2303
+
+ • Trade off between AUI BER limit and PMD BER limit have been illustrated in he 3df 01 2211 and ran 3dj elec 01 230420
+ • MAC link latency in according to the choice of FEC architecture have been compared in brown 3dj optx 01b 230413
+ • C2C AUI BER 1E 5 should be supported by Type 2 or Type 3 PHY
+ – AUI BER target (per segment) <= 2E 5 can only allow up to 1 AUI per Type 1 PHY Retimerless!!
+
+ 6
+
+ Page 7
+
+C2C BER Consideration: ASIC ASIC Interconnection
+
+ Type 1 PHY/BER
+
+ 2.4e 4
+
+ 2e 5 2e 5
+
+ • C2C AUI BER <= 2E 5 can be supported by Type 1 FEC
+
+ – BER target <= 1E 5: Up to 2 AUI C2C per Type 1
+
+ – BER target <= 2E 5: Up to 1 AUI C2C per Type 1
+ • Implement inner FEC at retimer may not be helpful
+
+ – Increasing coding gain will accelerate data rate requirement, especially for electrical interfaces
+
+ C2C AUI BER <= 1E 5 is recommended to support "universal port“, otherwise FEC termination required
+
+ 7
+
+ Page 8
+
+C2C Mezzanine Channel Topology
+
+• C2C construction based on PCB and one Mezzanine connector taken from
+ mellitz 3dj 04 2303 and mellitz 3dj elec 01 230504
+
+ – Electrical interconnect up to 400mm
+
+ – TP0 TP5 loss 20.x dB with a total length of 260mm
+• 802.3ck: TP0 TP5 loss 20 dB with a
+ total length of 250mm
+
+ 8
+
+ Page 9
+
+C2C Loss Consideration
+
+• TP0 TP5 IL range from 7.7 to 29 dB with 50 400mm reach shown in mellitz 3dj elec 01 230504
+• Package loss assumptions for 200G high radix applications
+
+ – benartsi 3df 01a 2211 uses best ABF conventional construction to lower package loss to 8+ dB
+
+ – ghiasi 3df 01 220927 suggests using wider traces to give us the path to 6 dB package loss
+
+ – li 3dj 02 2305 extracts a reference package model from the test package with 6 dB loss
+• C2C interface complexity will be somewhere between C2M and KR/CR
+• C2C die die loss and equalization complexity would probably like…
+
+ 1e 5 MLSE YES 33 36dB 
+ YES
+
+ End end FEC?
+ 40 dB Identical to 802.3dj KR objective proposal NO YES
+ 1e 4 MLSE
+ NO Bump Bump IL estimated based on li 3dj 01a 2303
+ FEC termination 33 36dB Bump Bump IL estimated based on mellitz 3dj elec 04a 230504
+ required at retimer
+ 9
+
+ Page 10
+
+COM Simulation
+
+ No MLSE
+• Test channels (25x): mellitz 3dj elec 01 230504
+• COM 4.0 used, COM spreadsheet in appendix
+
+ Exploratory of
+ Parameter 802.3ck C2C 802.3ck KR
+ 802.3dj C2C
+ DER 0 1E 5 1E 4 1E 5/2E 5/1E 4
+ SNR TX 33 33 33
+ R LM 0.95 0.95 0.95
+ TxFIR Length 5 (3 pre) 5 (3 pre) 6 (4 pre)
+ eta 0 2E 08 8.2E 09 8.2E 09
+ N b 6 12 24
+ MLSE N bg 0 3 6
+ N bf 3 3
+ N f 40 80
+ MLSE 0 0 0, 1
+
+ Changes from 802.3ck C2C are marked in green
+
+• This is NOT parameters proposal
+
+ – Example parameters give 3dB COM for
+ direction finding
+
+ 10
+
+ Page 11
+
+How to Proceed
+
+• 802.3ck C2C direction recap
+
+ – ghiasi 3ck 01 0719 addressed C2C applications with 2 classes of BER, Loss, and equalizer complexity
+
+ – Straw Poll 5 secured direction on the proposed C2C baseline without exceeding “end end FEC”
+ capability, see lusted 3ck 02 0719
+
+ C2C S & C2C L
+ C2C S
+
+ C2C L Use KR
+ https://www.ieee802.org/3/ck/public/19 07/minutes 3ck 0719.pdf
+
+ 11
+
+ Page 12
+
+Proposed Straw Poll
+
+• I would support a C2C baseline operating without FEC termination, as illustrated in
+ lit 3dj 01a 2305, slide 7 as the initial target for investigation
+• Y/N/A
+
+ 12
+
+ Page 13
+
+Appendix
+
+ Page 14
+
+Example COM Configuration for 200G/L C2C
+
+ 14
+
+ Page 15
+
+Thank you
+Questions and Discussions

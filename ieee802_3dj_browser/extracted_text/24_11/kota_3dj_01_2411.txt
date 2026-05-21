@@ -1,0 +1,128 @@
+Addressing Clause 184 D1.2 text for 800GBASE LR1
+
+ Page 1
+
+Addressing Clause 184 D1.2 text for
+ 800GBASE LR1
+
+(Support contribution for Comments 420, 422, 423,
+ 424, 425, 426)
+
+ Kishore Kota – Marvell
+
+ P802.3dj Plenary Meeting, Vancouver, Canada, Nov 2024
+
+ IEEE P802.3dj Task Force, Nov 2024 1
+
+ Page 2
+
+Comment 420: Naming of RX signals
+
+• Comment:
+ • ADC input signals in Figure 184 2 are labelled RX Ai, RX Aq, RX Bi and
+ RX Bq. I think the labels A/B are used to highlight the fact that the
+ polarization angle at the receiver is not necessarily aligned with the X/Y
+ polarizations at the transmitter. However, A/B are somewhat arbitrary and do
+ not clearly reflect the fact that those are orthogonal polarizations.
+• Suggested Remedy:
+ • Use H/V (for horizontal and vertical) instead of A/B because it is common to
+ use these letters in coherent DSPs instead of X/Y to indicate orthogonal
+ polarizations. i.e. use RX Hi, RX Hq, RX Vi, RX Vq. Same change would also
+ apply to uses of these names in 184.5.1 on page 508, lines 45, 47 and 51 and
+ in 184.5.2 on page 509, line 5 and 184.5.7 on page 510, line 10.
+
+ IEEE P802.3dj Task Force, Nov 2024 2
+
+ Page 3
+
+Comment 422/ 423:
+ Motion 5 from July’23 Plenary: Move to adopt BCH FEC as defined in
+ kota 3dj 01a 2307.pdf slides 6 18 as the baseline FEC specification for
+• Background: Permutation the single wavelength 10 km 800Gb/s optical PMD
+ function prerequisites
+ (updated):
+ • 20bit RS(544,514) symbol
+ alignment across lanes
+ • Partial lane reorder with lanes
+ from 800GBASE R PCS flow 0 in
+ lanes 0 15 and lanes from flow 1
+ in lanes 16 31
+ • Complete lane reorder and lane
+ de skew to RS(544,514) codeword
+ boundaries is optional
+ From kota 3dj 01a 2307
+
+ IEEE P802.3dj Task Force, Nov 2024 3
+
+ Page 4
+
+Comment 422/423 (contd)
+
+Comment 423 Comment 422
+• Clause 184.4.1 states: • Clause 184.4.2 states:
+“The alignment lock function shall “The lane reorder shall be
+be identical to that specified in identical to that specified in
+172.2.5.1.” 172.2.5.2.”
+ • However, clause 172.2.5.1 • However, clause 172.2.5.2 requires
+ requires a complete deskew of all a complete reorder of all PCS lanes
+ lanes • This complete reorder is not
+ • This deskew is not required and required and undesirable for low
+ undesirable for low complexity complexity modules
+ modules
+
+ IEEE P802.3dj Task Force, Nov 2024 4
+
+ Page 5
+
+Comment 422/423: Suggest remedy
+
+• Change 184.4.1 to the following:
+ 184.4.1 Alignment Lock and Deskew
+ The alignment lock and deskew function, when implemented, shall be
+ identical to the processes specified in 172.2.5.1 except that only a deskew to
+ 20 bit (i.e. dual RS(544,514) symbol) boundaries across all PCS lanes is required.
+
+• Change 184.4.2 to the following:
+ 184.4.2 Lane reorder
+ The lane reorder shall be identical to that specified in 172.2.5.2 except that
+ only a partial reorder is required such that the lanes from PCS flow 0 are
+ present in lanes 0 15 and the lanes from PCS flow 1 are present in lanes 16 31.
+ Complete reorder of lanes within each flow is optional.
+
+ IEEE P802.3dj Task Force, Nov 2024 5
+
+ Page 6
+
+Comment 424
+
+• In Clause 184.4.5
+ • Text says "Define parity[15:0] to be the coefficients of the computed parity
+ polynomial" where it is implied but not stated that parity[15] corresponds to
+ p15 in Equation (184 2). This should be stated precisely to eliminate any
+ ambiguity.
+
+• Suggested Remedy:
+ • Replace this text with: "Define parity[15:0] to be the coefficients of the
+ computed parity polynomial where parity[15] corresponds to p15 in Equation
+ (184 2) and so on."
+
+ IEEE P802.3dj Task Force, Nov 2024 6
+
+ Page 7
+
+Comment 425
+
+• In 184.4.6
+ • Text implies but does not state what the bits circo[j] should be for j=110 to
+ 125.
+
+• Suggested Remedy:
+ • Add “encodeo[j] is assigned to circo[j] for j=110 to 125”
+
+ IEEE P802.3dj Task Force, Nov 2024 7
+
+ Page 8
+
+Thank you!
+
+ IEEE P802.3dj Task Force, Nov 2024 8

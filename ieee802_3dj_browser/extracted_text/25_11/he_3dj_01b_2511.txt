@@ -1,0 +1,204 @@
+Transmitter Spec. with Tx DP
+
+ Page 1
+
+Transmitter Spec. with Tx DP
+(Comments 432, 433, 434, 435)
+
+Michael He, Penny Xu, and Rang Chen (Ryan) Yu
+
+TeraHop
+
+ Page 2
+
+Supporters
+
+ • Fabio Bottoni Cisco
+ • Marco Mazzini Cisco
+ • Roberto Rodes Coherent
+
+ IEEE 802.3dj Nov. Plenary 1
+
+ Page 3
+
+Background Information
+
+ • Most 802.3dj PMDs are based on IMDD technology
+ • With baud rate increase, fiber chromatic dispersion (CD) tolerance decreases rapidly as
+ inverse of baud rate ^2, dispersion penalty becoming important factor to consider
+ • Within current 802.3dj, CD penalty is expressed as I TDECQ – TECQ I (see 802.3dj draft 2.2),
+ and Transmitter power specification is intimately tied to max (TECQ, TDECQ) as additional
+ power budget
+ • Recent progress in 802.3dj included introduction of Block error test and “Functional receiver”
+ to strengthen robustness of product specification, test and interoperability
+ • In this work, we provide test data on product samples comparing actual optical fiber
+ dispersion penalties based on TDECQ TECQ, bit error ratio based receiver sensitivity penalty,
+ and block error ratio based receiver sensitivity penalty
+ • Finally, we propose a Tx DP definition, and Tx OMA power specification based on Tx DP
+ definition
+
+ IEEE 802.3dj Nov. Plenary 2
+
+ Page 4
+
+Terminology and Testing Methodology of CD Penalty
+ • Define terminology:
+ • CDP TDECQ TECQ: CD penalty characterized by delta of TDECQ and TECQ, aka TDECQ – TECQ
+ • CDP Rx BER Sens: CD penalty characterized by delta of pre FEC bit error ratio (BER) based Rx Sens w/ and
+ w/o CD fiber
+ • CDP Rx BLER Sens: CD penalty characterized by delta of post FEC block error ratio (BLER) based Rx Sens,
+ which be derived by Rx input OMA power for two threshold error histogram curves w/ and w/o CD fiber
+
+ Test results of CDP Rx BLER Sens Test results of CDP Rx BER Sens
+ 1.0E+00 1.0E 02
+ 1.0E 01 BER of 2.28e 4 BER B2B
+ 1.0E 02
+ a. 6.46dBm CD=0ps/nm BER w/ CD fiber 1.0E 03
+ 1.0E 03
+ 1.0E 04 b. 5.33dBm CD= 26.23ps/nm Occurence 1.0E 05BER CD penalty
+ of 1.0E 06
+ 1.0E 04 1.0E 07
+ 1.0E 08Pre FEC
+ 1.0E 09
+ 1.0E 05 1.0E 10 Probability
+ 1.0E 11
+ 1.0E 12
+ 1.0E 13
+ 1.0E 06
+ 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+ Input OMA (dBm) Number of symbol error in codeword
+ IEEE 802.3dj Nov. Plenary 3
+
+ Page 5
+
+Test Setup and CD Configuration
+
+ Test Setup Diagram
+
+ Bypass for B2B
+ MCB Ref Rx w/ 15 tap FFE only
+ PPG/ED 200G/L FR4 Tx DCA or w/ 15 tap FFE + 1 tap DFE
+ Short +/ CD fiber or w/ 2 DSP vendors BW: 53.125GHz
+ cable BERT w/ SiPho & EML Rx VOA
+
+ Zero dispersion point (nm) Dispersion slope (ps/nm^2 km)
+
+ Positive CD fiber 1300.3 1301.2 0.090
+
+ Negative CD fiber 1324.8 1325.7 0.091
+
+ Fiber WL
+ 5km@1271nm 3km@1271nm +2km@1311nm +2km@1331nm +3km@1331nm +5km@1331nm
+ combinations
+ CD (ps/nm) 26.23 15.74 2.02 5.57 8.35 13.92
+
+ IEEE 802.3dj Nov. Plenary 4
+
+ Page 6
+
+3 Types of CDP Comparisons
+• DUT: A Sipho MZM based 200G/L FR4 TRx module with the DSP from vendor A
+• Measurement points collected at different dispersion values by setting up proper fiber wavelength
+ combinations
+• Much higher penalties with CDP TDECQ TECQ vs. CDP Rx BER Sens and CDP Rx BLER Sens
+
+ Tx CD penalties with 3 methodologies
+ 5.5
+ 5.0 (TDECQ=6.85dB) CDP Rx BER Sens
+ 5
+ 4.5 CDP Rx BLER Sens
+ 4 CDP TDECQ TECQ (FFE only)
+ (dB 3.5 CDP TDECQ TECQ (FFE+DFE)
+ 3
+ Penalty 2.5
+ Max Tx CD penalty allocation
+ CD 2
+ 1.5 1.2
+ 1 1.1
+ 0.5
+ 0
+ CD min LR4 CD min FR4 CD max LR4 CD Max FR4
+ 0.5
+ 30 20 10 0 10 20
+ CD (ps/nm)
+
+ IEEE 802.3dj Nov. Plenary 5
+
+ Page 7
+
+CDP for SiPho MZM and InP EML Based Transceiver Samples
+ • DUTs: SiPho MZM and InP EML based 200G/L FR4 modules
+ • Both DUTs are with DSPs from vendor B to keep Rx with similar performance
+ • SiPho Tx showed more stable operations over the full range of dispersion at lower CDP
+ • EML sample: CDP TDECQ TECQ much higher vs. CDP Rx BER Sens near CD Max FR4
+
+ Sipho EML
+ 5.5 5.5
+ CDP Rx BER Sens CDP Rx BER Sens
+
+ 4.5 4.5 CDP TDECQ TECQ (FFE+DFE) CDP TDECQ TECQ (FFE+DFE)
+
+ CDP TDECQ TECQ (FFE only) CDP TDECQ TECQ (FFE only)
+ 3.5 (dB) 3.5 (dB)
+
+ 2.5 2.5 penalty penalty
+ CD CD 1.5 1.5
+
+ 0.5 0.5
+
+ CD min LR4 CD min FR4 CD max LR4 CD Max FR4 CD min LR4 CD min FR4 CD max LR4 CD Max FR4
+ 0.5 0.5
+ 30 25 20 15 10 5 0 5 10 15 20 30 25 20 15 10 5 0 5 10 15 20
+ CD (ps/nm) CD (ps/nm)
+
+ IEEE 802.3dj Nov. Plenary 6
+
+ Page 8
+
+Test Results Discussions
+
+ • Test results for Tx CD penalties with 3 methodologies presented
+ • CDP TDECQ TECQ
+ • CDP Rx BER Sens
+ • CDP Rx BLER sens
+ • CDP TDECQ TECQ much higher vs. CDP Rx BER Sens, CDP Rx BLER sens (or even not
+ be measurable) at both positive and negative CD boundaries
+ • Artificially high CDP TDECQ TECQ unnecessarily drive higher Tx Power requirements,
+ therefore drive higher cost
+
+ • Propose to specify Tx OMA min requirements based on CDP Rx BLER Sens
+ • Propose to define a new term
+ • Tx DP = max (CDP Rx BLER sens, 0)
+
+ IEEE 802.3dj Nov. Plenary 7
+
+ Page 9
+
+Comments and Suggested Remedy for 802.3dj D2.2
+
+ • In Table 183–6 800GBASE FR4/LR4:
+
+ • Replace max(TECQ, TDECQ) with TECQ + Tx DP
+
+ • Replace TDECQ – TECQ with Tx DP
+
+ • Replace TDECQ with TECQ + Tx DP
+
+ • In clause 183.9.9 (TFSEH)
+ • Add a new definition 0 <= Tx DP allocation <= 2.5dB
+
+ • Replace max(DUT TECQ, DUT TDECQ) with DUT TECQ + Tx DP allocation
+
+ • The functional receiver (FRx) is a VOA followed by an optical receiver (ORx) that complies with optical PMD
+
+ characteristics.
+
+ • VOA level = Tx DUT power budget Test SMF power budget ORx TECQ allocation Test margin
+ = (Channel insertion loss Test SMF loss) + (MPI+DGD penalty allocation Test SMF MPI+DGD penalty)
+ + (Tx DP allocation Test SMF DUT CD) + DUT TECQ ORx TECQ allocation Test margin
+
+ IEEE 802.3dj Nov. Plenary 8
+
+ Page 10
+
+THANK YOU

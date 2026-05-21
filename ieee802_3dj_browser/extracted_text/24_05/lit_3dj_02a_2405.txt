@@ -1,0 +1,214 @@
+Choosing an optimum reference receiver for 200Gbps/L C2M
+
+ Page 1
+
+Choosing an Optimum Reference Receiver
+for 200Gbps/Lane C2M
+
+Tobey P. R. Li, Mau Lin Wu
+
+MediaTek
+
+IEEE P802.3dj Task Force
+
+May 2024
+
+ Page 2
+
+Outline
+
+ Background and Introduction
+ Update to C2M Link Simulation based on COM 4.5beta3
+ Reference Receiver Parameters Study
+ Proposed Changes to Table 176E–7
+
+ 2
+
+ Page 3
+
+Background and Introduction
+
+• A wide range of reference receiver parameters were used for C2M analysis
+
+• In 802.3dj D1.0, lots of TBDs are gated by C2M IL budget
+
+• Investigation highlights
+
+ – C2M ILdd target: [28:2:34] dB
+
+ – Number of Rx FFE fixed position taps: [8:4:24]
+
+ – Number of pre cursor taps: [4:6]
+
+ – Requirement of Rx FFE floating taps: [0:1] banks
+
+ 3
+
+ Page 4
+
+• Host package model follows 802.3dj D1.0 Table 179–15Channel Test Cases
+ • Module package uses Class A model except z p(1) = 8 and
+• Channel source: Tools & Channels z p(2) = 0 for both Test 1 and Test 2
+
+ C2M Channel Source Test Cases
+
+ rabinovich 3df 01 2209 3
+
+ rabinovich 3df 02 2209 3
+
+ rabinovich 3dj 02 230116 1
+
+ rabinovich 3dj 03 230116 1
+
+ shanbhag 3dj 03 2305 6
+
+ akinwale 3dj 02 2307 28
+ 6.141e 3 akinwale 3dj 03 2307 27
+
+ akinwale 3dj 04 2307 28
+
+ lim 3dj 01 230629 1
+
+ lim 3dj 02 230629 1
+
+ weaver 3dj elec 02 230831 32 6.141e 3
+
+ lim 3dj 06 2309 1
+
+ gore 3dj elec 02 231026 18
+
+ kareti 3dj elec 02 240111 60
+
+ 4
+ Total 210
+
+ Page 5
+
+COM Configuration
+
+• Simulator: COM 4.5beta3
+
+ 
+
+ Was 0.45 in lit 3dj 01a 2403
+
+ 5
+
+ Page 6
+
+COM vs RX FFE Pre Tap Length
+
+ For this set of data
+ • N fix = 8
+ • N g = 0
+ • MLSE = 0
+
+• Further increasing number of pre taps from 5 is less helpful
+
+ Removed
+ 512 Radix channels
+
+ Pass criteria: COM = 3dB & Channel bump to bump IL <= ILdd target 6
+
+ Page 7
+
+COM vs RX FFE Fixed Tap Length
+
+ For this set of data
+ • d w = 5
+ • N g = 0
+ • MLSE = 0
+
+ N fix = 8 can cover 98% channels with ILdd target <= 32
+
+ Removed
+ 512 Radix channels
+
+ Pass criteria: COM = 3dB & Channel bump to bump IL <= ILdd target 7
+
+ Page 8
+
+COM with Floating Tap Enabled
+
+• Floating taps can provide higher flexibility and can use a fewer taps to achieve
+ comparable performance than using fixed taps only
+
+For this set of data
+ • d w = 5
+ • N f = 4
+ • N max = 60
+ • MLSE = 0
+
+ Pass criteria: COM = 3dB & Channel bump to bump IL <= ILdd target
+
+ 8
+
+ Page 9
+
+Choosing An Optimum Reference Receiver
+
+ d w N fix N g N f N max MLSE EQ Power Associated CH ILdd Budget
+
+FFE Fixed Tap Only 5 8 0 0 Low <= 30 dB
+
+FFE Fixed Tap Only 5 20 0 0 High <= 32 dB
+
+FFE Fixed Taps + Floating Taps 5 8 1 4 60 0 Med <= 32 dB
+
+ Removed 512 Radix channels 9
+
+ Page 10
+
+Proposal 0.58 fb 62GHz
+
+ 0:0.02:0.12
+• Proposed COM parameter values to Table 176E–7
+ 0.34:0.02:0
+
+ 0.5
+
+ 0.2:0.02:0
+
+ Same with Table 179–15
+ (Host side)
+
+ 6:1:0 50
+
+ fb/2.5
+ fb/80
+ fb/2.5
+ fb
+ 32 fb/80
+ 0.413
+ 0.413
+ 0.608 5814 0.004
+ 60
+
+ 1.25E 8
+ 33
+ 0.75
+ 0
+
+ 0.95 10
+
+ Page 11
+
+Appendix
+
+ Page 12
+
+COM vs DER0
+
+• For this set of data, d w = 5, N fix = 8, N g = 0, and MLSE = 0
+
+• All the channels can comfortably exceed COM of 3dB with FEC termination
+ (DER0 = 2E 4)
+
+ Pass criteria: COM = 3dB & Channel bump to bump IL <= ILdd target
+
+ 12
+
+ Page 13
+
+Thank you
+Questions and Discussions

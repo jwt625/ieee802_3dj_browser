@@ -1,0 +1,523 @@
+Brief on aspects of COM configuration for 200 Gb/s PAM 4 How to get what you want!
+
+ Page 1
+
+Brief on aspects of COM configuration for 200 Gb/s PAM 4
+
+How to get what you want!
+
+Richard Mellitz, Samtec
+September 2023
+
+Campinas, Brazil
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+
+ Page 2
+
+Contents
+
+Intent, Thumbnail, and Caveats
+KR/CR and C2M splash shots
+Parameter organization
+ • Operational Section: KR/CR & C2M
+ • Rx FFE Section
+ • Tx FFE, Fixed Tap DFE, and Rx Filter Section
+ • Die Source Drive Section
+ • Floating DFE Taps Section
+ • Package Section
+ • Continuous Time Filter (CTF) Section
+ • Noise and Jitter Section
+ • CR Added Host Interconnect Section
+ • Frequency Domain Section
+ • Control Section (in backup)
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 2
+
+ Page 3
+
+Intent, Thumbnail, and Caveats
+
+This presentation is relevant for IEEE802.3dj 200Gb/s per lane
+Values in the COM configuration spreadsheet are only starting points
+ • In general, values may be considered conservative estimates
+ • The idea is to start relative channel design evaluation
+ • Understand this is unofficial and parameters will change
+COM spreadsheet is organized as adjacent cell pairs
+ • The left cell is a keyword, and the right is its value
+ • The pair is position independent
+The name of the COM configuration tab name must be “COM Settings”
+What is included
+ • How parameters interact
+ • Which parameters need refinement and proposals for baseline
+What is not included
+ • Individual syntax and detailed descriptions
+What is needed
+ • baseline proposals or straw polls for sections as listed in the following slides
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 3
+
+ Page 4
+
+KR/CR tp0d to tp5d starting point
+
+ S P L A S H V I E W
+
+ Table 93A 1 parameters I/O control Table 93A–3 parameters SAVE CONFIG2MAT 0
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units Information Receiver testing
+ f b 106.25 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [0 0.0008455 0.000340225] RX CALIBRATION 0 logical
+ f min 0.05 GHz CSV REPORT 0 logical package tl tau 0.00644805 ns/mm Sigma BBN step 5.00E 03 V
+ Delta f 0.01 GHz RESULT DIR .\results\CACR set1 {date}\ package Z c [92 92 ; 70 70; 80 80; 100 100] Ohm ICN parameters
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical z p select [ 1 2 3 ] [test cases to run] f v 0.278 Fb
+ L s [0.13 0.15 0.14; 0.13 0.15 0.14 ] nH [TX RX] Port Order [ 1 3 2 4 ] z p (TX) [ 6 31 41 ; 1 1 1; 1 1 1 ; 0.5 0.5 0.5 ] mm [test cases] f f 0.278 Fb
+ C b [0.3e 4 0.3e 4 ] nF [TX RX] RUNTAG KR set1 eval z p (NEXT) [ 8 29 39 ; 1 1 1; 1 1 1 ;0.5 0.5 0.5 ] mm [test cases] f n 0.278 Fb
+ R 0 50 Ohm COM CONTRIBUTION 1 logical z p (FEXT) [ 6 31 41 ; 1 1 1; 1 1 1 ; 0.5 0.5 0.5 ] mm [test cases] f 2 61.625 GHz
+ R d [ 45 45] Ohm [TX RX] z p (RX) [ 8 29 39 ; 1 1 1; 1 1 1 ;0.5 0.5 0.5 ] mm [test cases] A ft 0.450 V
+ A v 0.386 V vp/vf= TDR and ERL options C p [0.5e 4 0.5e 4] nF [TX RX] A nt 0.450 V
+ A fe 0.386 V vp/vf= TDR 1 logical
+ A ne 0.6 V ERL 1 logical Filter: Rx FFE Parameter Setting
+ L 4 ERL ONLY 0 ns ffe pre tap len 6 UI board tl gamma0 a1 a2 0 6.44084e 4 3.6036e 05 1.4 db/in @ 53.125G
+ M 32 TR TDR 0.01 ffe post tap len 25 UI board tl tau 5.790E 03 ns/mm
+ filter and Eq N 4000 logical ffe tap step size 0 board Z c 100 Ohm
+ f r 0.58 fb TDR Butterworth 1 ffe main cursor min 0.7 z bp (TX) 32 mm
+ c(0) 0.55 min beta x 0 ffe pre tap1 max 0.7 z bp (NEXT) 32 mm
+ c( 1) [ 0.3:0.05:0 ] [min:step:max] rho x 0.618 ffe post tap1 max 0.7 z bp (FEXT) 32 mm
+ c( 2) [ 0:.05:0.1 ] [min:step:max] TDR W TXPKG 0 UI ffe tapn max 0.7 z bp (RX) 32 mm
+ c( 3) 0 [min:step:max] N bx 20 C 0 [0.2e 4 0] nF
+ c( 4) 0 [min:step:max] fixture delay time [ 0 0 ] Operational C 1 [0.2e 4 0] nF
+ c(1) 0 [min:step:max] Tukey Window 1 ERL Pass threshold 10 dB Include PCB 0 logical
+ N b 1 UI Noise, jitter COM Pass threshold 3 db Seletions (rectangle, gaussian,dual rayleigh,triangle
+ b max(1) 0.75 As/dffe1 sigma RJ 0.01 UI DER 0 1.00E 04 Histogram Window Weight gaussian selection
+b max(2..N b) 0.3 As/dfe2..N b A DD 0.02 V^2/GHz T r 0.00400 ns Qr 0.02 UI
+ b min(1) 0 As/dffe1 eta 0 4.00E 09 dB FORCE TR 1 logical
+b min(2..N b) 0.15 S As/dfe2..N b SNR TX 33 PMD type C2C Floating Tap Control
+ g DC [ 15:1: 3] dB [min:step:max] R LM 0.95 EW 1 N bg 0 0 1 2 or 3 groups
+ f z 25.16 GHz MLSE 0 logical N bf 4 taps per group
+ f p1 40.00 GHz ts anchor 1 N f 80 UI span for floating taps
+ f p2 56.00 GHz benartsi 3df 01a 2211 sample adjustment [ 8 8 ] bmaxg 0.2 max DFE value for floating taps
+ g DC HP [ 5:1:0] [min:step:max] mli 3df 02 220316 Local Search 2 B float RSS MAX 0.1 rss tail tap limit
+ f HP PZ 1.328125 GHz N tail start 25 (UI) start of tail taps limit
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 4
+
+ Page 5
+
+C2M tp0d toTP1a at die starting point
+
+ S P L A S H V I E W
+
+ Table 93A 1 parameters I/O control Table 93A–3 parameters SAVE CONFIG2MAT 0
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units Information Receiver testing
+ f b 106.25 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [0 0.0008455 0.000340225] RX CALIBRATION 0 logical
+ f min 0.05 GHz CSV REPORT 1 logical package tl tau 0.00644805 ns/mm Sigma BBN step 5.00E 03 V
+ Delta f 0.01 GHz RESULT DIR .\results\C2M {date}\ package Z c [92 92 ; 70 70; 80 80; 100 100] Ohm ICN parameters
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical z p select [ 1 2 3] [test cases to run] f v 0.588 Fb
+ L s [0.13 0.15 0.14; 0.13 0.15 0.14 ] nH [TX RX] Port Order [ 1 3 2 4 ] z p (TX) [ 6 31 41 ; 1 1 1; 1 1 1 ; 0.5 0.5 0.5 ] mm [test cases] f f 0.278 Fb
+ C b [0.3e 4 0.3e 4 ] nF [TX RX] RUNTAG C2M TP1a COM model z p (NEXT) [ 8 8 8; 0 0 0 ; 0 0 0 ; 0 0 0 ] mm [test cases] f n 0.278 Fb
+ R 0 50 Ohm COM CONTRIBUTION 1 logical z p (FEXT) [ 6 31 41 ; 1 1 1; 1 1 1 ; 0.5 0.5 0.5 ] mm [test cases] f 2 61.625 GHz
+ R d [ 45 45] Ohm [TX RX] z p (RX) [ 8 8 8; 0 0 0 ; 0 0 0 ; 0 0 0 ] mm [test cases] A ft 0.450 V
+ A v 0.386 V vp/vf= TDR and ERL options C p [0.5e 4 0.5e 4] nF [TX RX] A nt 0.450 V
+ A fe 0.386 V vp/vf= TDR 1 logical
+ A ne 0.6 V ERL 1 logical Filter: Rx FFE Parameter Setting
+ L 4 ERL ONLY 0 ns ffe pre tap len 6 UI board tl gamma0 a1 a2 [0 6.44084e 4 3.6036e 05] 1.4 db/in @ 53.125G
+ M 32 TR TDR 0.01 ffe post tap len 25 UI board tl tau 5.790E 03 ns/mm
+ filter and Eq N 2000 logical ffe tap step size 0 board Z c 100 Ohm
+ f r 0.58 fb TDR Butterworth 1 ffe main cursor min 0.7 z bp (TX) 32 mm
+ c(0) 0.55 min beta x 0 ffe pre tap1 max 0.7 z bp (NEXT) 32 mm
+ c( 1) [ 0.3:0.05:0 ] [min:step:max] rho x 0.618 ffe post tap1 max 0.7 z bp (FEXT) 32 mm
+ c( 2) [ 0:.05:0.1 ] [min:step:max] TDR W TXPKG 0 UI ffe tapn max 0.7 z bp (RX) 32 mm
+ c( 3) 0 [min:step:max] N bx 0 C 0 [0.2e 4 0] nF
+ c( 4) 0 [min:step:max] fixture delay time [ 0 0 ] Operational C 1 [0.2e 4 0] nF
+ c(1) 0 [min:step:max] Tukey Window 1 ERL Pass threshold 10 dB Include PCB 0 logical
+ N b 1 UI Noise, jitter COM Pass threshold 3 db Seletions (rectangle, gaussian,dual rayleigh,triangle
+ b max(1) 0.75 As/dffe1 sigma RJ 0.01 UI VEC Pass threshold 10 db Histogram Window Weight gaussian selection
+b max(2..N b) 0.3 As/dfe2..N b A DD 0.02 UI DER 0 1.33E 05 Qr 0.02 UI
+ b min(1) 0 As/dffe1 eta 0 1.25E 08 V^2/GHz T r 4.00E 03 ns Floating Tap Control
+b min(2..N b) 0.15 S As/dfe2..N b SNR TX 33 dB FORCE TR 1 logical N bg 0 0 1 2 or 3 groups
+ g DC [ 15:1: 3] dB [min:step:max] R LM 0.95 Min VEO Test 0 mV N bf 4 taps per group
+ f z 25.16 GHz PMD type C2C N f 80 UI span for floating taps
+ f p1 40.00 GHz EH min 5 Value bmaxg 0.2 max DFE value for floating taps
+ f p2 56.00 GHz EH max 1000 Value B float RSS MAX 0.1 rss tail tap limit
+ g DC HP [ 5:1:0] [min:step:max] T O 50 mUI N tail start 25 (UI) start of tail taps limit
+ f HP PZ 1.328125 GHz samples for C2M 100 samples/UI
+ ts anchor 1 benartsi 3df 01a 2211
+ sample adjustment [ 8 8 ] mli 3df 02 220316
+ EW 1 ran 3dj elec 02 230622
+ MLSE 0
+ Local Search 2
+
+ Previously COM for CM2 was not specified
+ Only used for standards development
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 5
+
+ Page 6
+
+Operational Section: KR/CR
+
+ Operational
+ • Needs proposal for baseline ERL Pass threshold 10 dB
+ • Historical COM Pass threshold 3 dB
+ • C2M will have different DER 0 DER 0 1.00E 04
+ • Needs proposal for baseline T r 0.00400 ns
+ FORCE TR 1 • Needed for backward compatibility
+
+ PMD type C2C • Default
+ EW 1 •• PlotsPlots eyeeye diagramdiagram atat DER 0DER 0
+ •• DoDo notnot useuse yetyet MLSE 0
+
+ ts anchor 1 •• PulsePulse peakpeak anchoranchor
+ sample adjustment [ 8 8 ] samples •• DataData suggestsuggest +/ +/ 88 samplessamples isis enoughenough
+ Local Search 2 •• SpeedsSpeeds upup executionexecution
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 6
+
+ Page 7
+
+Operational Section: C2M
+
+ T H I S F O R E VA L U AT I O N AT T H E M O D U L E D I E
+
+ Operational
+ ERL Pass threshold 10 dB
+COM Pass threshold 3 db
+VEC Pass threshold 10 db • Enables VEC and EH to be reported
+ DER 0 1.33E 05 • ran 3dj elec 02 230622
+ T r 4.00E 03 ns
+ FORCE TR 1 logical
+ Min VEO Test 0 mV
+ PMD type C2C • Eventually this will be C2M
+ EH min 5 Value C2C will use COM as pass/fail but
+ EH max 1000 Value because VEC threshold is specified VEC
+ T O 50 mUI and EH will be reported
+ samples for C2M 100 samples/UI
+ • Pulse peak anchor ts anchor 1
+ • Data suggest +/ 8 samples is enoughsample adjustment [ 8 8 ]
+ • Plots eye diagram at DER 0 EW 1
+ MLSE 0 • Do not use yet
+ Local Search 2 • Speeds up execution
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 7
+
+ Page 8
+
+Rx FFE Section – do not use with DFE 1
+
+ K R / C R A N D C 2 M
+
+ Filter: Rx FFE
+
+ ffe pre tap len 6 • Number or pre cursor taps Both 0
+ disables Rx
+ Up to 60 has been
+ ffe post tap len 25 FFE • Number or post cursor taps suggested
+ ffe tap step size 0 • 0 is infinite resolution
+
+ffe main cursor min 0.7
+
+ ffe pre tap1 max 0.7 Starting point.
+ Proposals needed.
+ ffe post tap1 max 0.7
+
+ ffe tapn max 0.7
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 8
+
+ Page 9
+
+Tx FFE, Fixed Tap DFE, and Rx Filter Section
+
+ K R / C R A N D C 2 M
+
+ • f r is the Butterworth filter cutoff
+ filter and Eq • Trend values are between 0.5 and 0.6
+ f r 0.58 fb • This is used in combination with the CTF
+ c(0) 0.55 min • Need proposals for baseline
+ c( 1) [ 0.3:0.05:0 ] [min:step:max] • When Rx FFE is used the Tx FFE has less effect
+ c( 2) [ 0:.05:0.1 ] [min:step:max] on COM
+ • The compute time is direction proportional
+ 0 [min:step:max]
+ c( 3) to the total number of FFE tap setting
+ c( 4) 0 [min:step:max] • Need proposals for baseline
+ c(1) 0 [min:step:max] • Number and range for Tx FFE
+
+ N b 1 UI
+ • Starting point is 1 DFE tap( N b) b max(1) 0.75 As/dffe1
+ • b max may be different when MLSE is used
+b max(2..N b) 0.3 As/dfe2..N b
+ • Need proposals for baseline
+ b min(1) 0 As/dffe1 • Do not mix DFE with N b 1 and Rx FFE
+b min(2..N b) 0.15 S As/dfe2..N b
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 9
+
+ Page 10
+
+Floating DFE Taps Section
+
+D I S A B L E I F R X F F E I S U S E D
+
+ Floating Tap Control
+ • N bg = 0 disables N bg 0 0 1 2 or 3 groups
+
+ N bf 4 taps per group
+
+ N f 80 UI span for floating taps
+
+ bmaxg 0.2 max DFE value for floating taps
+
+ B float RSS MAX 0.1 rss tail tap limit
+
+ N tail start 25 (UI) start of tail taps limit
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 10
+
+ Page 11
+
+Die Source Drive Section:
+Load and drive voltage for an ideal voltage source in a series
+load (Rd) configuration
+
+M L I 3 D F 0 2 2 2 0 3 1 6 ( K R / C R A N D C 2 M )
+
+ Parameter Setting Units Information
+
+ f b 106.25 GBd
+
+ f min 0.05 GHz
+ Delta f 0.01 GHz Die load model
+ Values are trending and
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX]
+ from mli 3df 02 220316
+ L s [0.13 0.15 0.14; 0.13 0.15 0.14 ] nH [TX RX]
+
+ C b [0.3e 4 0.3e 4 ] nF [TX RX]
+ Do not change R 0. COM now adjusts for s parameter
+ R 0 50 Ohm reference
+ R d [ 45 45] Ohm [TX RX] These are computed from
+ A v 0.386 V Vf package, die load, and Vf
+ A fe 0.386 V Vf In general, if Vf is constant
+ A ne 0.6 V lower R d  lower A v
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 11
+
+ Page 12
+
+Package Section:
+ similar to benartsi 3df 01a 2211
+ TA S K F O R C E R E S O L U T I O N N E E D E D
+
+ Table 93A–3 parameters
+
+ Parameter Setting Information
+
+package tl gamma0 a1 a2 [0 0.0008455 0.000340225]
+
+ package tl tau 0.00644805
+
+ package Z c [92 92 ; 70 70; 80 80; 100 100]
+ z p select [ 1 2 3 ] [test cases to run] 2 dB 7 dB 9 dB
+
+ z p (TX) [ 6 31 41 ; 1 1 1; 1 1 1 ; 0.5 0.5 0.5 ] [test cases]
+ z p (NEXT) [ 8 29 39 ; 1 1 1; 1 1 1 ;0.5 0.5 0.5 ] [test cases] For C2M: [ 8 8 8; 0 0 0 ; 0 0 0 ; 0 0 0 ]
+
+ z p (FEXT) [ 6 31 41 ; 1 1 1; 1 1 1 ; 0.5 0.5 0.5 ] [test cases]
+ z p (RX) [ 8 29 39 ; 1 1 1; 1 1 1 ;0.5 0.5 0.5 ] [test cases] For C2M: [ 8 8 8; 0 0 0 ; 0 0 0 ; 0 0 0 ]
+
+ C p [0.5e 4 0.5e 4] [TX RX]
+
+ R d [ 45 45 ] [TX RX]
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 12
+
+ Page 13
+
+Package Section:
+similar to mli 3df 02 220316
+TA S K F O R C E R E S O L U T I O N N E E D E D
+
+ Table 93A–3 parameters
+
+ Parameter Setting Units Information
+
+package tl gamma0 a1 a2 [0.0005 0.00089 0.0002]
+
+ package tl tau 0.006141 ns/mm
+
+ package Z c [87.5 87.5 ; 92.5 92.5 ] Ohm
+ [test cases to z p select [ 1 2 ] 2.3 dB 5.8 dB
+ run]
+ z p (TX) [ 12 33; 1.8 1.8 ] mm [test cases]
+ z p (NEXT) [ 12 31; 1.8 1.8 ] mm [test cases] For C2M: [ 8 8 ; 0 0 ]
+
+ z p (FEXT) [ 12 33; 1.8 1.8 ] mm [test cases]
+ z p (RX) [ 12 31; 1.8 1.8 ] mm [test cases] For C2M: [ 8 8 ; 0 0 ]
+
+ C p [0.3e 4 0.3e 4] nF [TX RX]
+
+ R d [ 46.25 46.25] Ohm [TX RX]
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 13
+
+ Page 14
+
+Continuous Time Filter (CTF) Section
+
+ S TA R T I N G P O I N T S I M I L A R T O TA B L E 1 2 0 G 11
+
+ g DC [ 15:1: 3] dB [min:step:max]
+ • These setting are for a unity gain (at Fb/2) CTF f z 25.16 GHz Fb//4.223
+ • The CTF range sweep may be reduced if Rx FFE is f p1 40.00 GHz Fb/2.6562
+ use
+ f p2 56.00 GHz Fb/1.8973 • Need to determine if this is OK for baselines
+g DC HP [ 5:1:0] [min:step:max] • Other pole zero options are scaling of Table 162 20
+f HP PZ 1.328125 GHz Fb/80
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 14
+
+ Page 15
+
+Noise and Jitter Section
+
+ Noise, jitter
+
+ sigma RJ 0.01 UI
+
+ A DD 0.02 V^2/GHz
+ 4e 9 in set 1 KR/CR
+ eta 0 4.00E 09 dB 1.25e 8 for C2M 5e 9 in set 2 KR/CR
+ SNR TX 33
+
+ R LM 0.95
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 15
+
+ Page 16
+
+ERL Section
+
+ TDR and ERL options
+
+ logical TDR 1
+ logical ERL 1
+ ERL ONLY 0 ns
+ TR TDR 0.01 • Related TD FD conversion stability of s parameters
+ N 4000 logical • Related to twice the max electrical length in UI of the DUT (2000 for C2M)
+ TDR Butterworth 1
+
+ beta x 0
+
+ rho x 0.618
+ TDR W TXPKG 0 UI • Adds a package to Tx port before estimating ERL (1 for C2M)
+ N bx 20 • Related expected channel eq. and proposals are needed
+ fixture delay time [ 0 0 ]
+
+ Tukey Window 1
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 16
+
+ Page 17
+
+CR Added Host Interconnect Section
+
+ D O N O T U S E Y E T. I . E . N O P R O P O S A L S A S O F 0 8 ’ 2 3
+
+ Parameter Setting
+
+board tl gamma0 a1 a2 [0 6.44084e 4 3.6036e 05] 1.4 db/in @ 53.125G
+
+ board tl tau 5.790E 03 ns/mm
+ board Z c 100 Ohm
+ z bp (TX) 32 mm
+ z bp (NEXT) 32 mm
+ z bp (FEXT) 32 mm
+ z bp (RX) 32 mm
+ C 0 [0.2e 4 0] nF
+ C 1 [0.2e 4 0] nF
+ Include PCB 0 logical • Keep as 0 for now.
+ Proposals required
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 17
+
+ Page 18
+
+Frequency Domain Section:
+for ICN, FOM ILD Parameters
+
+ N O R M A L LY N O T N O R M AT I V E : I . E . N O P R O P O S A L S A S O F 0 8 ’ 2 3
+
+ ICN parameters
+ f v 0.278 Fb
+ f f 0.278 Fb Proposals
+ f n 0.278 Fb needed
+ f 2 61.625 GHz
+ A ft 0.450 V
+ A nt 0.450 V
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 18
+
+ Page 19
+
+Summary
+
+Discussion of 200 Gb/s PAM 4 COM configuration spreadsheets
+ • KRCR & C2M
+Use organization of COM parameters to move forward
+Next Steps: Straw polls etc.
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 19
+
+ Page 20
+
+Thank You!
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+
+ Page 21
+
+Backup and Additional Slides
+
+O T H E R C O M S P R E A D S H E E T I N F O R M AT I O N
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+
+ Page 22
+
+Control Section
+
+ I/O control
+
+ DIAGNOSTICS 1 logical • If 1, a mat file is created in the results directory
+
+ DISPLAY WINDOW 1 logical • If 0 graphic and figure will not be displayed
+
+ CSV REPORT 0 logical • If 0 the csv files will not be saved
+
+ RESULT DIR .\results\CACR set1 {date}\ • Directory pointer for reports and outputs storage
+
+ SAVE FIGURES 0 logical • If 1, figure files are created in the results directory
+
+ Port Order [ 1 3 2 4 ] • See next slide for more on port order
+
+ RUNTAG KR set1 eval • Added text to results file names
+
+ logical • See next slide for more on COM CONTRIBUTIONCOM CONTRIBUTION 1
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 22
+
+ Page 23
+
+Port order and COM budget
+
+ COM CONTRIBUTION 1
+ If COM < 0 not bar charts are generated
+
+ COM CONTRIBUTION 1
+
+ Port order
+ [ tx+ tx rx+ rx ]
+ The most common COM problem is port order.
+ If the IL curves don’t trend downward from about 0 dB,
+ then the port order is most likely not as expected COM CONTRIBUTION 0
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 23

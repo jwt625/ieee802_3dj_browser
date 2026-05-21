@@ -1,0 +1,139 @@
+Optical Testing Using Block Error Ratio Method
+
+ Page 1
+
+Optical Testing Using Block
+ Error Ratio Method
+ Comments 106,107 and 180
+
+ Guangcan Mi, Yunchou Zhao, Huijian Zhang
+ Huawei Technologies Co., Ltd
+
+ IEEE 802.3 Interim January 2025, Phoenix AZ 1
+
+ Page 2
+
+Introduction
+
+• 802.3dj TF has adopted a new metric Block Error Ratio to evaluate link reliability, along with testing method
+ of such metric.
+• Since Draft 1.1, the block error ratio has taken over BER’s role as defining receiver sensitivity (RS) and
+ Stressed Receiver Sensitivity (SRS). This change is new to the optical community. Digesting is still in progress.
+• In September, mi 3dj 01a 2409 discussed the changes to evaluation system of optics. Three points were
+ raised:
+ • The disrupted relation between Rx performance (RS) and Tx performance (TECQ/TDECQ) still unclear
+ • The existence of a curve like BER Power curve to assist characterization of optics and both design stage
+ and at manufacturing. In December, stassar 3dj optx 01a 241219 also pointed out the formation of a
+ Block error ratio – optical power curve is still unknown.
+ • Testing set up, system architect and AUI – mostly solved
+• This contribution takes a closer look at using block error ratio for optics testing and share the observations.
+
+ IEEE 802.3 Interim January 2025, Phoenix AZ 2
+
+ Page 3
+
+Testing setup
+
+• A 400GBASE DR4 module was tested under breakout mode, i.e. a single 100G/L channel was tested. A BERT was
+ used to collect the codeword error ratio.
+• The goal is to mimic the behavior of single lane block error ratio testing at PMA .
+• The module was tested with a MCB and in loop back setup.
+
+ BERT MCB
+
+ Fiber PRBS31
+ Loopback Pattern Cable Codeword Error Histogram
+ generator
+ 400GBASE DR4
+
+ IEEE 802.3 Interim January 2025, Phoenix AZ 3
+
+ Page 4
+
+CER collected at different time length • 4 different lanes were used for
+ each chart
+ BER@ 1e 4 BER@ 1e 5 • Different BER were achieved by
+ adjusting OMA
+ • At low BER 1e 4 and 1e 5, longer
+ collect time of 8h had impact on
+ the histogram shape，while 1h
+ and 5mins showed little
+ difference. Longer collect time of
+ 8H also provide more measured
+ data points than 1h and 5mins
+ 1 decade • At higher BER，histogram data
+ points become un measurable
+ after Bin6. Extrapolating to Bin16
+ 5 decade
+ BER@ 1e 6 BER@ 1e 7 as required to calculate block
+ error ratio could be difficult.
+ • This test doesn’t count in the 4
+ CW convolving effect. CER are
+ collected continuously instead of
+ 1 out of 4 test blocks. So 5 mins ?
+ would be equivalent to 20mins by
+ the definition of Block error
+ ? testing. Note any one of these
+ curves would represent only 1
+ IEEE 802.3 Interim January 2025, Phoenix AZ data point in the BP curve 4
+
+ Page 5
+
+CER histogram vs the Block Error Ratio Mask
+ • K=0 needs to be excluded from the mask test, as
+ 1 barrie 3dj optx 01a 250109 suggested and
+ 0 2 4 6 8 10 12 14 16 Comment 180 0.01
+ • Difficult to quantitatively evaluate the
+0.0001 H max assumed BER = 2.4e 4 performance evolution over optical power, as the
+ B P waterfall used to show. 1E 06
+ • Also difficult to visualize the performance margin.
+ 1E 08 • Does provide the benefit of showing error
+ distribution. The 1e 7 histogram showed tipping
+ 1E 10 tailhelpful in the design stage. However,
+ 1E 12 should this channel be considered compliant?
+
+ 1E 14
+ 1E 4 5MIN
+ 1E 16 1E 5 5MIN
+ 1E 18 1.34E 6 5MIN
+ 1.19E 7 5MIN 1E 20
+ H max 100G
+ 1E 22
+
+ 5 IEEE 802.3 Interim January 2025, Phoenix AZ
+
+ Page 6
+
+From BER to Block Error Ratio
+
+ Can we create a mapping
+
+ Block Error Ratio
+
+ Measured Histogram of all 16 bin
+ To extrapolate the missing bins
+ • Based on theoretical modelmissing the purpose of using block
+ error method: under random error assumption BER is good enough
+ • Use the measured datachallenge to find a reasonable line shape.
+ ? In practice the source of non ideality in error distribution is complex,
+ varies design by design, even module by module
+
+ IEEE 802.3 Interim January 2025, Phoenix AZ 6
+
+ Page 7
+
+Summary of observations
+
+• Duration of CW Error data collection does impact the resulting histogram, at least at low BER,
+ which is where we define the standard.
+ • Impact to cost and testing time
+ • Impact to confidence to data
+• Block error histogram mask seems to align with current testing strategy in use by vendors and
+ required by customer, a good information added to the standard
+• However, histogram mask is a qualitative metric, rely on judgement of experience to estimate
+ DUT performance margin.
+• A quantitative metric is still needed. Block error ratio should serve the purpose, but may find
+ difficulty in practice.
+• Further investigation is needed regarding the new metric system.
+
+ IEEE 802.3 Interim January 2025, Phoenix AZ 7

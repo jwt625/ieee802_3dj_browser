@@ -1,0 +1,131 @@
+Optical receiver sensitivity measured by Block Error Ratio method
+
+ Page 1
+
+Receiver Sensitivity Measured by Block Error Ratio Method
+
+IEEE 802.3dj May 2025
+
+Michael He, Penny Xu, Rang chen (Ryan) Yu
+
+TeraHop Pte. Ltd.
+
+ Page 2
+
+Contents
+
+• Introduction
+• Measurement of Block error ratio based OMA sens
+• Correlation of OMA sens vs TECQ
+• Conclusion and Discussion
+
+ IEEE 802.3dj May 2025 2
+
+ Page 3
+
+Introduction
+
+• Since 802.3dj D1.1, a new block error ratio methodology was introduced for Optical Rx
+ sensitivity measurement. However, we only saw very limited testing results for 200Gbps/L
+ (rodes 3dj 01b 2411) before. In mi 3dj adhoc 01a 250206 some qualitative results for block
+ error ratio based Rx sensitivity of 100Gbps/L were discussed, but still no consensus was made
+ so far
+
+• On Tx side, TDECQ/TECQ definition is almost unchanged, except a Ref Rx with 15 tap FFE Eq is
+ defined instead of a 5 tap FFE Eq for 100G/L before. And the target PAM4 symbol error ratio (SER) is
+ 4.56 × 10–4. The correlation btw block error ratio based Rx sensitivity with TDECQ/TECQ is a critical
+ fundation for 200Gbps/L PMD optical specifications
+
+ IEEE 802.3dj May 2025 3
+
+ Page 4
+
+Rx sensitivity compliance determined by error histogram mask
+
+ • It’s indicated in healey 3dj 02a 2409 that given the measured error histogram, compliance can be
+ verified via a comparison of the error histogram to a mask
+ • The error histogram curves below or above the mask will determine the corresponding Rx input
+ power(OMA) passes or fails the Rx sensitivity spec
+
+ BER of 2.28e 4
+ Tx 1 (TECQ: 2.1dB) 3.06dBm BER 3.03E 12 Tx 4 (TECQ: 4.9dB) Error mask (BER of 2.28e 4)
+ 1.E+01 3.94dBm BER 2.48E 9 1.E+01 2.86dBm BER 4.71E 11
+ 1.E+00 4.44dBm BER 1.57E 8 1.E+00
+ 2.14dBm BER 1.74E 9
+ 1.E 01 4.94dBm BER 1.32E 7 1.E 01
+ 3.14dBm BER 2.04E 8
+ 5.44dBm BER 1.08E 6 1.E 02 1.E 02
+ 4.34dBm BER 1.41E 6
+ 6.04dBm BER 1.31E 5
+ 1.E 03 1.E 03
+ 6.24dBm BER 2.53E 5 4.74dBm BER 6.53E 6
+ 1.E 04 1.E 04
+ 6.44dBm BER 5.71E 5 4.84dBm BER 9.96E 6Occurence Occurence 1.E 05 1.E 05
+of OMA sens: 6.3dBm of 5.04dBm BER 2.3E 5
+ 1.E 06 1.E 06
+ OMA sens: 4.8dBm
+ 1.E 07 Out of mask 1.E 07 1.E 08 Probability 1.E 08
+ Out of maskProbability 1.E 09 1.E 09
+
+ 1.E 10 1.E 10
+
+ 1.E 11 1.E 11
+
+ 1.E 12 1.E 12
+ 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+ Number of FEC symbol error in codeword Number of FEC symbol error in codeword
+
+ IEEE 802.3dj May 2025 4
+
+ Page 5
+
+Block error ratio based OMA sens vs TECQ
+
+ • Measured Rx sensitivities show adequate margin for 802.3dj PMD (DR) spec
+ • The OMA sens VS TECQ does not follow 1dB to 1dB rule (the fitting slope is <1)
+ • However, the block error method is much more time consuming (6mins for one histogram curve)
+ comparing with BER method
+ • Could of FEC symbol error in codeword vs input OMA power curve be helpful to identify Rx
+ performance, and how to implement?
+ Max FEC symbol error VS Input OMA Power
+ 3
+ 16
+ 2
+ 803.2dj DR OMA sens 14 1 error Optical input margin
+ 802.3dj DR Tx OMA min 12 for BER mask(2.28e 4) 0 OMA sens (block) w/ Rx B symbel 10(dBm) 1 to be 4dB
+ Optical input margin
+ 8 2 FEC for 6 FEC symbolpower of errors to be 3dB
+ 3 6
+OMA 4 y = 0.4032x 6.918
+ 4 Tx 1 R² = 0.7533 number
+ 5
+ 2
+ Sens spec for a 6 Max
+ 2.1dB TECQ Tx
+ 0
+ 7 7 6 5 4 3 2 1 0 1 2 3 4
+ 0 1 2 3 4 5 6 Input OMA Power (dBm)
+ TECQ (dB)
+
+ IEEE 802.3dj May 2025 5
+
+ Page 6
+
+Conclusion and Discussion
+
+ • The real Rx sensitivity measured by block error ratio method is
+ promising for 802.3dj defined spec
+
+ • The OMA sens vs TECQ does not follow 1dB to 1dB rule (the fitting
+ slope is <1), which makes Tx OMA spec to be conservative
+
+ • The block error ratio method for Rx sensitivity measurement is difficult
+ to implement for mass production due to it’s time consuming
+
+ IEEE 802.3dj May 2025 6
+
+ Page 7
+
+THANK YOU
+
+ IEEE 802.3dj May 2025

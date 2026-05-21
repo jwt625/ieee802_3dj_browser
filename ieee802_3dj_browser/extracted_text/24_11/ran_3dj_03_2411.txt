@@ -1,0 +1,100 @@
+CR receiver test channel parameters
+
+ Page 1
+
+CR receiver test channel
+ parameters
+ Comment 97
+ Adee Ran, Cisco
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 1
+
+ 
+
+ Page 2
+
+Table and comment
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 2
+
+ 
+
+ Page 3
+
+Adopted min and max loss values
+
+ Max
+
+ d
+
+ Min Max (=X)
+
+ Should be
+ 18.95
+ Min
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 3
+
+ 
+
+ Page 4
+
+Calculating “Test channel measurement” IL
+
+ TP0d TP5d
+
+ For Test 2 (high loss):
+ • Max TP0d TP5d = 40 dB
+ • Remove DUT host channel allocation = X dB
+ • Add MCB (Rx side) = 3.5 dB
+ Test channel measurement = 40–X+3.5 dB
+ (HH: 24.55, HN: 29.55, HL: 34.55)
+ Host channel allocation (X dB)
+ For Test 1 (low loss):
+ • Test channel = Min CA (including 2 MCBs, no FDA)
+  Test channel measurement = 16 dB
+
+ ± 0.5 dB
+
+ MCB IL = 3.5 dB
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 4
+
+ 
+
+ Page 5
+
+Calculating “Cable assembly” IL
+
+ The minimum cable assembly loss is 16 dB for all host classes.
+ The maximum supported cable assembly is based on host class:
+ • HH: up to CA B (24 dB)
+ • HN: up to CA C (29 dB)
+ • HL: up to CA D (34 dB)
+ ± 0.5 dB
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 5
+
+ 
+
+ Page 6
+
+Proposed values
+
+ 15.5 16.5 34.05 35.05
+ 15.5 16.5 29.05 30.05
+ 15.5 16.5 24.05 25.05
+
+ 15.5 16.5 33.5 34.5
+ 15.5 16.5 28.5 29.5
+ 15.5 16.5 23.5 24.5
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 6
+
+ 
+
+ Page 7
+
+That’s all
+ Questions?
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 7

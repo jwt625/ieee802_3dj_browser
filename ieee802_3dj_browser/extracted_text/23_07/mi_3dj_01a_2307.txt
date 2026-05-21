@@ -1,0 +1,163 @@
+Impacts of FEC architectures on optical baselines and manufacturing
+
+ Page 1
+
+Impacts of FEC architectures on
+optical baselines and manufacturing
+
+ Guangcan Mi
+ Huawei Technologies Co. Ltd
+
+ Xu Sun
+ Crealights
+
+ Page 2
+
+Supporters
+
+• Haifeng Liu, HG Genuine
+• Wanchao Gao, Accelink
+• Chenhui Jiang, Sicoya
+• Frank Chang, Source Photonics
+• Greg Le Cheminant, Keysight
+
+2
+
+ Page 3
+
+Introduction
+
+• 200G/lane optical transmission is challenging.
+• Type II of FEC structure is adopted for optical PMDs based on 200G PAM4 signaling
+• What comes with the coding gain of the inner code is the additional latency, which is becoming unfavorable in DC
+ applications, especially for AI and HPC.
+• In welch 3dj 03c 2305 and dudek 3dj optx 01 230629, enable by pass function for the inner code was
+ proposed, looking for balance between latency and link performance.
+• The authors are in favor of the effort on providing low latency solutions, yet, with concerns over its change to
+ optical specs, and more importantly, its impact to the optical module industry.
+• To support future discussions on this topic, this contribution brings some consideration from manufacturing
+ perspective.
+
+3
+
+ Page 4
+
+Why we care: manufacturing matters
+
+ Manufacturing steps Impacting factors
+
+ • Component sorting
+ • Packaging
+ • Calibration Vectors
+ • Include Tx bias points, DRV/TIA settings, DSP
+ equalizer settings, etc
+ • Testing Vectors • Automation & Testing Instrument
+ • OMA/RS/SRS/TECQ/TDECQ
+ • Testing Time Counts • BER curve
+ • Calibration and Testing are performed on EVERY module • Yield and Cost
+ • For 200G/lane module, the calibration and test
+ duration is estimated to be over 30mins,
+ • Burn in (VCSEL)
+ • Reliability validation
+ • Long Hours performed on selected modules/lot
+
+ Testing is a significant contributor to component cost
+4 The baseline of testing is the standardized optical PMD specifications
+
+ Page 5
+
+How will FEC choice influence optical PMD specs
+
+ Case A B C
+ FEC Configuration With inner FEC With inner FEC Without inner FEC
+ & w/o interleaver
+ Baudrate 113.4375 GBd 106.25 GBd
+ FEC limit 4.85e 31 3.46e 31 2.4e 4
+ 3.36e 32 1.95e 32
+ Bessel Thomson filter TDECQ 56.71875 GHz 53.125 GHz
+ Measurement Instrument 3dB BW 56.76875 GHz 3dB BW 53.125 GHz
+ (O/E converter and Oscilloscope) 4thB T response considered for 1.x 113.4375GHz 4thB T response considered for 1.x 106.25GHz
+ Rule of thumb targeting 79.40625 GHz 74.375 GHz
+ component BW（design)
+
+1: w/o Burst
+2: w/ Burst Error(1tap DFE 0.5)
+
+ Leads to two sets of optical specs for one PMD
+ (e.g. 800G DR4, 800G DR4 2, 800G FR4, 200G FR1, etc.)
+
+ 5
+
+ Page 6
+
+How will the manufacturing change accordingly
+
+If each optical PMD is mandated to satisfy both Case A + Case C
+ • Component sorting
+ • Bypass mode likely requires higher performance components, especially with the • Automation add new process flow
+ already challenging 200G/lane • The manufacture flow of module will be
+ • Packaging different in consideration of different
+ requirement of each case. • Testing and Calibration x2
+ • Calibration Vectors will be different for each case, especially for RF performance, • Testing instruments will need new settings
+ so individual calibrations are required
+ • Testing Time doubled • Testing Vectors , Tx TECQ/TDECQ, Rx RS/SRS will be tested in different settings
+ • BER curves quite different for the two cases • Yield lowered and Cost added
+ • Burn in
+ • Reliability validation x2
+If each optical PMD is mandated to satisfy both Case A + Case B
+ • Component sorting
+ • Packaging • Automation add one recording point of BER
+ curve • Testing and Calibration
+ • Calibration Vectors • Testing Time minimally added
+ • Testing Vectors
+ • Yield and Cost remain intact • BER curves + 1 recording point
+ • Burn in & Reliability validation
+
+ 6
+
+ Page 7
+
+Past example of FEC bypass handling
+
+• FEC bypass is widely used in practice for 25G NRZ based
+ optical modules.
+• IEEE defined FEC bypass correction in RS FEC sublayer
+ for 100GBASE R PHYs, as detailed in CL91.5.3.3
+ • Encode and decode still works: SAME signaling rate
+ • Only bypassing correction to save on latency
+• Optical modules are mass manufactured and tested against
+ the spec table based on FEC correction on
+• Sorting out those modules that could achieve the more
+ stringent BER target, e.g. 1e 12, during the single process.
+
+7
+
+ Page 8
+
+Thoughts to carry when moving forward
+
+• Though AI and HPC is rapidly growing, Ethernet optical modules see broad market in enterprise DC and telecom, where in
+ stead of latency, reliability is highly valued.
+• Testing cost constitutes a significant portion of the overall cost of modules.
+• Looking at the various options of optical PMD baseline structures
+ • A: Develop in force optical PMD baselines based on FEC with inner code, 113.4375GBd signaling rate – Discrete Spec.
+ • A + B: A + add an additional Receiver Sensitivity OMA value for bypass interleaver. – Integrated Spec.
+ • A + C: Develop in force optical PMD baselines based on FEC both with and without inner code , 113.4375GBd & 106.25GBd signaling
+ rate– Integrated Spec.
+ Other possibilities:
+ • For particular PMDs, e.g. 500m, develop baseline based on KP4 FEC ONLY, provided data prove feasible – Discrete Spec.
+ • List optical PMD baselines based on KP4 FEC only as informative
+• It is good practice to maintain the structure of optical baseline, one spec for one PMD.
+ • Easy to share the same manufacturing platform among multiple modules and multiple Ethernet generations.
+ • Good for time to market and cost reduction.
+• This contribution brings to the TF’s attention the impact on implementation and manufacturing, when making changes to logic
+ layer detail and optical specs.
+
+8
+
+ Page 9
+
+把数字世界带入每个人、每个家庭、
+ 每个组织，构建万物互联的智能世界。Thank you. Bring digital to every person, home and
+ organization for a fully connected,
+ intelligent world.

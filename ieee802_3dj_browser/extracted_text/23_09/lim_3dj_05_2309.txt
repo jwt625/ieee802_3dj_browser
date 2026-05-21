@@ -1,0 +1,498 @@
+Reference Receiver FFE with Floating Taps in COM Methodology
+
+ Page 1
+
+Reference Receiver FFE with Floating Taps in COM
+ Methodology
+
+Mike Li, Hsinho Wu, Masashi Shimanouchi, Itamar Levin, Ariel Cohen, Ilia Radashkevich
+
+ Intel
+
+ Sept 4th, 2023
+
+ P802.3dj Sept 2023 1
+
+ Page 2
+
+Supporters
+
+• Richard Mellitz, Samtec
+
+ 2
+ P802.3dj Sept 2023 2
+
+ Page 3
+
+Background and Goals
+
+• 802.3dj COM RX trending
+ – RX EQ will be equipped with CTLE, +long FFE, +short (1 tap) MLSD or DFE
+• 802.3dj July plenary straw poll showed
+ – Desired to support FFE in COM reference RX
+• Issues
+ – Observed ill converged FFE coefficients with v4.0 code with some 802.3dj
+ KR/CR channels
+• Goals
+ – Propose RX FFE coefficient determination methodology and descriptions for
+ Annex 93A
+ – Improve FFE performance and stability (over v4.0 implementation)
+ – Propose FFE floating tap coefficient/location determination methodology
+
+ 3
+ P802.3dj Sept 2023 3
+
+ Page 4
+
+FFE Fundamentals
+ FFE
+ CTLE Output
+ (FFE Input) FFE Output
+ 𝑤(𝑡) 𝑥(𝑡) = 𝑝(𝑡) ⊗𝑤(𝑡) (Continuous Convolution)
+ 𝑝(𝑡) 𝑥(𝑡)
+
+ Discretize /sample
+
+ 𝑤(𝑛) 𝑥(𝑛) = ෍ 𝑝(𝑖−𝑛)𝑤(𝑖) (Discrete Convolution)
+ 𝑝(𝑛) 𝑥(𝑛) 𝑖
+
+ FFE 
+ w(t) or w(n)
+
+ Note: :The FFE is with 3 pre taps and 12
+ post taps in this illustration
+
+P802.3dj Sept 2023 4
+
+ Page 5
+
+Two Types of FFE Output Targets
+
+ (1) No ISI Target (2) Partial Response Target
+ Signal is detected/decided at FFE output is further processed by
+ FFE output MLSD/DFE for signal detection/decision
+
+ Pre FFE Response FFE Pre FFE Response FFE Optional
+
+ 𝒘 𝒘 𝒉 𝒉 𝑴𝑳𝑺𝑫/𝑫𝑭𝑬
+ 𝑎𝑘 𝑏𝑘 𝑑𝑘= 𝑎𝑘ෞ 𝑎𝑘 𝑏𝑘 𝑑𝑘 ෝ𝒂
+
+ P802.3dj Sept 2023 5
+
+ Page 6
+
+Determine FFE Coefficients with Linear Fitting (LF) Method
+
+ FFE
+CTLE Output
+ (FFE Input) FFE Output With the linear fitting (LF) method as in IEEE
+ 𝑤(𝑡) 𝑥(𝑡) = 𝑝(𝑡) ⊗𝑤(𝑡)(Continuous Convolution) 802.3 Clause 85.8.3.3.5 and 85.8.3.3.6, we
+ 𝑝(𝑡) 𝑥(𝑡) can determine FFE coefficients, i.e. w(n),
+ with the following steps:
+ • Create P (Np x Np matrix) from CTLE Output
+ Discretize /sample • Create x vector (Nw x1 vector) with:
+ • Main tap = 1 No ISI after LF FFE
+ • All other taps = 0
+ • Compute w (Nw x 1):
+ 𝑤(𝑛) 𝑥(𝑛) = ෍ 𝑝(𝑖−𝑛)𝑤(𝑖) (Discrete Convolution) Same as eq. 85 12
+ ∴ ҭ𝑤= (𝑃𝑇𝑃)−1𝑃𝑇𝑥 𝑝(𝑛) 𝑥(𝑛) 𝑖 in CL 85.8.3.3.6
+
+ 𝑝(𝑛) ⇒𝑃 (NpxNpmatrix)
+
+ Matrix form 𝑤(𝑛) ⇒𝑤 (Nwx1vector)
+
+ 𝑥(𝑛) ⇒x (Nwx1vector)
+
+ 𝑃𝑤= 𝑥
+
+ P802.3dj Sept 2023 6
+
+ Page 7
+
+Determine FFE Coefficients with MLSD/DFE Provisioning using Linear 
+ Fitting with Partial Response (LF/PR FFE) Method
+
+ To accommodate MLSD/DFE with FFE, partial response (PR) is used as the target in the linear fitting process
+ where certain post cursor(s) are set or preserved.
+
+ FFE
+CTLE Output
+ (FFE Input) FFE Output
+ 𝑤(𝑡) 𝑥(𝑡) = 𝑝(𝑡) ⊗𝑤(𝑡)(Continuous Convolution) With the linear fitting (LF) method as in IEEE
+ 𝑝(𝑡) 𝑥(𝑡) 802.3 Clause 85.8.3.3.5 and 85.8.3.3.6, we
+ can determine FFE coefficients, i.e. h(n),
+ with the following steps:
+ Discretize /sample • Create P (Np x Np matrix) from CTLE Output
+ • Create x vector (Nw x1 vector) with:
+ • Main tap = 1
+ • Post tap 1 (or more) = MLSD/DFE Partial
+ 𝑤(𝑛) 𝑥(𝑛) = ෍ 𝑝(𝑖−𝑛)𝑤(𝑖) (Discrete Convolution) provisioning taps Response
+ 𝑝(𝑛) 𝑥(𝑛) 𝑖 • All other taps = 0
+ • Compute w (Nw x 1):
+ 𝑝(𝑛) ⇒𝑃 (NpxNpmatrix) Same as eq. 85 12
+ ∴ ҭ𝑤= (𝑃𝑇𝑃)−1𝑃𝑇𝑥 in CL 85.8.3.3.6
+ Matrix form 𝑤(𝑛) ⇒𝑤 (Nwx1vector)
+
+ 𝑥(𝑛) ⇒x (Nwx1vector)
+
+ 𝑃𝑤= 𝑥
+
+ P802.3dj Sept 2023 7
+
+ Page 8
+
+Linear Fitting with Partial Response (LF/PR) FFE and Floating Taps
+
+• For 802.3dj, we need a method to determine both fixed and
+ floating FFE taps. Three step procedures:
+ – Step 1: Compute FFE coefficients for both fixed taps and floating taps
+ – Step 2: Determine floating FFE tap locations
+
+ COM FFE/DFE
+ Post CTLE SBR
+ Configuration – Step 3: Finalize FFE coefficients
+
+ Compute FFE Coefficients
+ (Fixed and Floating Taps)
+
+ Determine Floating FFE Tap
+ Locations
+
+ Finalize FFE Coefficients
+
+ 8
+ P802.3dj Sept 2023 8
+
+ Page 9
+
+Linear Fitting with Partial Response (LF/PR) FFE and Floating Taps (cont.)
+
+• Step 1: Compute FFE Coefficients for all taps
+ – Compute FFE coefficients for pre taps and all post taps within floating tap range
+ using LF/PR FFE method shown in slide 6
+ – COM v4.0 uses LF/PR FFE method which covers the range [FFE pre taps, main
+ cursor, FFE post taps]
+ • Issue: Observed ill converged FFE coefficients for some 802.3dj KC/CR channels
+ – Improved LF/PR FFE method
+ • LF/PR FFE with pre /post tap extension (LF/PR FFE Ext)
+ – FFE coef. are calculated w/ extended range but only the target taps/coefficients are kept
+ » See Slide 10 for details
+ – Shown to improve LF/PR FFE stability and performance. Reasoning:
+ » The extended tap range guards the target range ISI performance
+ » Align with physics where signal energy is usually more concentrated toward the main cursor
+ – Propose to extend LF/PR FFE by 10 pre taps and 10 post taps (LF/PR FFE Ext (10/10))
+ » Experiments showed Ext 10/10 is sufficient for the 802.3dj KR/CR test channels
+
+ 9
+ P802.3dj Sept 2023 9
+
+ Page 10
+
+Linear Fitting with Partial Response (LF/PR) FFE and Floating Taps (cont.)
+
+ • Step 2: Determine FFE Floating Tap Locations
+ – Goal: Choose FFE tap locations that result in the least residual ISI
+ – Proposed float tap location determination method
+ • Reuse v4.0’s floating DFE tap location method (called COM DFE in this document)
+ – Apply the COM DFE location method on the SBR after the fixed tap FFE
+ » See Slide 10 for details
+ – Advantages
+ » Quick
+ » Tested (since 802.3ck)
+ » Documented (already included in Annex 93A)
+
+ • Step 3: Finalize FFE Coefficients
+ – With FFE coefficients found in Step 1 and floating tap locations found in Step 2
+ • All not selected floating taps are set to 0
+
+ 10
+ P802.3dj Sept 2023 10
+
+ Page 11
+
+Flow Chart: LF/PR FFE Ext w/ COM DFE Tap Location Method
+
+ RX FFE Floating Taps Config
+ LF/PR Extension Config RX FFE Fixed Taps Config
+ bg groups DFE/MLSD 1st Tap
+ Ext pre pre taps cmx pre taps Post CTLE SBR
+ bf taps/group Limit
+ Ext post post taps cpx post taps
+ Up to bn UI
+
+ ZF/PR Engine
+ C0=((P' P)^ 1 P')' x
+ where X is with dimension sz sz
+ and sz=cmx+1+bn+Ext Pre+Ext post
+ C0 Length = sz
+
+ Full range FFE Coeff: C1
+ C1 = C0(Ext pre+1:Ext pre+cmx+1+bn)
+ C1 Length = cmx+1+bn
+
+ Fixed Tap Only FFE Coef C2
+ C2 = C1(1:cmx+1+cmp)
+ Length = cmx+1+cpx
+
+ X
+
+ Re calculate
+ sampling Phase
+
+ Data/Process Type
+
+ Extract post 
+ Input / cursors
+ Setting
+
+ Identify Floating
+ FFE Coefficient Tap Locations
+ Computation (f idx)
+
+ Floating FFE
+ Tap Location Zero out non float tap locations in C1
+ Determination C = C1, then C(!f idx) = 0
+
+ Output
+ Output FFE Coeff C
+
+ 11
+P802.3dj Sept 2023 11
+
+ Page 12
+
+COM Analysis with 802.3dj KR/CR Channels using
+ LF/PR FFE Ext and Floating Taps Method
+
+P802.3dj Sept 2023 12
+
+ Page 13
+
+Test Channels
+
+ Ch Channel Source
+
+ 1 https://www.ieee802.org/3/dj/public/tools/CR/lim 3dj 03 230629.zip
+
+ 2 https://www.ieee802.org/3/dj/public/tools/CR/lim 3dj 04 230629.zip
+
+ 3 7 https://www.ieee802.org/3/dj/public/tools/CR/kocsis 3dj 02 2305.zip
+
+ 8 34 https://www.ieee802.org/3/dj/public/tools/KR/mellitz 3dj 02 elec 230504.zip
+
+35 40 https://www.ieee802.org/3/dj/public/tools/CR/shanbhag 3dj 01 2305.zip
+
+41 44 https://www.ieee802.org/3/dj/public/tools/KR/shanbhag 3dj 02 2305.zip
+
+45 80 https://www.ieee802.org/3/dj/public/tools/KR/weaver 3dj 02 2305.zip
+
+81 88 https://www.ieee802.org/3/dj/public/tools/KR/weaver 3dj elec 01 230622.zip
+
+ P802.3dj Sept 2023 13
+
+ Page 14
+
+KR/CR/LR End to End COM Configuration
+ using LF/PR FFE Ext and Floating Taps
+ Parameter Setting Units Information DIAGNOSTICS 0 logical Parameter Setting Units
+
+ f b 112 GBd DISPLAY WINDOW 0 logical package tl gamma0 a1 a2 [0.0005 0.00089 0.0002]
+
+ f min 0.05 GHz CSV REPORT 1 logical package tl tau 0.006141 ns/mm
+
+ Delta f 0.01 GHz RESULT DIR .\results\100GEL KR {date}\ package Z c [87.5 87.5 ; 92.5 92.5 ] Ohm
+
+ C d [0.4e 4 0.9e 4 1.1e 4 ; 0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical
+
+ L s [ .13 .15 .14; .13 .15 .14 ] nH [TX RX] Port Order [1 3 2 4] Table 92–12 parameters
+
+ C b [0.3e 4, 0.3e 4] nF [TX RX] RUNTAG KR eval Parameter Setting
+
+ z p select [ 2 ] [test cases to run] COM CONTRIBUTION 0 logical board tl gamma0 a1 a2 [0 3.8206e 04 9.5909e 05]
+
+ z p (TX) [12 33; 1.8 1.8] mm [test cases] Operational board tl tau 5.790E 03 ns/mm
+
+ z p (NEXT) [12 31; 1.8 1.8] mm [test cases] COM Pass threshold 3 dB board Z c 100 Ohm
+
+ z p (FEXT) [12 33; 1.8 1.8] mm [test cases] ERL Pass threshold 8 dB z bp (TX) 110.3 mm
+
+ z p (RX) [12 31; 1.8 1.8] mm [test cases] DER 0 0.0001 z bp (NEXT) 110.3 mm
+
+ C p [0.4e 4 0.4e 4] nF [TX RX] T r 0.004 ns z bp (FEXT) 110.3 mm
+
+ R 0 50 Ohm FORCE TR 1 logical z bp (RX) 110.3 mm
+
+ R d [46.25 46.25] Ohm [TX RX] Local Search 2 C 0 [0.29e 4] nF
+
+ A v 0.413 V BREAD CRUMBS 1 logical C 1 [0.19e 4] nF
+
+ A fe 0.413 V SAVE CONFIG2MAT 1 logical Include PCB 0 logical
+
+ A ne 0.608 V PLOT CM 0 Floating Tap Control
+
+ AC CM RMS 0 V [test cases] TDR and ERL options N bg 0 0 1 2 or 3 groups
+
+ L 4 TDR 1 logical N bf 5 taps per group
+ M 32 ERL 1 logical N f 60 UI span for floating taps
+
+ filter and Eq ERL ONLY 0 logical bmaxg 0.05 max DFE value for floating taps
+
+ f r 0.5 fb TR TDR 0.01 ns B float RSS MAX 0.02 rss tail tap limit
+
+ c(0) 0.54 min N 3500 N tail start 50 (UI) start of tail taps limit
+
+ c( 1) [ 0.4:0.02:0] [min:step:max] beta x 0 ICN & FOM ILD parameters
+
+ c( 2) [0:0.02:0.16] [min:step:max] rho x 0.618 f v 0.528 Fb
+
+ c( 3) [ 0.1:0.02: 0] [min:step:max] [ port1 port2 ] f f 0.528 Fb
+ fixture delay time [ 0 0 ]
+ c( 4) [0:0.02:0.1] [min:step:max] TDR W TXPKG 0 f n 0.528 Fb
+ c( 5) 0 [min:step:max] N bx 21 UI f 2 80.000 GHz
+
+ c( 6) 0 [min:step:max] Tukey Window 1 logical A ft 0.600 V
+
+ c(1) [ 0.2:0.02:0] [min:step:max] Noise, jitter A nt 0.600 V
+
+ N b 1 UI sigma RJ 0.01 UI
+
+ b max(1) 0.85 A DD 0.02 UI Receiver testing
+ b max(2..N b) [0.3 0.2 ones(1,22)] eta 0 5.00E 09 V^2/GHz RX CALIBRATION 0 logical
+ b min(1) 0.3 SNR TX 33 dB Sigma BBN step 5.00E 03 V
+ b min(2..N b) [ 0.3 0.2 ones(1,22)] R LM 0.95
+
+ g DC [ 20:1:0] dB [min:step:max]
+
+ f z 44.8 GHz
+
+ f p1 44.8 GHz
+
+ f p2 112 GHz
+
+ g DC HP [ 6:1:0] [min:step:max]
+
+ f HP PZ 0.7 GHz
+
+ MLSE 1
+
+ ffe pre tap len 6
+
+ ffe post tap len 24
+
+ ffe tap step size 0
+
+ ffe main cursor min 0.7
+
+ ffe pre tap1 max 0.7 Notes:
+ ffe post tap1 max 0.7
+
+ ffe tapn max 0.7 • Changes are marked in yellow
+ ffe backoff 0
+ ffe float 1 1: FFE float • Modified COM v4.0 was used in this study
+ ffe bg 4 float FFE groups
+
+ ffe bf 5 UI taps per group
+
+ ffe Nf 60 UI float taps range
+
+ LF PreTap Ext 10 UI LF FFE pre tap ext
+
+ LF PostTap Ext 10 UI LF FFE post tap ext
+ 14
+P802.3dj Sept 2023 14
+
+ Page 15
+
+Preliminary CR/LR End to End COM Analysis
+CH1 with LF/PR FFE Ext (10/10) and COM DFE Float Location Method
+
+ • 2x FEXT + 1 x NEXT
+ • FFE Taps = (6+M+24) + 4x5
+ • COM = 3.51 dB (vs 3.31 dB)
+ • DER = 1e 4
+ • DFE tap 1 = 0.8495
+ • COM DFE = 1.1797 dB
+ • TX FIR = [0.0400 0 0 0.2800
+ 0.6800 0]
+ • CTLE = 18/ 1 dB
+ • RX FFE float tap loc = [25 26 27
+ 28 29 30 31 32 33 34
+ 35 36 37 38 39 44 45
+ 46 47 48]
+ – DFE float tap loc: [30 31 32 33 34 35
+ 36 37 38 39 40 41 42 43 44 45 46 47
+ 48 49]
+
+ 15 OIF Copyright © 2021
+
+ 15
+ P802.3dj Sept 2023 15
+
+ Page 16
+
+Preliminary CR/LR End to End COM Analysis
+CH2 with LF/PR FFE Ext (10/10) and COM DFE Location Method
+
+ • 2x FEXT + 1 x NEXT
+ • FFE Taps = (6+M+24) + 4x5
+ • COM = 4.01 dB (vs 3.34 dB)
+ • DER = 1e 4
+ • DFE tap 1 = 0.85
+ • COM DFE = 1.6499 dB
+ • TX FIR = [0.0400 0 0 0.3400
+ 0.6200 0]
+ • CTLE = 20/ 2 dB
+ • RX FFE float tap loc = [28 29 30
+ 31 32 33 34 35 36 37
+ 44 45 46 47 48 49 50
+ 51 52 53]
+ – DFE float tap loc: [26 27 28 29 30 33
+ 34 35 36 37 42 43 44 45 46 47 48 49
+ 50 51]
+
+ 16 OIF Copyright © 2021
+
+ 16
+ P802.3dj Sept 2023 16
+
+ Page 17
+
+LF/PR FFE Ext and Floating Taps COM Analysis with
+ 802.3dj KR/CR Channels Results 
+
+ 802.3dj KR/CR
+ Pre tap Post tap Float Tap Location
+ Float EQ FFE Coefficient Method Channels (88)
+ Extension Extension Method
+ ΔCOM (dB)
+
+ DFE LF/PR FFE 0 0 COM DFE 0.0
+
+ FFE LF/PR FFE Ext 10 10 COM DFE +0.284
+
+ Baseline (FFE + Float DFE)
+
+ Proposed FFE & Float FFE Method
+
+ 17
+P802.3dj Sept 2023 17
+
+ Page 18
+
+Observations and Conclusions
+
+• Based on existing linear fitting (LF) method as in IEEE 802.3 CL 85.8.3.3, we
+ can update Annex 93A to support FFE with fixed and floating taps
+• To accommodate MLSD and DFE in 802.3dj, partial response (PR) will be used
+ within the LF FFE method (LF/PR FFE)
+• To improve the performance and stabilities of LF/PR FFE, additional pre taps
+ and post taps are included in the LF/PR FFE calculations (LF/PR FFE Ext)
+ – Experiments showed that additional 10 pre taps and 10 post taps are sufficient
+• Existing floating location determination method in COM v4.0 can be reused in
+ finding floating FFE tap locations.
+• Experiments with latest 802.3dj KR/CR test channels, LF/PR FFE Ext with
+ floating FFE taps shown to improve COM results (w/ MLSD) moderately by
+ 0.28dB (vs. LF/PR FFE + float DFE taps)
+
+ 18
+ P802.3dj Sept 2023 18

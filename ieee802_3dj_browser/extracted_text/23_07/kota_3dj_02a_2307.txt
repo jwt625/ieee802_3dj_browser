@@ -1,0 +1,118 @@
+Towards 800GBASE LR1/ER1 PHY Baseline Decisions
+
+ Page 1
+
+Towards 800GBASE LR1/ER1
+ PHY Baseline Decisions
+
+ Kishore Kota – Marvell
+ Tom Williams – Cisco
+
+ P802.3dj Plenary Meeting, Berlin, Germany, July 2023
+
+ 1
+
+ Page 2
+
+Supporters
+
+• Vasu Parthasarathy, Broadcom • Kumi Omori, NEC • Chengbin Wu, ZTE
+• Haojie Wang, China Mobile • Erwan Pincemin, Orange • Chris Cole – Quintessent
+• Weiqiang Cheng, China Mobile • Yann Loussouarn, Orange • Arash Farhood – Marvell
+• Ray Nering, Cisco • Zhan Su, Ruijie Networks • Ali Ghiasi – Ghiasi Quantum
+• Gary Nicholl, Cisco • Ryan Yu, SiFotonics • Charles Park Juniper
+• Mike Sluyski, CIsco • Frank Chang, Source Photonics • Lenin Patra – Marvell
+• Tomoo Takahara, Fujitsu • Auster Chen, Spirent • Atul Strivastava NEL
+• Xue Wang, H3C • David Estes, Spirent • Samuel Liu Marvell
+• Yu Zhu, Hengtong Group • Paul Brooks, Viavi • Bo Zhang – Marvell
+• Ted Sprague, Infinera • Huijun Sha, Viavi • Vipul Bhatt – Coherent
+• Jeff Maki, Juniper • Aihua Liu, ZTE • Roberto Rhodes Coherent
+
+ 2
+
+ Page 3
+
+Introduction
+
+• Two key decisions for 800GBASE LR1 and ER1 to select a baseline
+
+ • Frame/FEC scheme
+
+ • Wavelength plan
+
+ 3
+
+ Page 4
+
+Pros and cons of the Frame/FEC choices
+
+• kota 3dj 01b 0723 provided a logic baseline to address 800GBASE 
+ LR1/ER1 objective using a concatenated KP4+BCH inner FEC
+ architecture
+ + Lightweight, low complexity, low power, low latency frame and FEC
+ + Enables both type 3 and type 2 modules
+ Requires new DSP developments to fully benefit from these advantages
+
+• nicholl 3dj 02 2307 provided a logic baseline to address 800GBASE 
+ LR1/ER1 objective using OFEC
+ + Leveraging existing 800ZR industry investments
+ Higher power, complexity and latency
+
+ 4
+
+ Page 5
+
+Pros and cons of the wavelength choices
+
+• C band ( 1550nm)
+ + All coherent investment to date is in this band
+ + Optical amplification technology is more mature
+ + Lower fiber loss is beneficial especially for 40km objective
+ Higher chromatic dispersion blocks many DSP optimizations
+
+• O band ( 1310nm)
+ + Low chromatic dispersion enables lower power DSP architectures
+ Optical amplification technology is not as mature
+
+ 5
+
+ Page 6
+
+What makes sense for 800GBASE LR1?
+
+• Frame/FEC choice
+ • Type 2 modules enabled using an inner FEC architecture provide clear
+ benefits to end users
+
+• Wavelength choice
+ • O band enables lower complexity designs which benefit the LR application
+
+ 6
+
+ Page 7
+
+What makes sense for 800GBASE ER1?
+
+• Wavelength choice
+ • C band is a clear frontrunner for the 40km application because of maturity of
+ optical amplification technology
+
+• Frame/FEC choice
+ • Given the low volumes of this application, it could benefit from leveraging
+ 800ZR development
+
+ 7
+
+ Page 8
+
+Proposed Resolution
+
+• Use O Band and inner code for 800GBASE LR1 PHY
+ • Logic baseline from kota 3dj 01b 2307
+ • Optical baseline from maniloff 3dj 01 2307 (slides 7 10)
+
+• Use C Band and OFEC for 800GBASE ER1 PHY
+ • Logic baseline from nicholl 3dj 02 2307
+ • Optical baseline from williams 3dj 01a 2305 (slides 7 10)
+
+ 8

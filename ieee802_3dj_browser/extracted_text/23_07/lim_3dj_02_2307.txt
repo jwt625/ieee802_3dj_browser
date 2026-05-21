@@ -1,0 +1,273 @@
+Reference Package Model and Parameters Towards COM Baseline
+
+ Page 1
+
+Reference Package Model and Parameters Towards
+ COM Baseline
+
+ Mike Peng Li, Zhiguo Qian, Jenny Xiaohong Jiang
+ Hsinho Wu, Masashi Shimanouchi, Kemal Aygun, Itamar Levin, Ariel Cohen
+ Intel
+
+ July, 2023
+
+P802.3dj July 2023 1
+
+ Page 2
+
+Background and Objectives
+
+ Presentations for 200G PAM4 reference package model and parameters
+ extracted from the latest test/design packages for high radix switches and
+ ASICs, as well as roadmap at 2024+, had been presented in 802.3df/dj, and
+ other related forums (e.g., OIF/CEI, Designcon)[1], [2], [3],[4], [5], [6],[7]
+ (“Type A” PKG)
+ Other presentations for high radix switches had been presented in
+ 802.3df/dj [8],[9],[10] (“Type B” PKG)
+ There are differences in material, design, and performance between “Type
+ A” and “Type B” PKGs, and this presentation intents to highlight those
+ differences, and discuss paths to reach consensus and move forward.
+
+ 2
+ P802.3dj July 2023 2
+
+ Page 3
+
+Comparison of Key Design/Material Characteristics of “Type A” vs “Type B” PKGs
+
+ Package “Type A” “Type B”
+
+ ABF (Ajinomoto build up film) material GL107 Like NA
+
+ Cross section 8 2 8, or 10 2 10 6 2 6, to 9 2 9
+
+ Core thickness 1000 µm 800 1200 µm
+
+ Trace routing lengths 33 mm max 30 40 mm max
+
+ Surface treatment CZ8401 Like NA
+
+ BGA ball pitch 0.8 mm 1.0 mm
+
+ Skip Layer Yes (x%) No
+ Trace line / space 30 / 60 / 30 mm 27 45 27 mm
+ Trace line / space (Skip Layer) 80 / 80 / 80 mm NA
+
+ Impedance 87.5 ohms 90 92 ohms
+ ABF height 35 µm 40 mm
+
+ P802.3dj July 2023 3
+
+ Page 4
+
+Comparison Proposed Reference PKG Models for “Type A” vs “Type B”
+
+ “Type A” “Type B”
+
+ TP0/TP5
+ TP0/TP5
+Die/Dev TL1 TL2 Die/Dev TL1 TL2 TL3 TL4
+ Zc/Zp Zc2/Zp2 Cp Zc1/Zp1 Zc2/Zp2 Zc3/Zp3 Zc4/Zp4 Cp
+
+ Characteristics Characteristics
+Same as 802.ck New
+TL1 (i.e., horizontal trace) and TL2 (vertical PTH) TL3 and TL4 physical structure correspondences
+ physical structure correspondences had been need to be explained, justified, and correlated
+ well understood/correlated
+
+ P802.3dj July 2023 4
+
+ Page 5
+
+Comparison of The Proposed Reference PKG Performance for “Type A” vs “Type B” (1/3)
+
+ Prop 212G Prop 212G Prop 212G
+ 802/3ck PKG “Type A” PKG “Type A” PKG “Type B” PKG “Type B” 212G Pkg 30mm T Line Jun’23
+ “Type A” 212G Pkg 30mm T Line May’23
+ Param T Line Model T Line Model T Line Model T Line Model “Type A” 212G Pkg 30mm T Line Mar’22
+ Param Param Param Param 802.3ck 106G Pkg 30mm T Line
+ (Mar’22 [5]) (May’23 [7]) ( [8],[9],[10])
+
+ Zp 30 mm 30 mm 30 mm 30 mm
+
+ γ0 0 /mm 0 /mm 5e 4 /mm 0 /mm
+
+ 6.141e 3 6.141e 3 6.141e 3 6.44805e 3
+ τ
+ ns/mm ns/mm ns/mm ns/mm
+
+ 9.909e 4 8.9e 4 8.9e 4 8.455e 4
+ a1 ns1/2/mm ns1/2/mm ns1/2/mm ns1/2/mm
+
+ 2.772e 4 1.55e 4 3.40225e 4
+ a2 2.0e 4 ns/mm ns/mm ns/mm ns/mm
+
+ Zc 87.5 Ω 87.5 Ω 87.5 Ω 92 Ω
+ Ro 50 Ω 50 Ω 50 Ω 50 Ω “Type B” 212G Pkg 30mm T Line Jun’23  “Type A” temp at 90C
+ “Type A” 212G Pkg 30mm T Line May’23  “Type B” temp not
+  For “Type B” PKG, only highlighted in “light blue” parameters are in its
+ available from latest proposal[10] “Type A” 212G Pkg 30mm T Line Mar’22
+ [8],[9],[10]  “Type B” horizontal loss is worse than 802.3ck by 0.57 dB at Nyquist, with 802.3ck 106G Pkg 30mm T Line
+ Zp=30 mm, γ0 = 0 /mm, and R0 = 50 Ω
+
+ P802.3dj July 2023 5
+
+ Page 6
+
+Comparison of The Proposed Reference PKG Performance for “Type A” vs “Type B” (2/3)
+
+ Prop 212G Prop 212G Prop 212G
+ 802/3ck PKG “Type A” PKG “Type A” PKG “Type B” PKG
+ Param T Line Model T Line Model T Line Model T Line Model
+ Param Param Param Param
+ (Mar’22 [5]) (May’23 [7]) ( [8],[9],[10])
+
+ Zp 33 mm 33 mm 33 mm 33mm
+
+ γ0 0 /mm 0 /mm 5e 4 /mm 0 /mm
+
+ 6.141e 3 6.141e 3 6.141e 3 6.44805e 3
+ τ
+ ns/mm ns/mm ns/mm ns/mm
+
+ 9.909e 4 8.9e 4 8.9e 4 8.455e 4
+ a1 “Type B” 212G Pkg 33mm T Line+PTH+Cp Jun’23
+ ns1/2/mm ns1/2/mm ns1/2/mm ns1/2/mm “Type A” 212G Pkg 33mm T Line+PTH+Cp May’23
+ “Type A” 212G Pkg 33mm T Line+PTH+Cp Mar’22
+ 2.772e 4 3.40225e 4 802.3ck 106G Pkg 33mm T Line+PTH+Cp
+ a2 1.55e 4 ns/mm 2.0e 4 ns/mm ns/mm ns/mm
+
+ Zc 87.5 Ω 87.5 Ω 87.5 Ω 92 Ω
+
+ Zp2 1.8 1.8 1.8 2.5 (1+1+0.5)
+  “Type A” temp at 90C “Type B” 212G Pkg 33mm T Line+PTH+Cp Jun’23
+ Zc2 92.5 Ω 92.5 Ω 92.5 Ω 70/80/100 Ω  “Type B” temp not
+ “Type A” 212G Pkg 33mm T Line+PTH+Cp May’23
+ available from
+ Ro 50 Ω 50 Ω 50 Ω 50 Ω “Type A” 212G Pkg 33mm T Line+PTH+Cp Mar’22 [8],[9],[10]
+
+ 802.3ck 106G Pkg 33mm T Line+PTH+Cp Cp 87 fF 40 fF 40 fF 50 fF
+
+ P802.3dj July 2023 6
+
+ Page 7
+
+Comparison of The Proposed Reference PKG Performance for “Type A” vs “Type B” (3/3)
+
+ IL (Horizontal IL (All, Delay  IL (Horizontal trace, IL (All, dB Delay 
+ trace, Zp=33mm, dB) (ns/mm) Zp=30mm , dB wrt 802.3ck) (ns/mm)
+ Zp=30mm, dB) wrt 802.3ck)
+
+ “Type A” 4.64 5.71 6.141e 3 1.12 2.56 0
+
+ “Type B” 6.33 7.68 6.44805e 3 +0.57 0.59 +0.30705e 3
+
+ 802.3ck 5.76 8.27 6.141e 3 
+
+ IL is measured at Nyquist
+
+ P802.3dj July 2023 7
+
+ Page 8
+
+Recap of Proposed “Type A” PKG Model
+
+ TP0/TP5
+ Die/Dev TL1 TL2
+
+ Zc/Zp Zc2/Zp2 Cp
+
+ P802.3dj July 2023 8
+
+ Page 9
+
+Recap of Proposed “Type A” PKG Model Parameters for High SERDES Density Devices
+
+ Parameter Setting Units
+
+ package tl gamma0 a1 a2 [0.0005 0.00089 0.0002]
+
+ package tl tau 0.006141 ns/mm
+
+ package Z c [87.5 87.5; 92.5 92.5 ] Ohm
+
+ TP0/TP5
+
+ Die/Dev Zc = 87.5 Ω Zc2 = 92.5 Ω
+
+ Zp2 = 1.8 mm Zp = TBD mm Cp =40 fF
+
+ P802.3dj July 2023 9
+
+ Page 10
+
+Summary and Discussions
+Two proposed reference PKG model and parameters are reviewed and compared, in
+ design techniques/choices, and associated performances
+“Type A” reference PKG has generational improvements for both horizontal trace loss
+ and overall loss vs 802.3ck, with two TL models same as 802.3ck
+“Type B” reference PKG has negative generational improvements for horizontal trace loss
+ and delay, however a slight overall loss improvement vs 802.3ck, but with four TL
+ models, different from 802.3ck
+All 200G/L link subsystems/components need to provide generational
+ advancements/improvements over previous 100G/L, to meet the required use cases
+ (e.g., up to 40 dB (bump to bump) for KR and CR with = 1m DAC)
+ • SERDES had demonstrated 2x in speed, BW, jitter, noise improvements
+ • Connectors had demonstrated 2x BW/IL improvements
+ • PKG needs to move in the same direction
+
+ 10
+ P802.3dj July 2023 10
+
+ Page 11
+
+References
+
+[1] J. Jiang et al, “Designing 224G PAM4 High Performance FPGA Package and Board with Confidence”, Designcon, 2021.
+[2] M. Li et al. “224G Package Investigations and COM Reference Model”, OIF (https://www.oiforum.com, oif2021.263.00), Nov, 2021
+[3] M. Li et al. “Reference Die and Package Models for CEI 224G PAM4”, OIF (https://www.oiforum.com, oif2022.065.01), Feb, 2022
+[4] M. Li et al. : https://www.ieee802.org/3/df/public/22 03/mli 3df 01a 220316.pdf, Mar, 2022
+[5] M. Li et al. : https://www.ieee802.org/3/df/public/22 03/mli 3df 02a 220316.pdf, Mar, 2022
+[6] Melitz et al. : https://www.ieee802.org/3/df/public/22 03/mellitz 3df 01b 220316.pdf, Mar, 2022
+[7] M. Li et al. : https://www.ieee802.org/3/dj/public/23 05/li 3dj 02 2305.pdf , May, 2023
+[8] L. Ben Artsi, and R. Mellitz: https://www.ieee802.org/3/df/public/22 07/benartsi 3df 01b 2207.pdf, Jul, 2022
+[9] R. Mellitz, A. Ran, L. Ben Artsi: https://www.ieee802.org/3/df/public/22 11/benartsi 3df 01a 2211.pdf , Jul, 2022
+[10] A. Ghiasi, A. Ran, R. Mellitz, L. Ben Artsi:
+https://www.ieee802.org/3/dj/public/adhoc/electrical/23 0622/benartsi 3dj elec 01a 230622.pdf , June, 2023
+
+ 11
+ P802.3dj July 2023 11
+
+ Page 12
+
+Straw Poll 1
+
+I would support the direction of the 200G/L package model to Annex 93A
+(COM) on slide 8
+ a) Yes
+ b) No
+ c) NMI
+ d) Abstain
+
+ P802.3dj July 2023 12
+
+ Page 13
+
+Straw Poll 2
+
+I would support package model parameters on slide 9 for COM of
+200G/Lane KR, CR, AUI chip to chip and chip to module host/high
+density SERDES devices
+ a) Yes
+ b) No
+ c) NMI
+ d) Abstain
+
+ P802.3dj July 2023 13
+
+ Page 14
+
+Thank You!
+
+ 14
+P802.3dj July 2023 14

@@ -1,0 +1,50 @@
+In Band Signaling Field (IBSF)
+
+ Page 1
+
+In Band Signaling Field (IBSF)
+ (Clause 177)
+ Comments 359, 469, 470, 471
+
+ Xiang He, Huawei
+
+IEEE P802.3dj Task Force, September 2024
+
+ Page 2
+
+This is a “pad” Current Status of IBSF
+
+ ● A 1024 bit pad (8 Inner FEC codewords) is inserted
+ periodically for each Inner FEC lane. This is a “pad codeword”
+ ○ Each codeword contains a 114 bit IBSF.
+
+ ● D1.0 and D1.1 left the IBSF as TBD.
+ ○ The details of how to use this IBSF are beyond the
+ scope of this standard.
+
+IEEE P802.3dj Task Force, September 2024 These are “pad bits” 2
+
+ Page 3
+
+Comments Received on IBSF
+
+IEEE P802.3dj Task Force, September 2024 3
+
+ Page 4
+
+Proposed Solution
+
+ Changes to the draft:
+ 1. Change the term “IBSF” to “pad bits”.
+ 2. Use the similar method that defined the pad bits in AM to define these “pad bits”:
+ ○ The 912 bit “pad bits” in each 1024 bit pad are scrambled 0’s.
+ ○ Use self synchronizing PRBS13 scrambler, with any non zero initial state.
+ ○ Scrambler state is retained from the previous pad.
+
+IEEE P802.3dj Task Force, September 2024 4
+
+ Page 5
+
+Thank you
+
+IEEE P802.3dj Task Force, September 2024 5

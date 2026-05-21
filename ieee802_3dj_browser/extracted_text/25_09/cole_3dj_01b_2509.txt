@@ -1,0 +1,337 @@
+Transmitter Functional Symbol Error Mask Test Proposal Update
+
+ Page 1
+
+Transmitter Functional Symbol Error Mask Test
+ Proposal Update
+
+ IEEE P802.3 Interim Session
+ 802.3dj Task Force Meeting
+ September 16, 2025
+ Chris Cole, et al.
+
+Comments: 227, 228, 233, 315, 448, 450, 510 through 516 inclusive
+
+ Page 2
+
+Author Team
+▪Fabio Bottoni, Cisco ▪Guangcan Mi, Huawei
+▪Matt Brown, Alphawave ▪Karl Muth, Broadcom
+▪Chris Cole, Coherent ▪Mark Nowell, Cisco
+▪Mike Dudek, Marvell ▪Vasudevan Parthasarathy,
+ Broadcom▪Ali Ghiasi, Ghiasi Quantum
+ ▪Roberto Rodes, Coherent▪Michael He, Terahop
+ ▪Fred Tang, Broadcom▪Tom Issenhuth, Huawei
+ ▪Pengyue Wen, Meta▪John Johnson, Broadcom
+ ▪Rang Chen Yu, Terahop▪Dirk Lutz, Eoptolink
+▪Marco Mazzini, Cisco ▪Xiang Zhou, Google
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 2
+
+ Page 3
+
+Supporters
+
+ ▪Bill Simms, NVIDIA ▪Eric Maniloff, Ciena ▪Antonio Tartaglia, Ericsson
+▪Paul Brooks, Viavi ▪Phil Sun, Credo ▪Jinxin Fu, AMAT
+▪Mabud Choudhury, Lightera ▪Haojie Wang, China Mobile ▪Alan Liu, Quintessent
+ ▪Zuliang Ruan, H3C ▪Helen Xu, Huawei ▪Hideki Isono, Fujitsu
+ Technologies ▪Vipul Bhatt, Coherent ▪Yuxin Zhou, Lumentum
+▪Mingwang Mao, Meituan ▪Jose Galán, Maxlinear ▪Ernest Muhigana, Lumentum
+ ▪Jeff Maki, Juniper/HPE ▪Tiger Ninomiya, Accelink ▪David Piehler, Dell
+ ▪Jeff Hutchins, Ranovus ▪Ed Nakamoto, Spirent ▪Ahmad El Chayeb, Keysight
+ ▪Christian Reimer, Hyperlight ▪Haifeng Liu, HG Genuine ▪Gary Landry, Texas
+▪Vivek Ragahurman, MixxTech ▪Frank Chang, SourcePhotonics Instruments
+▪Terry Little, FIT ▪David Chen, AOI ▪Adee Ran, Cisco
+▪Shimon Muller, Enfabrica ▪Jim Weaver, Arista ▪Zhiping Yao, Alibaba
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 3
+
+ Page 4
+
+Outline
+▪Introduction
+▪DRn BtB Test: 180.9.7 & 182.9.7 Changes
+▪Starting point Test Parameters
+▪FR4 & LR4 Over fiber Test: 181.9.7 & 183.9.7 Changes
+▪Proposed Text
+▪Appx 1: Over fiber & BtB Test Examples
+▪Appx 2: “Simplified” Tx Functional Test Proposal Problems
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 4
+
+ Page 5
+
+Introduction
+▪802.3dj TF adopted D2.1 with additional test of 200G/lane Ethernet transmit optics
+ • Proposal defined FRx as a compliant optical hardware receiver
+ • Definition changed during July Plenary, which now requires variable changes
+▪Test parameters
+ • Starting point in this presentation based on measurements by Roberto Rodes
+ • Require confirmation or updating based on further measurements
+ • Consensus values will be in a final proposal at a future meeting
+▪Over fiber test, mainly for chromatic dispersion penalty (CD) limit compliance
+ • Discussion started by the Author Team prior to July Plenary
+ • Deferred to after the meeting to limit initial proposal complexity.
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 5
+
+ Page 6
+
+DRn BtB Test: 180.9.7 & 182.9.7 Format & Name Changes
+▪During the July Plenary meeting the definition of Functional Receiver (FRx) was
+ changed, from compliant Optical Receiver (ORx), to VOA followed by ORx
+▪Equation (180 1) D2.1 specifies VOA output OMA (input to the ORx)
+ • This proposal specifies VOA level, i.e. the attenuation terms in (180 1) D2.1
+▪Tx TECQ, Tx TDECQ, Tx test margin are repetitive
+ • From: Tx TECQ To: DUT TECQ
+ • From: Tx TDECQ To: DUT TDECQ
+ • From: Tx test margin To: Test margin
+▪New variables VOA level, Tx DUT power budget, Test SMF power budget,
+ and ORx TECQ allocation added for clarity, with no change in functionality
+▪Final format and names deferred to the Editors.
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 6
+
+ Page 7
+
+DRn BtB Test: 180.9.7 & 182.9.7 Changes (1)
+
+[ Tx DUT ] → short Test SMF → [ FRx = VOA → ORx ]
+▪Tx DUT complies with characteristics in Table 180 7 (or 182 7)
+▪ORx complies with characteristics in Table 180 8 (or 182 8)
+▪FRx OMA = Tx DUT OMA (description only)
+▪ORx OMA = FRx OMA VOA level (description only)
+
+ VOA level = Tx DUT power budget Test SMF power budget
+
+ ORx TECQ allocation Test margin (180 1)
+▪Tx DUT power budget added to RxS OMA@TECQ=0 gives Tx DUT OMA(min)
+ in Table 180 7 (or 182 7)
+
+ Tx DUT power budget = Channel insertion loss + MPI+DGD penalty allocation
+
+ + max(DUT TDECQ, DUT TECQ) (180 2)
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 7
+
+ Page 8
+
+DRn BtB Test: 180.9.7 & 182.9.7 Changes (2)
+▪Test SMF power budget = 0 (180 3)
+▪ORx TECQ allocation is the delta between ORx RxS at DUT TECQ (test condition),
+ and RxS OMA extrapolated to TECQ = 0 in Table 180 8 (or 182 8) for TECQ = 0.9dB
+
+ (Using D2.1 terms: ORx TECQ allocation = DUT TECQ RxS TECQ correction)
+
+ ORx TECQ allocation = ORx RxS@DUT TECQ RxS OMA@TECQ=0 (180 4)
+▪Test margin increases ORx OMA away from noise limit
+▪Example showing full equivalence to attenuation terms in equation (180 1) in D2.1
+ VOA level = Channel insertion loss
+
+ + MPI+DGD penalty allocation
+
+ + max(DUT TDECQ, DUT TECQ) DUT TECQ + RxS TECQ correction
+
+ Test margin
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 8
+
+ Page 9
+
+Starting point Test Parameters
+▪Test margin = 1.5dB
+▪Operating BER = 2.40E 5
+▪Symbol Error Mask
+
+ Test symbol errors
+ per test block, k Probability Hmax(k) 8 1.75 × 10–12
+ (see 174A.8.5) 9 3.50 x 10 13
+ 1 1.15 × 10–1 10 3.50 x 10 13
+ 2 7.47 × 10–3 11 3.50 x 10 13
+ 3 3.24 × 10–4 12 3.50 x 10 13
+ 4 1.05 × 10–5 13 3.50 x 10 13
+ 5 2.73 × 10–7 14 3.50 x 10 13
+ 6 5.88 × 10–9 15 3.50 x 10 13
+ 7 1.08 × 10–10 16 3.50 x 10 13
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 9
+
+ Page 10
+
+FR4 & LR4 Over fiber Test: Mainly for CD Limit Compliance
+
+▪Same as BtB test:
+ • Descriptions
+ • Equations
+ • Test margin
+ • Operating BER
+ • Symbol Error Mask
+▪ Different than BtB test, highlighted in green:
+ • Tx DUT connected to FRx by longer Test SMF, or emulator mainly for chromatic
+ dispersion penalty (CD), with channel specifications in Table 181 14 (or 183 16)
+ • Test SMF budget, in equation 180 3, is non zero.
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 10
+
+ Page 11
+
+FR4 & LR4 Over fiber Test: 181.9.7 & 183.9.7 Changes (1)
+
+ [ Tx DUT ] → longer Test SMF → [ FRx = VOA → ORx ]
+▪Tx DUT complies with characteristics in Table 181 5 (or 183 6)
+▪ORx complies with characteristics in Table 181 6 (or 183 7)
+▪FRx OMA = Tx DUT OMA Test SMF loss (description only)
+▪ORx OMA = FRx OMA VOA level (description only)
+
+ VOA level = Tx DUT power budget Test SMF power budget
+
+ ORx TECQ allocation Test margin (180 1)
+▪Tx DUT power budget added to RxS OMA@TECQ=0 gives Tx DUT OMA(min)
+ in Table 181 5 (or 183 6)
+
+ Tx DUT power budget = Channel insertion loss + MPI+DGD penalty allocation
+
+ + max(DUT TDECQ, DUT TECQ) (180 2)
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 11
+
+ Page 12
+
+FR4 & LR4 Over fiber Test: 181.9.7 & 183.9.7 Changes (2)
+▪Test SMF power budget = Test SMF loss + Test SMF MPI+DGD penalty
+
+ + Test SMF DUT CD (180 3)
+▪ORx TECQ allocation is the delta between ORx RxS at DUT TECQ (test condition),
+ and RxS OMA extrapolated to TECQ = 0 in Table 181 6 (or 183 7) for TECQ = 0.9dB
+
+ ORx TECQ allocation = ORx RxS@DUT TECQ RxS OMA@TECQ=0 (180 4)
+▪Test margin increases ORx OMA away from noise limit
+▪Example with ORx RxS = RxS OMA(max) for all TECQ
+
+ VOA level = Channel insertion loss Test SMF loss
+
+ + MPI+DGD penalty allocation Test SMF MPI+DGD penalty
+
+ + max(DUT TDECQ, DUT TECQ) DUT TECQ Test SMF DUT CD
+
+ Test margin
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 12
+
+ Page 13
+
+Proposal Text
+▪Proposal text is in issenhuth 3dj 01 2509, or later revision if any.
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 13
+
+ Page 14
+
+Appx 1: FR4 500 (Clause 181) Over fiber & BtB Test Examples
+
+ CL 181 RxS OMA(max)@TECQ=0 4.1 Channel insertion loss 3.5 MPI+DGD penalty allocation 0.6 Tx OMA(min)@TECQ=0 0.0
+
+ Case Tx DUT ( per Table 181 5) Test SMF (per Table 181 7) FRx (per 181.9.7)
+
+ Test SMF max( actual estimated ORx RxS ORx Test OMA Test VOA No. actual TECQ TDECQ TECQ, margin @DUT OMA margin dBm margin level DUT CD TDECQ) loss MPI+DGD DUT CD loss MPI+DGD DUT CD TECQ dBm error
+
+ 1 2.0 3.0 3.0 1.0 4.0 3.5 0.6 1.0 3.5 0.6 1.0 2.1 1.5 1.5 2.0 0.0
+ max
+ 2 pos 2.0 3.0 3.0 0.0 3.0 3.5 0.6 1.0 3.5 0.6 1.0 2.1 1.5 1.5 1.0 0.0
+ penalty
+ 3 2.0 3.0 3.0 1.0 4.0 2.0 0.3 1.0 2.0 0.3 1.0 2.1 1.5 0.3 1.7 0.0
+
+ 4 typ. pos 2.0 3.0 3.0 0.0 3.0 2.0 0.3 0.7 2.0 0.3 0.7 2.1 1.2 0.9 0.1 0.0
+
+ 5 2.0 3.0 3.0 0.0 3.0 0.0 0.0 0.0 0.0 0.0 0.0 2.1 1.5 3.6 0.6 0.0
+ 0 6 2.0 2.0 2.0 1.0 3.0 0.0 0.0 0.0 0.0 0.0 0.0 2.1 1.5 2.6 0.4 0.0 penalty
+ 7 3.0 2.0 3.0 0.0 3.0 0.0 0.0 0.0 0.0 0.0 0.0 1.1 1.5 2.6 0.4 0.0
+
+ 8 3.0 2.0 3.0 1.0 4.0 2.0 0.3 1.0 2.0 0.3 1.0 1.1 1.5 1.3 0.7 0.0
+ min
+ 9 neg 3.0 2.0 3.0 0.0 3.0 3.5 0.6 1.0 3.5 0.6 1.0 1.1 1.5 0.5 0.0 0.0
+ penalty
+ 10 3.0 2.0 3.0 1.0 4.0 3.5 0.6 1.0 3.5 0.6 1.0 1.1 1.5 0.5 1.0 0.0
+
+Test margin error = (ORx OMA = Tx DUT OMA Test SMF actual loss VOA level) (ORx RxS@actual TECQ + Test SMF actual MPI+DGD+DUT CD penalty + Tx margin + Test margin)
+
+ Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 14
+
+ Page 15
+
+Appx 1: LR4 (Clause 183) Over fiber & BtB Test Examples
+
+ CL 183 RxS OMA(max)@TECQ=0 6.9 Channel insertion loss 6.3 MPI+DGD penalty allocation 1.1 Tx OMA(min)@TECQ=0 0.5
+
+ Case Tx DUT (per Table 183 5) Test SMF (per Table 183 7) FRx (per 183.9.7)
+
+ Test SMF max( actual estimated ORx RxS ORx Test OMA Test VOA No. actual TECQ TDECQ TECQ, margin @DUT OMA margin dBm margin level DUT CD TDECQ) loss MPI+DGD DUT CD loss MPI+DGD DUT CD TECQ dBm error
+
+ 1 2.0 3.5 3.5 1.0 5.0 6.3 1.1 1.5 6.3 1.1 1.5 4.9 1.5 1.5 0.2 0.0
+
+ 2 2.0 3.5 3.5 0.0 4.0 6.3 1.1 1.5 6.3 1.1 1.5 4.9 1.5 1.5 0.8 0.0
+ max
+ 3 pos 2.0 3.5 3.5 0.0 4.0 5.3 0.5 1.5 5.3 0.5 1.5 4.9 1.5 0.1 1.4 0.0
+ penalty
+ 4 2.0 5.5 5.5 1.0 7.0 5.3 0.5 1.5 5.3 0.5 3.5 4.9 1.5 0.1 1.6 2.0
+
+ 5 2.0 3.5 3.5 1.0 5.0 5.3 0.5 1.5 5.3 0.5 1.5 4.9 1.5 0.1 0.4 0.0
+
+ 6 typ. pos 2.0 3.5 3.5 1.0 5.0 5.3 0.5 1.0 5.3 0.5 1.0 4.9 0.5 1.6 1.9 0.0
+
+ 7 2.0 3.5 3.5 0.0 4.0 0.0 0.0 0.0 0.0 0.0 0.0 4.9 1.5 7.4 3.4 0.0
+
+ 8 2.0 2.5 2.5 0.0 3.0 0.0 0.0 0.0 0.0 0.0 0.0 4.9 1.5 6.4 3.4 0.0 0
+ penalty 9 4.0 2.5 4.0 1.0 5.5 0.0 0.0 0.0 0.0 0.0 0.0 2.9 1.5 5.9 0.4 2.0
+
+ 10 2.0 2.5 2.5 1.0 4.0 0.0 0.0 0.0 0.0 0.0 0.0 4.9 1.5 6.4 2.4 0.0
+
+Test margin error = (ORx OMA = Tx DUT OMA Test SMF actual loss VOA level) (ORx RxS@actual TECQ + Test SMF actual MPI+DGD+DUT CD penalty + Tx margin + Test margin)
+
+ Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 15
+
+ Page 16
+
+Appx 2: “Simplified” Tx Functional Test Proposal Problems (1)
+▪Fully accurate page 12 VOA level equation “simplified” by removing red lined terms
+
+ VOA level = Test margin + Channel insertion loss Test SMF loss
+
+ + MPI+DGD penalty allocation Test SMF MPI+DGD penalty
+
+ + max(DUT TDECQ, DUT TECQ) DUT TECQ Test SMF DUT CD
+ • Full equation can always be “simplified”
+ • A “simplified” equation can never be expanded; full accuracy is lost
+▪No Test SMF MPI+DGD penalty term problem:
+ • Test SMF MPI+DGD penalty is never zero for longer Test SMF like 2km or 10km,
+ i.e. zero is always a bad estimate
+ • 0 < Test SMF MPI+DGD penalty < MPI+DGD penalty(max) is always better
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 16
+
+ Page 17
+
+Appx 2: “Simplified” Tx Functional Test Proposal Problems (2)
+▪No (max(DUT TDECQ, DUT TECQ) DUT TECQ + Test SMF DUT CD) term
+ problems:
+ • Excess Tx DUT OMA when (TDECQ TECQ) Test SMF DUT CD is not a
+ beneficial “credit”
+
+ Negates solving high TDECQ field problems which cause excess
+ Tx DUT OMA; a major reason for the functional test proposal
+ • Test over three fiber types, with complex, costlier set up and 3x the test time
+ replacing automatic computer VOA level adjustment is not a simplification
+
+ It is an equation simplification and a test complication.
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 17
+
+ Page 18
+
+Transmitter Functional Symbol Error Mask Test
+ Proposal Update
+
+ Thank you
+
+Transmitter Functional Symbol Error Mask Test Proposal Update / IEEE P802.3 Interim Session / 802.3dj Task Force Meeting / September 16, 2025 / Chris Cole, et al. 18

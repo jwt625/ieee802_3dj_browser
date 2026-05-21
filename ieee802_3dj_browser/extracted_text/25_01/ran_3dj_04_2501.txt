@@ -1,0 +1,82 @@
+Reference ILdd equations for HCB and MCB
+
+ Page 1
+
+Reference ILdd equations for
+ HCB and MCB
+ Comments 357 and 358
+ Adee Ran, Cisco
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 1
+
+ 
+
+ Page 2
+
+Addressing these TBDs
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 2
+
+ 
+
+ Page 3
+
+Test fixture data
+
+ • Using contributed S parameters from sekel 3dj 02 2407
+ • QSFP DD test fixture, per slide 7 of sekel 3dj 01 2407
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 3
+
+ 
+
+ Page 4
+
+HCB fitted ILdd (polynomial in 𝑓𝑓)
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 4
+
+ 
+
+ Page 5
+
+MCB fitted ILdd (polynomial in 𝑓𝑓)
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 5
+
+ 
+
+ Page 6
+
+Reference ILdd values at 53.125 GHz
+
+ HCB – excellent match to fitted equation
+
+ MCB with connector: 9.75 3.8 = 5.95 dB ? (not a good match – equation yields 4.76 dB)
+
+ Note that the measured MTF shown on slide 7 of sekel 3dj 01 2407 has ILdd of just 8.8 dB. This would make
+ the MCB + connector become just 5 dB, to which the equation matches better.
+ However, no S parameter that yield 9.75 dB were provided.
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 6
+
+ 
+
+ Page 7
+
+Proposal
+
+ • Replace Equations 179B–1 and 179B–2, with the equations shown on
+ slides 4 and 5, respectively.
+ • Generate Figure 179B–1 accordingly.
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 7
+
+ 
+
+ Page 8
+
+That’s all
+ Questions?
+
+ January 2025 IEEE P802.3dj Task Force interim meeting, Phoenix 8

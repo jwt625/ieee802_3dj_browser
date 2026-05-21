@@ -1,0 +1,504 @@
+Consideration on Framing Sequence for Type 2 Inner FEC
+
+ Page 1
+
+Consideration on Framing Sequence for
+ Type 2 Inner FEC
+
+ Kechao Huang, Xiaoling Yang, Qinhui Huang, and Huixiao Ma
+ Huawei Technologies
+
+IEEE 802.3dj Task Force
+
+ Page 2
+
+Background
+
+ Type 2 PHY/FEC with Inner(128,120) code and padding was adopted
+
+  See patra 3dj 01b 2303, and motion 5 in motions 3dfdj 2303 in March 2023
+
+  Insert 384 padding bits after every 3264 Hamming codewords →113.4375GBaud
+
+  Framing Sequence (FS) included in padding bits for synchronization in receiver
+ From patra 3dj 01b 2303
+ FS synchronization was analyzed in barakatain 3dj 01a 2303
+
+  Consider 48 bit FS (0x9A, 0x4A, 0x26, 0x65, 0xB5, 0xD9) same as the 200G/400G/800G PCS AM (common marker portion)
+
+  Suggest the FS lock process: Each FS lock looks for n=3 valid FS, and Out of FS Lock is when k=6 invalid FS observed
+
+ Simplified pad insertion was proposed in rechtman 3dj 01a 2305
+
+  Propose to insert 1024 (8 × 128) padding bits after every 8704 Hamming codewords, in addition to Hamming interleaver protection
+
+  In order to allow possible implementation of Search & Test synchronization
+
+ From rechtman 3dj 01a 2305
+ 2/20
+
+ Page 3
+
+This presentation
+
+  Provide detailed FS lock process including FS lock state diagram for future draft document
+
+  Propose to improve the FS format for hardware reuse purpose
+
+  Analyze the Search & Test synchronization method
+
+ 3/20
+
+ Page 4
+
+FS lock process
+  Recap on the analysis on FS lock process
+
+  Consider the 48 bit FS (0x9A, 0x4A, 0x26, 0x65, 0xB5, 0xD9) same as the common
+ marker (CM) portion of the 200G/400G/800G PCS AM 
+
+  The FS divided into 12 half byte nibbles; If 𝑚𝑚=9 or more nibbles in the candidate
+ block match the corresponding known nibbles in the FS portion, the candidate block is
+ considered a valid FS +
+
+  Each lock looks for n=3 valid FS, and Out of Lock if k=6 invalid FS observed, for
+ guaranteeing true lock with very high probability, with expected time to failure AOU
+
+ From IEEE 802.3 Clause 119
+
+ The 0x9A4A2665B5D9 in previous contributions is typo.
+ Note that each octet is transmitted LSB to MSB.
+ +This process is same as the CM sync, see the amp valid From barakatain 3dj 01a 2303 description in “IEEE 802.3 2022 119.2.6.2.2 Variables”
+ 4/20
+
+ Page 5
+
+FS lock process: lock state diagram
+
+ Proposed lock state diagram for Type 2 PHY/FEC
+
+  The 800G receiver (with 4 lanes) shall implement 4 FS lock processes and an FS process operates independently on each lane
+
+  The FS lock can identify both the Hamming codeword boundary and the location of padding bits
+ 5/20
+
+ Page 6
+
+Proposed FS format (1/2) 48 bit
+ payload FS PAD
+  Essential function in the FS lock process:
+ FS format in patra 3dj 01b 2303
+
+  The 48 bit FS portion are compared on a nibble wise basis (12 comparisons)
+
+  The FS are continuous in the bits stream, which may not be hardware reuse friendly
+
+  Propose to organize the groups of FS
+
+  Mimic the organization of the 200G/400G/800G PCS AM, and allow the logic reuse
+
+  The 48 bit FS consist of two groups, each with three bytes
+
+  There is a one byte gap between the two groups. Corresponding FS sync correlator
+
+ 48 bit FS
+
+ payload PAD
+ Continuous Proposed FS format
+ 48 bit CM format
+
+ Continuous
+ 48 bit CM
+
+ Final Adopted
+ format
+ From gustlin 01 0216 logic Corresponding FS sync correlator
+ 6/20
+
+ Page 7
+
+Proposed FS format (2/2)
+
+  The effect on the padding specification 
+
+  The position of “1 byte Message index” was changed to “be located between two 3 byte FS groups”
+
+  The size of “1 byte Message index”, “1 byte Message type”, and “36 byte Message content” remain the same
+
+ 8 bit Hamming 8 bit Hamming 8 bit Hamming
+ Parity Parity Parity 128 bits 128 bits 128 bits
+
+ FS
+
+ Message Message 48 bit FS 36 Byte Message content CRC 8 index type Parity
+ Continuous 48 bit FS format in patra 3dj 01b 2303
+
+ 8 bit Hamming 8 bit Hamming 8 bit Hamming
+ 48 bit FS Parity Parity Parity
+
+ Message Message CRC 8 36 Byte Message content index type Parity
+ From patra 3dj 01b 2303 Proposed 24 bit FS + 24 bit FS format
+
+ It can easily be extended for the Simplified Pad Insertion in rechtman 3dj 01a 2305
+ 7/20
+
+ Page 8
+
+The Search & Test synchronization: at first glance (1/2)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  At first glance, an inner codeword boundary state machine may search for a pre defined number T of zero syndrome received inner
+ “codewords” in a window of 128×W received bits ⇒may not work
+
+  Here, take W =16 and error free received bits as example.
+De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ 128×16 received bits
+ zero syndrome
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 16 zero syndrome
+ received inner
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 “codewords”
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ De interleave into A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ 16 sequences
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ 8/20
+
+ Page 9
+
+The Search & Test synchronization: at first glance (2/2)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  At first glance, an inner codeword boundary state machine may search for a pre defined number T of zero syndrome received inner
+ “codewords” in a window of 128×W received bits ⇒may not work
+
+  Here, take W =16 and error free received bits as example.
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ 128×16 received bits
+ zero syndrome
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 14 zero syndrome
+ received inner
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 “codewords” even in the
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 wrong de interleave
+ position
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 ⇒need to be optimized
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ De interleave into A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ 16 sequences
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ non zero syndrome non zero syndrome
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 9/20
+
+ Page 10
+
+Potential Search & Test synchronization method (1/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 … …
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ De interleave into A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+8 sub streams: Case 1
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ 10/20
+
+ Page 11
+
+Potential Search & Test synchronization method (2/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 … …
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ De interleave into A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+8 sub streams: Case 2
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 11/20
+
+ Page 12
+
+Potential Search & Test synchronization method (3/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 … …
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ De interleave into A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+8 sub streams: Case 3
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 12/20
+
+ Page 13
+
+Potential Search & Test synchronization method (4/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 … …
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ De interleave into A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+8 sub streams: Case 4
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 13/20
+
+ Page 14
+
+Potential Search & Test synchronization method (5/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127 … …
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ De interleave into A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+8 sub streams: Case 5
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 14/20
+
+ Page 15
+
+Potential Search & Test synchronization method (6/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1 … …
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ De interleave into A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+8 sub streams: Case 6
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 15/20
+
+ Page 16
+
+Potential Search & Test synchronization method (7/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1 … …
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ De interleave into A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+8 sub streams: Case 7
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 16/20
+
+ Page 17
+
+Potential Search & Test synchronization method (8/8)
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Need to take into consideration the effect of the 8 way Hamming codeword interleaver
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+ De interleave position
+
+ A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 0 A 2 A 126 A 126 A 126 A 126 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 0 B 2 B 126 B 126 B 126 B 126 C 0 C 0 … … … … A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 1 A 3 A 127 A 127 A 127 A 127 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 1 B 3 B 127 B 127 B 127 B 127 C 1 C 1
+ Group A: 8 interleaved codewords Group B: 8 interleaved codewords
+ Each sub stream
+ operates the S&T A 0 A 1 A 2 A 3 A 4 A 5 ... A 126 A 127 B 0 B 1 B 2 B 3 B 4 B 5 ... B 125 B 126 B 127
+ sync independently
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1 … …
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ De interleave into A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+8 sub streams: Case 8
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+
+ A 2 A 3 A 4 A 5 A 6 A 7 ... B 0 B 1 B 2 B 3 B 4 B 5 B 6 B 7 ... B 127 C 0 C 1
+ 17/20
+
+ Page 18
+
+Comments on the Search & Test synchronization
+
+  The inner codeword boundary can be identified by using the Hamming syndrome checking
+
+  Traditional S&T synchronization method may use an inner codeword boundary state machine to search for a pre defined number T of
+ zero syndrome received inner “codewords” in a window of 128×W received bits, which is operated on the received bit stream
+
+  Above traditional S&T synchronization method may not work, need to be improved
+
+  The effect of the 8 way Hamming codeword interleaver need to be taken into consideration
+
+  One potential S&T synchronization method is provided to identify the Hamming codeword boundary
+
+  In the receiver side, the received bit stream is de interleaved into eight sub streams
+
+  Each S&T state machine on a sub stream searches for T zero syndrome received “codewords” in a window of 128×W received bits
+
+  The FS lock is still required to identify the location of padding bits after the above Search & Test synchronization
+
+ 18/20
+
+ Page 19
+
+Summary and Conclusions
+
+ We presented detailed framing sequence (FS) lock process for future draft document
+
+  Consider the 48 bit FS (0x9A, 0x4A, 0x26, 0x65, 0xB5, 0xD9) same as the common marker (CM) portion of
+ 200G/400G/800G PCS AM
+
+  Include detailed state diagram of Framing sequence lock
+
+  The FS lock can identify both the Hamming codeword boundary and the location of padding bits
+
+ We proposed an improved FS format
+
+  Mimic the organization of the 200G/400G/800G PCS AM for hardware reuse purpose
+
+  The 48 bit FS consist of two groups, each with three bytes, and there is a one byte gap between the two groups
+
+ We discussed and analyze the Search & Test synchronization method
+
+  The proposed Search & Test synchronization can be used to identify the Hamming codeword boundary
+
+  The FS lock is still required to identify the location of padding bits after the Search & Test synchronization
+
+ 19/20
+
+ Page 20
+
+Thank you

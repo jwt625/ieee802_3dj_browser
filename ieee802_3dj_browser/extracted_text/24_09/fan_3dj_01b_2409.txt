@@ -1,0 +1,170 @@
+Clarifications on Transmitter Constellation Closure (TCC) and Extended TCC (ETCC) as the Transmitter Quality Metric (TQM) for Coherent Transmitters
+
+ Page 1
+
+IEEE P802.3dj interim meeting, September 16 19, 2024
+
+Clarifications on Transmitter Constellation Closure (TCC)
+ and Extended TCC (ETCC) as the Transmitter Quality
+ Metric (TQM) for Coherent Transmitters
+ in correspondence to Comment 259
+
+ Qirui Fan and Xiang Liu
+ Huawei Hong Kong Research Center, China
+
+ 1
+
+ Page 2
+
+TQM considered by IEEE 802.3dj
+
+ According to dambrosia 3dj optx 01 240829, IEEE 802.3dj is considering:
+
+ Calculate TQM Calculation for 800GBASE LR1, 800GBASE ER1 20, 800GBAS ER1, as:
+ TQM = ΔRSNRtx, Tx only RSNR penalty (Renamed as “Extended TCC”) in dB (normative
+ with a maximum specification)
+
+ We have also stated that
+ (1) “Calculation of the TCC provides the Tx only RSNR penalty (RSNRtx) seen by the
+ TQM reference receiver.”
+ (2) “The ETCC specification can be generically represented by a BER vs TCC waterfall
+ mask, i.e., “X dB TCC @ BER being Y decades (e.g., 0/1/2) lower than BERref.”, similar
+ to that reported in fan 3dj 02a 2407 and oif2024.422.00.
+
+ In the presentation, clarifications on TCC and ETCC as the TQM for coherent transmitters
+ are provided.
+
+ 2
+
+ Page 3
+
+The TCC Test Method (digital/virtual noise loading)
+
+ Reference: dambrosia 3dj optx 01 240829
+
+ TQM Test Setup Offline digital signal processing used for TQM calculation
+
+ • More descriptions for each step can be found on Page 7 of
+ fan 3dj 02a 2407.pdf.
+
+ 2
+ 𝜎ideal 𝑝unfiltered
+ TCC dB = 10log10 2 2 + 10log10
+ 𝜎TUT + 𝜎𝑠 𝑝filtered
+
+ 3
+
+ Page 4
+
+The essence of the extended TCC (ETCC) approach (1)
+ According to SG15 TD214/WP2 , the ETCC approach uses a 2 step process:
+ 1. Sample the BER waterfall curve by sweeping virtual noise loadings in the linear (log scale) regime.
+ 2. Transform both axes to noise to signal ratio, conduct linear fitting, and solve the required SNRvirtual noise.
+ 10 1 sample 1
+ linear fitting 𝑦= 𝑎𝑥+ b
+ sample 2
+ 10 2 target BERref. unit] sample 3
+ 1/SNR(BERref. )
+ theoretical BER to SNR 10 3 sample 4 [linear
+ BER conversion assuming AWGN
+
+ 10 4
+ a:=EC (eye closure) 1/SNR(BER)
+ 10 5
+ (E)TCC metric
+ b:=NSRtx modem
+ SNRvirtual noise [dB] 1/SNRvirtual noise [linear unit]
+ Comments on this approach:
+ • One can do fitting in the 1st step to extract required SNRvirtual noise, so the 2nd step becomes unnecessary for pure TQM.
+ • The EC here is referred to as Eye Closure, but it actually reflects noise enhancement and many other factors. It is unlike Ceq
+ in TDECQ, which is only determined by FFE frequency response. So, EC here is not as well defined as Ceq in TDECQ.
+ • Therefore, the EC and NSRtx modem are at most informative terms, which only need to be specified optionally.
+ 4
+
+ Page 5
+
+The essence of ETCC (2)
+
+ In maniloff 3dj 02 2405, it was commented that TCC assumes EC=1. This is not
+ true. In fact, the effect of noise enhancements are implicitly embedded in TCC
+ calculation. Specifically, TCC measures the loaded noise power at the input of
+ reference equalizer, so that the equalizer enhanced noises are functioning in the
+ measurement loop.
+
+ The reasons for the ETCC approach to be referred to as extended TCC are:
+ 1. Its 2 parameter fitting explicitly characterizes the linear regime of the BER
+ waterfall curve, which provides an indication of the error floor behavior (which
+ may be valuable to end users).
+
+ 2. SNRvirtual noise@BERref. can be evaluated in extended ways. Besides noise
+ searching, fitting or interpolation are also viable.
+
+ 5
+
+ Page 6
+
+A simple specification of ETCC via the BER TCC waterfall mask
+(Based on fan 3dj 02a 2407 and oif2024.422.00)
+
+ virtual noise loading • The BER TCC waterfall curve is readily
+ TCC=5dB available during the TCC measurement.
+ • A simple ETCC specification via a BER TCC
+ 2E 2 waterfall mask can be used to confine the
+ error floor behavior, e.g., TCC =10dB
+ BERBER TCCTCC ETCCTCC
+ TCC =20dB maskmask 1 1 maskmask 2 2 
+ 2E 22E 2 55 dBdB 2.52.5 dBdB
+ 2E 32E 3 1010 dBdB 55 dBdB
+
+ Tx ideal 2E 42E 4 2020 dBdB 1010 dBdB
+ ( : a loose mask example; : a tight mask example)
+  The BER TCC waterfall mask can be readily defined as:
+ [X, Y, Z]dB TCC @ BER=[1, 0.1, 0.01]×BERref.
+  This specification approach is simple, illustrative and Reference: fan 3dj 02a 2407
+ user friendly. (adapted with additional annotations here for clarity) 6
+
+ Page 7
+
+One error made in maniloff 3dj 02 2405 when comparing TCC with ETCC
+
+ • In maniloff 3dj 02 2405, 𝐸𝑆𝑁𝑅𝑟𝑒𝑓(the pre 
+ FEC SNR@𝐵𝐸𝑅𝑟𝑒𝑓for TUT) is incorrectly set to
+ be equal to 𝐸𝑆𝑁𝑅𝑡ℎ(pre FEC SNR@𝐵𝐸𝑅𝑟𝑒𝑓for
+ ideal Tx ). Thus, the conclusion that
+ TCC=ETCC only when ECtx=1 is incorrect.
+
+ • In fact, 𝑅𝑆𝑁𝑅𝑎𝑠𝑒≡ 2𝑆 , so that
+ 𝜎𝑇𝑈𝑇
+ 2 2
+ 𝑅𝑆𝑁𝑅𝑎𝑠𝑒 𝜎𝑡ℎ ≡𝜎𝑖𝑑𝑒𝑎𝑙𝑅𝑆𝑁𝑅𝑡ℎ≠𝑅𝑆𝑁𝑅𝑟𝑒𝑓! Δ𝑅𝑆𝑁𝑅𝑡𝑥= = 2 𝑅𝑆𝑁𝑅𝑡ℎ 𝜎𝑎𝑠𝑒 𝜎𝑇𝑈𝑇2
+ is valid for any 𝐸𝐶𝑡𝑥.
+
+ • Thus “TCC provides the Tx only RSNR penalty
+ (RSNRtx) seen by the TQM reference
+ receiver”, and is equivalent to ETCC in term of
+ assessing RSNRtx.
+
+ • ETCC is regarded as the extended TCC
+ because it extends beyond providing RSNRtx,
+ by providing two additional (informative)
+ parameters, ECtx and NSRtx.
+
+ Page 8
+
+Concluding remarks
+
+ We have presented the essences of the TCC and ETCC approaches.
+
+ TCC provides the Tx only RSNR penalty (RSNRtx) seen by the TQM
+ reference receiver.
+
+ ETCC additionally provides the BER RSNRtx slope information, which is
+ valuable to indicate the error floor behavior.
+
+ A simple and illustrative way to specify ETCC is to use the BER TCC
+ waterfall mask, which can also provide more information on the error floor
+ behavior than just one slope.
+
+ Thank you!
+
+ 8

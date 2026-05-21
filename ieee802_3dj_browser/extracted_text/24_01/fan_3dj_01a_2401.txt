@@ -1,0 +1,171 @@
+Study on LossQ for 800G ER1
+
+ Page 1
+
+IEEE P802.3dj Interim Meeting, 22 25 January 2024
+
+ Study on LossQ for 800G ER1
+
+Qirui Fan(1), Chendi Jiang(2), Xiang Liu(1), Chris Cole(3), Rang Chen (Ryan) Yu(4), Nobuhiko Kikuchi(5), Frank Chang(6),
+ Maxim Kuschnerov(7), and Frank Effenberger(8)
+(1)Huawei Hong Kong Research Center, China; (2)Huawei Technologies, Wuhan, China; (3)Coherent, USA; (4)InnoLight;
+ (5)Hitachi, Japan; (6)Source Photonics; (7)Huawei European Research Institute, Germany; (8)Futurewei, USA.
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 1
+
+ Page 2
+
+Supporters
+
+  Roberto Rodes (Coherent)
+
+  Vincent Ferretti (Corning)
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 2
+
+ Page 3
+
+Introduction
+
+  In the November 2023 IEEE 802 plenary meeting, the baseline proposal for
+ 800GBASE LR4 (rodes 3dj 01a 2311) was approved, with the chromatic dispersion
+ (CD) values to be specified by using a statistical methodology similar to PMDQ.
+
+  The same statistical methodology has also been used for fiber loss to specify the link
+ design attenuation (LDA) (20190717 Link Loss and 20191112 Ferretti 3cs 01),
+ which has been adopted in IEEE 802.3cs (SuperPON) (20200617 Du 3cs 01a).
+
+  In this contribution, we extend the statistical methodology to fiber loss and evaluate
+ the LossQ values for G.652 fibers in the O band.
+
+  The use of the LossQ methodology may make it feasible for 800G ER1 and 800G LR1
+ to operate in the O band with the same FEC, and provide more link margin for IMDD 
+ based solutions.
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 3
+
+ Page 4
+
+Background on LDA
+
+  According to 20190717 Link Loss and 20191112 Ferretti 3cs 01, when optical links
+ have multiple ( 8) concatenated links, statistical modeling can be used to determine
+ more realistic and economical design models
+
+  IEEE 802.3cs (SuperPON) has adopted the LDA model
+ that reduces the G.652 fiber loss spec from 0.3dB/km
+ to 0.22dB/km in the C band by assuming M=8 and
+ Q=1E 3, as shown on the right hand side.
+
+  The LDA model adopted in IEEE 802.3cs also reduces
+ the L band loss spec from 0.35dB/km to 0.24dB/km
+ (20200617 Du 3cs 01a).
+
+  We can apply the LDA model to O band fiber loss spec
+ for IEEE 802.3dj.
+
+ After 20190717 Link Loss slide 8.
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 4
+
+ Page 5
+
+Typical G.652 fiber loss distributions in the O band ( 1310nm)
+
+ Case A B C D
+
+ Number of 42182 9850 5744 5900
+ samples
+
+ Here, Case A is the best case, while Case B is the worst case.
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 5
+
+ Page 6
+
+Analytical modeling of the fiber Loss distribution
+
+ GEV( Generalized extreme value) distribution achieves the best
+ likelihood among several statistical models
+
+ Insights: fiber loss has minima by nature, and GEV can both describe data
+ maxima/minima and the distribution.
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 6
+
+ Page 7
+
+Analytical evaluation of link LossQ distribution
+
+ We can derive the GEV distribution of the fiber loss from the measured data
+
+ Loss 𝜆= 𝐺𝐸𝑉(𝜇, 𝜎, 𝜉),
+
+ where 𝜇is the location parameter, 𝜎is the scale parameter, and 𝜉is the shape parameter [1],
+
+ which are determined through maximal likelihood estimation (MLE).
+
+ In the case of cable segmentations,
+ 𝑀
+ 𝐿𝑜𝑠𝑠𝑀𝜆= 𝐿𝐶𝑎𝑏𝐿𝑜𝑠𝑠𝑖𝜆/𝑀
+ 𝑖=1
+ 𝑤ℎ𝑒𝑟𝑒𝐿𝐶𝑎𝑏= 40 km for ER
+
+ Numerically, Loss 𝜆and 𝐿𝑜𝑠𝑠𝑀𝜆are evaluated via Monte Carlo Analysis.
+
+ [1] See, for example, https://en.wikipedia.org/wiki/Generalized extreme value distribution
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 7
+
+ Page 8
+
+LossQ for Case A (the best case)
+
+ For ER (40km), LossQ (M=16, Q=1E 4) 0.327dB/km
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 8
+
+ Page 9
+
+LossQ for Case B (the worst case)
+
+ For ER (40km), LossQ (M=16, Q=1E 4) 0.34dB/km
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 9
+
+ Page 10
+
+800G ER1 link budget analysis
+
+ 1) The minimum transmitter power can be increased to 0 dBm (e.g., via SOA or BDFA [1])
+
+ 2) The receiver sensitivity can be set conservatively as 17 dBm [2]
+
+ 3) Allocating 1 dB for transmission penalty [2], the loss budget becomes 16 dB.
+
+ 4) Assuming LossQ=0.34dB/km for ER (M=16, Q=1E 4), we have 2.4dB (=16dB 0.34dB/km 40km)
+ extra margin, which can be used for accommodating connector losses, bending losses, and
+ splice losses (e.g., 16 0.015dB/splice=0.24dB [3]).
+
+ [1] D. Elson et al., “9.6 THz Single Fibre Amplifier O band Coherent DWDM Transmission”, Post deadline paper Th4B.4, OFC 2023.
+ [2] stassar 3dj 01a 2307.
+ [3] C. Zhang et al., "Optical Layer Impairments and Their Mitigation in C+L+S+E+O Multi Band Optical Networks With G.652 and Loss Minimized G.654 Fibers,"
+ in Journal of Lightwave Technology, vol. 40, no. 11, pp. 3415 3424, 1 June, 2022.
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 10
+
+ Page 11
+
+Conclusion
+
+  The statistical methodology used for PMDQ and CDQ has been applied to fiber
+ loss by defining LDA in the C band and the L band.
+
+  Based on some measured G.652 fiber loss data, we have evaluated preliminary
+ LossQ values in the O band.
+
+  The use of the LossQ methodology may make it feasible for 800G ER1 and 800G 
+ LR1 to operate in the O band with the same FEC (KP4+BCH), as well as more
+ link margin for IMDD based solutions.
+
+ Thankyou!
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 11

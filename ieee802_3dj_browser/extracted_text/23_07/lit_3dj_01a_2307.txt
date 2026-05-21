@@ -1,0 +1,268 @@
+Updates on Baseline Proposal for 200Gbps/Lane High Loss AUIs
+
+ Page 1
+
+Updates on Baseline Proposal for 200Gbps/Lane
+High Loss AUIs
+
+Tobey P. R. Li, Mau Lin Wu
+
+MediaTek
+
+IEEE P802.3dj Task Force
+
+July 2023
+
+ Page 2
+
+Contributors & Supporters
+
+• Contributors • Supporters
+
+ – Femi Akinwale, Intel – Rick Rabinovich, Keysight
+
+ – Howard Heck, Intel – Kent Lusted, Intel
+
+ – Sam Kocsis, Amphenol – Dave Cassan, Alphawave
+
+ – Mike Li, Intel
+
+ – Kent Lusted, Intel
+
+ – Nathan Tracy, TE Connectivity
+
+ 2
+
+ Page 3
+
+Outline
+
+ Background and Introduction
+ BER Status Recap
+ Loss Target Update
+ Reference Receiver Consideration
+ Summary & Proposal
+
+ 3
+
+ Page 4
+
+Background and Introduction
+
+• This presentation is the update to lit 3dj elec 01 230622 with
+
+ – COM analysis using the revised and new channels
+
+ – Trending direction of reference receiver
+• This presentation will focus on the following topics of high loss AUI
+ baseline
+
+ – BER budget partitioning
+
+ – AUI loss target
+
+ – Reference receiver architecture
+
+ 4
+
+ Page 5
+
+BER Status Recap
+
+• DER0 value of 2.67e 5 was adopted for the
+ higher loss AUIs within a PHY
+
+ – See motion 8, motions 3cwdfdj 2305
+
+ – This is equivalent to random BER of 2e 5, or
+ measured BER of 4e 5 with precoding ON
+ See slide 5, ran 3dj 02 2305
+
+• ran 3dj elec 02 230622 proposed the BER
+ budget division between C2C and C2M
+
+• lit 3dj elec 01 230622 has shown a 0.34dB
+ dCOM between DER0 of 1.33e 5 and 2.67e 5
+
+ 5
+
+ Page 6
+
+Loss Target Updates
+
+• C2M bump to bump loss have been updated in
+ kareti 3dj 01 2307
+
+ – Considering high radix system with PCB implementation Source: stone 3ck 01a 0518 & ghiasi 3df 01 2211
+
+ – Worst case loss is a little over 36dB
+
+ – 2/3 of channels have a loss less than 32dB
+
+• C2C loss budget summarized in lit 3dj 01a 2305
+
+ – mellitz 3dj elec 01 230504 contributed Mezzanine
+ channels of TP0 TP5 loss 20.xdB with a total length of
+ 260mm
+
+ – Total package loss at two sides 12dB
+ 6 8dB package losses proposed in benartsi 3df 01a 2211,
+ ghiasi 3df 01 220927, and li 3dj 02 2305
+
+ – Bump to bump loss 32dB
+
+ 6
+
+ Page 7
+
+Reference Parameter Highlights
+
+• COM 4.0 used, test channels and spreadsheet in appendix
+
+• Exploratory of reference receiver for 802.3dj AUIs
+
+ Multi tap 1 tap DFE 1 tap MLSE
+ Parameter 802.3ck C2M 802.3ck C2C 802.3ck CR 802.3ck KR
+ DFE + FFE + FFE
+ DER 0 1E 5 1E 5 1E 4 1E 4 1.33E 5 1.33E 5 1.33E 5
+ SNR TX 32.5 33 32.5 33 33 33 33
+ R LM 0.95 0.95 0.95 0.95 0.95 0.95 0.95
+ TxFIR Length 4 (2 pre) 5 (3 pre) 5 (3 pre) 5 (3 pre) 6 (4 pre) 6 (4 pre) 6 (4 pre)
+ eta 0 4.10E 08 2E 08 9E 09 8.2E 09 8.2E 09 1.25E 08 1.25E 08
+ N b 4 6 12 12 24 1 1
+ b max(1) 0.4 0.65 0.85 0.85 0.75 0.75 0.75
+ ffe pre tap len 0 4 4
+ ffe post tap len 0 24 24
+ N bg 0 0 3 3 6 6 6
+ N bf 3 3 3 3 3
+ N f 40 40 80 60 60
+ MLSE 0 0 1
+
+ 7
+
+ Page 8
+
+Direction of Reference RX Architecture DER0= 1.33e 5
+
+ C2M
+• DER0 of 2.67e 5 generally improves SNR 0.34dB from DER0
+ of 1.33e 5
+
+• RX architecture with multi tap DFE is challenging to support
+ the proposed IL target, regardless of DER0 value, due to
+ Decreased
+ – Reflections
+ signal swing
+ – Signal swing reduction in handling pre cursor ISI
+
+• MLSE will be required in the baseline equalizer if we
+ C2C
+ – Adopt AUI loss budget as 36 dB
+
+ – Allow highly reflective channels
+
+• Suggest to define AUI C2C and C2M based on 32dB loss
+ target with receiver architecture of “1 tap DFE + FFE”
+
+ – More details on the RxFFE implementation need further study, Reflections
+ as proposed by mellitz 3dj 01 2307
+
+ 8
+
+ Page 9
+
+Residual ISI Distribution: DFE vs FFE based Receiver
+
+ Multi tap DFE 1 tap DFE + FFE
+• Medium loss AUIs will suffer from
+ far end reflections
+
+Define proper channel spec or use
+longer EQ length C2M
+• High loss AUI will suffer from signal
+ swing reduction and noise
+ enhancement
+
+Use RxFFE to mitigate pre cursor ISI
+
+ C2C
+
+• Two receiver architectures are compared under
+ Channel sorted by IL Channel sorted by ILthe identical noise assumption and equalization length
+
+ 9
+
+ Page 10
+
+Summary & Proposal
+
+• Recommend a maximum die to die IL of 32dB for high loss AUI C2C and C2M
+
+• Recommend a reference RX architecture with “1 tap DFE + FFE” to support the proposed
+ loss target for high loss AUIs, regardless of DER0 target
+• Next step
+
+ – Considering the necessity of low loss AUI specification
+
+ – More works required to complete RxFFE functionality in COM
+
+ – Identify the key reference parameters based on a selected subset of representative channels
+
+• Straw Poll requested to TF leadership on the
+
+ – Die die IL target for C2C and C2M
+
+ – Direction of reference receiver architecture
+
+ 10
+
+ Page 11
+
+Appendix
+
+ Page 12
+
+Channel List
+
+Application Contribution
+
+ rabinovich 3df 01 2209
+
+ rabinovich 3df 02 2209
+
+ rabinovich 3dj 02 230116
+
+ rabinovich 3dj 03 230116
+
+ Shanbhag 3dj 03 2305
+C2M
+ akinwale 3dj 02 2307
+
+ akinwale 3dj 03 2307
+
+ akinwale 3dj 04 2307
+
+ lim 3dj 01 230629
+
+ lim 3dj 02 230629
+
+C2C mellitz 3dj elec 01 230504
+
+ 12
+
+ Page 13
+
+Example COM Configuration for 200Gbps/L C2M
+
+ 13
+
+ Page 14
+
+Example COM Configuration for 200Gbps/L C2C
+
+ 14
+
+ Page 15
+
+Thank you
+Questions and Discussions

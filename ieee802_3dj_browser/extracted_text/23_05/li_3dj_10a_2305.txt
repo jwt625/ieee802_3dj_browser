@@ -1,0 +1,200 @@
+224 Gbps PAM4 Long Reach Link Simulation and Analysis with a 1 Meter DAC Channel: Design B
+
+ Page 1
+
+224 Gbps PAM4 CR Link Simulation
+ and Analysis with a 1 Meter DAC Channel: Design B
+
+ Mike Li, Jenny Jiang, Yi Heng Khor, Hsinho Wu, Masashi Shimanouchi,
+ Ilia Radashkevich, Itamar Levin, Ariel Cohen, Ajay Balankutty (Intel)
+ Megha Shanbhag, Nathan Tracy (TE)
+
+ May 15, 2023
+
+P802.3dj May 2023 1
+
+ Page 2
+
+Background and Introduction (I)
+
+• An important use case of 224 Gbps PAM4 is the cable reach (CR) with a 1
+ Meter DAC.
+
+ 1M DAC
+
+ Host A Host B
+
+• We have created a CR channel to support 1 Meter DAC (oif2023.183.00,
+ li 3dj 09 2305).
+
+ 2
+ P802.3dj May 2023 2
+
+ Page 3
+
+Background and Introduction (II)
+
+• We leveraged our established/validated CR/LR simulation/modeling
+ tool flow methodology (TFM) (e.g., oif2022.067.00), updated
+ reference package (oif2023.172.00, li 3dj 02 2305), and reference TX,
+ RX to provide link simulation and analysis with this newly created
+ CR/LR channel Design B.
+
+ 3
+ P802.3dj May 2023 3
+
+ Page 4
+
+Preliminary 224Gbps PAM4 CR End to End COM Analysis
+
+• Proposed CR/LR End to End COM configuration
+ – DER: 10 4 – Reference Receiver
+ – Reference TX • RX Die: Same as TX die
+ • Output amplitude (A v/A fe/A ne): • Termination impedance (R d): 46.25 ohms
+ 0.413/0.413/0.608 • RX Package:
+ • RLM = 0.95, SNRTX=33dB, A DD = 0.02UIpk, RJ = – Same as TX, Zp = 31mm
+ 0.01UIRMS
+ • Noise Filter BW (f r) = 0.5 fb • 20% 80% Rise/Fall Time (T r): 4ps
+ • RX EQ • TX FIR: 4 pre , 1 post taps
+ – CTLE: 2x Scaled from 802.3ck • TX Die: No change (see oif2022.065.02,
+ mli 3df 01a 220316.pdf ) – RX FFE: Fixed: 6 pre + 24 post taps
+ • Termination impedance (R d): 46.25 ohms – Floating Taps: 4 groups of 5 consecutive
+ floating taps up to 60 UI • TX Package:
+ – RX MLSD: 1 tap, bmax = 0.85 – Zp = 33mm, Zp2 = 1.8mm
+ • eta 0: 5x10 9 V2/GHz – 0 and a2 are updated (see oif2023.172.00,
+ li 3dj 02 2305)
+
+ P802.3dj May 2023 4
+
+ Page 5
+
+Proposed 224G CR end to end COM Configuration
+
+ Table 93A 1 parameters I/O control Table 93A–3 parameters
+
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units
+
+ f b 112 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [0.0005 0.00089 0.0002]
+
+ f min 0.05 GHz CSV REPORT 1 logical package tl tau 0.006141 ns/mm
+
+ Delta f 0.01 GHz RESULT DIR .\results\100GEL KR {date}\ package Z c [87.5 87.5 ; 92.5 92.5 ] Ohm
+
+ C d [0.4e 4 0.9e 4 1.1e 4 ; 0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical
+
+ L s [ .13 .15 .14; .13 .15 .14 ] nH [TX RX] Port Order [1 3 2 4] Table 92–12 parameters
+
+ C b [0.3e 4, 0.3e 4] nF [TX RX] RUNTAG KR eval Parameter Setting
+
+ z p select [ 2 ] [test cases to run] COM CONTRIBUTION 0 logical board tl gamma0 a1 a2 [0 3.8206e 04 9.5909e 05]
+
+ z p (TX) [12 33; 1.8 1.8] mm [test cases] Operational board tl tau 5.790E 03 ns/mm
+
+ z p (NEXT) [12 31; 1.8 1.8] mm [test cases] COM Pass threshold 3 dB board Z c 100 Ohm
+
+ z p (FEXT) [12 33; 1.8 1.8] mm [test cases] ERL Pass threshold 8 dB z bp (TX) 110.3 mm
+
+ z p (RX) [12 31; 1.8 1.8] mm [test cases] DER 0 0.0001 z bp (NEXT) 110.3 mm
+
+ C p [0.4e 4 0.4e 4] nF [TX RX] T r 0.004 ns z bp (FEXT) 110.3 mm
+
+ R 0 50 Ohm FORCE TR 1 logical z bp (RX) 110.3 mm
+
+ R d [46.25 46.25] Ohm [TX RX] Local Search 2 C 0 [0.29e 4] nF
+
+ A v 0.413 V BREAD CRUMBS 1 logical C 1 [0.19e 4] nF
+
+ A fe 0.413 V SAVE CONFIG2MAT 1 logical Include PCB 0 logical
+
+ A ne 0.608 V PLOT CM 0 Floating Tap Control
+
+ AC CM RMS 0 V [test cases] TDR and ERL options N bg 4 0 1 2 or 3 groups
+
+ L 4 TDR 1 logical N bf 5 taps per group
+ M 32 ERL 1 logical N f 60 UI span for floating taps
+
+ filter and Eq ERL ONLY 0 logical bmaxg 0.05 max DFE value for floating taps
+
+ f r 0.5 fb TR TDR 0.01 ns B float RSS MAX 0.02 rss tail tap limit
+
+ c(0) 0.54 min N 3500 N tail start 50 (UI) start of tail taps limit
+
+ c( 1) [ 0.4:0.02:0] [min:step:max] beta x 0 ICN & FOM ILD parameters
+
+ c( 2) [0:0.02:0.16] [min:step:max] rho x 0.618 f v 0.528 Fb
+
+ c( 3) [ 0.1:0.02: 0] [min:step:max] [ port1 port2 ] f f 0.528 Fb
+ fixture delay time [ 0 0 ]
+ c( 4) [0:0.02:0.1] [min:step:max] TDR W TXPKG 0 f n 0.528 Fb
+ c( 5) 0 [min:step:max] N bx 21 UI f 2 80.000 GHz
+
+ c( 6) 0 [min:step:max] Tukey Window 1 logical A ft 0.600 V
+
+ c(1) [ 0.2:0.02:0] [min:step:max] Noise, jitter A nt 0.600 V
+
+ N b 1 UI sigma RJ 0.01 UI
+
+ b max(1) 0.85 A DD 0.02 UI Receiver testing
+ b max(2..N b) [0.3 0.2 ones(1,22)] eta 0 5.00E 09 V^2/GHz RX CALIBRATION 0 logical
+ b min(1) 0.3 SNR TX 33 dB Sigma BBN step 5.00E 03 V
+ b min(2..N b) [ 0.3 0.2 ones(1,22)] R LM 0.95
+
+ g DC [ 20:1:0] dB [min:step:max]
+
+ f z 44.8 GHz
+
+ f p1 44.8 GHz
+
+ f p2 112 GHz
+ g DC HP [ 6:1:0] [min:step:max] Notes:
+ f HP PZ 0.7 GHz
+ MLSE 1 • Changes are marked in yellow.
+
+ ffe pre tap len
+ 6 • COM v4.0 was used in this study. ffe post tap len 24
+
+ ffe tap step size 0
+
+ ffe main cursor min 0.7
+
+ ffe pre tap1 max 0.7
+
+ ffe post tap1 max 0.7
+
+ ffe tapn max 0.7
+
+ ffe backoff 0
+
+P802.3dj May 2023 5
+
+ Page 6
+
+Preliminary 224Gbps PAM4 CR end to end COM Analysis
+CH22
+ IL and RL
+
+ • 2x FEXT + 1 x NEXT
+ • FFE Taps = (6+M+24) +
+ 4x5
+ ICR • COM = 3.34 dB
+ • DER = 1e 4
+
+ ILD
+
+ 6 OIF Copyright © 2021
+
+ P802.3dj May 2023 6
+
+ Page 7
+
+Summary
+• This 40 dB (bump to bump) CR channel (Design A) can be supported with a
+ COM 3.34 dB, at a DER of 1e 4, with the newly developed ref TX, RX, and PKG
+• The newly developed ref TX, RX have the following key
+ characteristics/capabilities:
+ – TX FIR: 4 pre , 1 post taps
+ – RX FFE fixed: 6 pre + 24 post taps
+ – RX FEE floating: 4 groups of 5 consecutive floating taps up to 60 UI
+ – RX MLSD: 1 tap, bmax = 0.85
+
+ P802.3dj May 2023 7

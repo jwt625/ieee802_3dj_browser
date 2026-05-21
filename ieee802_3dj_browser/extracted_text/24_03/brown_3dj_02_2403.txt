@@ -1,0 +1,434 @@
+Architectural Considerations
+
+ Page 1
+
+P802.3dj Draft 0.2
+Architectural considerations
+
+Matt Brown, Alphawave, P802.3dj Editor In Chief
+ Gary Nicholl, Cisco, Logic Track Lead Editor
+ Adee Ran, Electrical Track Lead Editor
+ Tom Issenhuth, Optical Track Lead Lead Editor
+
+ IEEE P802.3dj Task Force
+ March 2024
+
+ Page 2
+
+Introduction
+
+ ● In Draft 0.2, the editorial team made some discussion worthy
+ decisions in favor of a concise and elegant standard.
+ ● This presentation walks provides some visibility and rationalization
+ for these decisions.
+
+IEEE P802.3dj Task Force, March 2024 2
+
+ Page 3
+
+General Topics
+
+ Page 4
+
+BER/FLR specifications
+
+ ● Definition of BER and FLR has become quite complex due to
+ considerations of error correlation, inclusion of inner FEC, symbol vs
+ bit multiplexing, combining AUI and PMD errors, etc.
+ ● BER/FLR specification methodologies and targets are common for a
+ set of similar PMD types.
+ ● Created normative Annex 174A to provide big picture error
+ consideration and error specifications for classes of PMDs.
+ ○ PMD and AUI BER subclauses will point to one of the subclauses in
+ Annex 174A
+ ○ e.g., BER for IMDD PMDs using Clause 177 Inner FEC are specified in
+ 174A.7 “Bit error ratio for 200 Gb/s per lane PMDs with 200GBASE R
+ Inner FEC”
+
+IEEE P802.3dj Task Force, March 2024 4
+
+ Page 5
+
+BER/FLR specifications
+Example references
+
+IEEE P802.3dj Task Force, March 2024 5
+
+ Page 6
+
+PMA/AUI implementation examples
+
+ ● In PMD and xMII Extender clauses we list the set of PMAs and AUI
+ that are optional for the PHY or xMII Extender, but no further clarity
+ is provided on when each element may or shall be used
+ ○ We now have two PMD types (symbol mux and bit mux) which are to
+ be used with the appropriate PMD or AUI.
+ ○ We have a large number of PMDs.
+ ● Annex 176B provides an exhaustive set of valid configurations for
+ each PHY or xMII Extender.
+ ● xMII Extender and PMD clauses may point to this annex to make
+ sense of the AUI/PMA clauses listed in the PHY tables
+
+ IEEE P802.3dj Task Force, March 2024 6
+
+ Page 7
+
+PMA/AUI implementation examples
+Annex 176B introduction
+
+IEEE P802.3dj Task Force, March 2024 7
+
+ Page 8
+
+PMA/AUI implementation examples
+800GMII extender examples
+
+IEEE P802.3dj Task Force, March 2024 8
+
+ Page 9
+
+PMA/AUI implementation examples
+800GBASE R PHY examples
+
+IEEE P802.3dj Task Force, March 2024 9
+
+ Page 10
+
+PMA/AUI implementation examples
+Example usage
+
+IEEE P802.3dj Task Force, March 2024 10
+
+ Page 11
+
+Logic Topics
+
+ Page 12
+
+MDIO
+
+ ● References to MDIO were interspersed through clauses.
+ ● In practice, complex devices like these won’t use MDIO.
+ ● But will have some sort of management system.
+ ● Proposing the following:
+ ○ Use variables only throughout clause.
+ ○ Then summarize these variables and point to MDIO subclauses in one
+ place (table)
+ ○ Clause 175 has already been modified in this way as an example
+ ● If the TF agrees with this direction then the other new clauses will be
+ updated to use the same approach
+
+IEEE P802.3dj Task Force, March 2024 12
+
+ Page 13
+
+Variable and MDIO references in Clause 119
+(current approach)
+ MDIO references scattered throughout
+ clause, whenever a control/status variable
+ is defined (redundant, can delete).
+
+ Single section that summarizes mapping
+ between MDIO register/bit and
+ control/status variables
+
+ No cross reference provided to MDIO
+ register/bit
+
+ No cross reference provided to where the
+ control variable is defined within this
+ Clause (i.e. 119.4 in the case of loopback)
+
+IEEE P802.3dj Task Force, March 2024 13
+
+ Page 14
+
+Variable and MDIO references in Clause 175
+(proposed approach)
+
+ This section provides a list of all control
+ and status variables that are
+ accessible via a management system,
+ and a specific mapping to an MDIO
+ management system is provided for
+ reference
+
+ cross reference to the subclause
+ where the control/status variable is
+ defined
+
+ cross reference to the subclause that
+ define the MDIO register/bit associated
+ with this control/status variable.
+
+ no other references to Clause 45 and
+ MDIO registers elsewhere in the clause
+
+IEEE P802.3dj Task Force, March 2024 14
+
+ Page 15
+
+Electrical topics
+
+ Page 16
+
+List
+
+ ● Clause order
+ ● Package classes, host and cable assembly designations
+ ● COM parameters
+ ● Insertion loss, return loss, ERL
+ ● Training, and other PMD specifications
+
+IEEE P802.3dj Task Force, March 2024 16
+
+ Page 17
+
+Clause order 178/179
+
+ ● In this project we chose to place the Backplane (Clause 178) before
+ Copper cable (Clause 179) based on the reach.
+ ● This makes clause order consistent with the convention determined
+ during the 802.3 2022 revision project for lists of PMDs.
+ ● 802.3 has been inconsistent about this choice:
+ ○ The same order was used in 802.3ba (Clauses 84 and 85)
+ ○ It was the other way around in 802.3bj (92 and 93), 802.3by (110 and
+ 111), 802.3cd (136 and 137) and 802.3ck (162 and 163)
+ ○ The order is not substantial
+ ● Results of this change of order:
+ ○ In D0.2 a substantial number of the specifications in Clause 178 (based
+ on 163) and point forward (rather than back) to Clause 179 (based on
+ 162).
+
+IEEE P802.3dj Task Force, March 2024 17
+
+ Page 18
+
+Package classes, host and cable assembly
+designations
+ ● The concepts are written down in D0.2
+ ● Nomenclature for package classes (A / B) was included in the
+ adopted baseline (motion 10 in November 2023)
+ ● Nomenclature for host and cable assembly was left TBD (motion
+ 11 in November 2023)
+
+IEEE P802.3dj Task Force, March 2024 18
+
+ Page 19
+
+Issues due to multiple host, package, cable types
+
+ ● Many system permutations due multiple package types, cable types,
+ host types
+ ● What combinations of package and “host channel” (see previous
+ slide) lengths should be used in COM tests of cable assemblies
+ ● How are receiver tests performed (test channels and calibration)
+ ● Host or (CR PMD Tx) output characteristics
+ ● Labeling
+
+IEEE P802.3dj Task Force, March 2024 19
+
+ Page 20
+
+Host channel
+
+ ● The term “host channel” is commonly used, but is not well defined in
+ 802.3
+ ● In this project we chose it to describe the part of the channel from
+ TP0d (including the package) to the MDI
+ ○ This is not TP0 to TP2
+ ● In some cases where a “channel” extends to TP2, it is marked
+ explicitly, e.g., “TP0d to TP2”
+
+IEEE P802.3dj Task Force, March 2024 20
+
+ Page 21
+
+Training and other PMD specifications (cont.)
+
+ ● The functional specification subclauses are still included in the PMD
+ (unchanged from clause 162)
+ ○ A possible solution is to add text in these subclauses that these
+ functions are defined in the PMD based on their effect, but
+ implementation can be in the adjacent PMA’s physical interface
+ ● There are still PMD delay, skew, and skew variation limits
+ ○ These parameters are (theoretically) measurable at the PMD’s test
+ points
+ ○ But the PMD’s contribution (even to delay) is negligible; it would be
+ more reasonable to allocate large values to the PMA and zero to the
+ PMD
+ ● We encourage participants to think about what’s really the PMD’s
+ functionality and how the specifications reflect it
+
+IEEE P802.3dj Task Force, March 2024 21
+
+ Page 22
+
+COM
+
+ ● Created new Annex 178A for definition of COM
+ ● Reference model has changes from 93A
+ ■ FFE
+ ■ MMSE
+ ■ maybe MLSE
+ ■ many new parameters
+ ● Points back to 93A where common methods are used.
+
+IEEE P802.3dj Task Force, March 2024 22
+
+ Page 23
+
+COM parameters
+
+ ● The reference receiver framework in slides 5 15 of
+ healey 3dj 01 2401 was adopted (as part of a “bucket”, motion 7)
+ ● New Annex 178A (see previous slide) specifies a receiver based on
+ this framework, with CTLE, FFE and DFE
+ ○ Names/Values for new FFE parameters (length, pre/post, tap
+ limits, …) have not been adopted
+ ○ Other parameters known from Annex 93A, some were included
+ in the baseline proposal ran 3dj 01a 2401
+ ● COM tables in electrical PMDs and AUI C2C have are defined by
+ baseline except notably No Rx FFE parameters.
+ ○ Some parameter names were chosen in D0.2
+ ○ In D1.0, where names have not been adopted we intend to add any
+ missing Rx FFE parameters with names selected as necessary and
+ with values TBD
+
+IEEE P802.3dj Task Force, March 2024 23
+
+ Page 24
+
+Insertion loss, return loss, ERL
+
+ ● ERL parameters and IL/RL (of various modes) were left as TBD in
+ the baseline proposal
+ ● In D0.2, IL/RL equations and graphs are blank and/or listed with
+ TBDs
+ ● Values of parameters for calculating ERL are either copied from
+ 802.3ck or changed to TBD (not consistent)
+ ○ Consider everything as equally TBD
+ ● Contributions are required!
+
+IEEE P802.3dj Task Force, March 2024 24
+
+ Page 25
+
+Training and other PMD specifications
+
+ ● Training (now in PMA) in all interfaces replaces PMD control
+ function and the two C2M module output modes (short, long)
+ from 802.3ck
+ ○ The specification is moved from the PMD clause to an annex
+ associated with the PMA (Annex 176A)
+ ● The PMD service interface and the AUI interface are now signals
+ (continuous time)
+ ○ The PMD is not expected to have any digital/sampled content
+ ● The PMD functional specifications (signal detect, output disable) are
+ defined by effects that are observable at the PMD’s test points
+ ○ Implementation is more likely to be fully within the PMA
+ ● PMD delay, skew, and skew variation can still exist, but should be
+ negligible compared to previously specified maximum values
+
+IEEE P802.3dj Task Force, March 2024 25
+
+ Page 26
+
+Optical Topics
+
+ Page 27
+
+List
+
+ ● Rewrite of signal detect subclauses
+ ● Test patterns
+ ● Parameter alignment
+ ● C band channel model
+
+IEEE P802.3dj Task Force, March 2024 27
+
+ Page 28
+
+Rewrite of signal detect subclauses
+
+ ● The editorial team decided the wording in the previous PMD global
+ signal detect function subclauses was incorrect
+ ○ SIGNAL DETECT is defined as a parameter, not a variable
+ ○ SIGNAL DETECT is based on both optical power level and signal
+ being BASE R; it then says the PMD does not need to detect the signal
+ presence
+ ● Subclauses 180.5.4, 180.5.5, 182.5.4 and 182.5.5 contain the new
+ updated wording
+ ● Based on review and agreement on the updated wording, the
+ corresponding subclauses in 181, 183, 185 and 187 will be similarly
+ updated.
+
+IEEE P802.3dj Task Force, March 2024 28
+
+ Page 29
+
+Test patterns
+
+ ● Clauses 182 and 183 utilize the new inner FEC sublayer
+ documented in clause 177
+ ● The PBRS generation in 182.9.1 and 183.9.1 is stated as defined in
+ 120.5.11.2.2 and 120.5.11.2.3
+ ● These subclauses state the PMA may optionally include a PBRS
+ generator which does not include the new inner FEC
+ ● The use of a test pattern not including the effects of the inner FEC is
+ not a relevant test
+ ● Suggesting revised wording that clarifies the PRBS test patterns (if
+ needed) are created by the PMA and encoded by the inner FEC
+
+IEEE P802.3dj Task Force, March 2024 29
+
+ Page 30
+
+Parameter alignment
+
+ ● The parameters in the adopted optical baselines for LR1 and ER1
+ did not align with each other or similar parameters in 802.3cw.
+ ● Many parameter descriptions were updated to ensure alignment
+ ● Several parameters were added to parameter tables to ensure
+ alignment
+ ○ A new parameter is shown as not having a specific value or TBD
+ ● Several parameters were moved between the parameter tables to
+ ensure alignment between TX, RX, link power budget and channel
+ characteristics in all the PMD clauses
+
+IEEE P802.3dj Task Force, March 2024 30
+
+ Page 31
+
+C band channel model
+
+ ● The adopted ER1 baseline did not include any optical channel
+ model parameters
+ ● Previous work in 802.3ct and .cw could not be leveraged due to the
+ use of the DWDM black link
+ ● Previous contributions proposing C band optical channel model
+ parameters were leveraged to justify the values stated
+
+IEEE P802.3dj Task Force, March 2024 31
+
+ Page 32
+
+Terminology
+
+ Page 33
+
+Terminology Considerations
+
+ We need to adopt official terminology for the following:
+ BM PMA/SM PMA
+ xBASE R Inner FEC
+ 800GBASE LR1 Inner FEC
+ 200 Gb/s per lane AUI
+ Either adopt them as above or adopt another term that is acceptable to
+ the task force.
+
+ IEEE P802.3dj Task Force, March 2024 33
+
+ Page 34
+
+Thanks!

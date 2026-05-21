@@ -1,0 +1,267 @@
+224 Gbps PAM4 Chip to Module Link Simulation and Analysis with a "Universal Port" Channel: Design B
+
+ Page 1
+
+224 Gbps PAM4 Chip to Module Link Simulation and
+ Analysis with a “Universal Port” Channel: Design B
+
+ Mike Li, Hsinho Wu, Masashi Shimanouchi, Jenny Jiang, Yi Heng Khor,
+ Ilia Radashkevich, Itamar Levin, Ariel Cohen,
+ Zhiguo Qian, Ajay Balankutty, Jihwan Kim (Intel)
+ Megha Shanbhag, Nathan Tracy (TE)
+
+ May 15, 2023
+
+P802.3dj May 2023 1
+
+ Page 2
+
+Background and Introduction (I)
+
+• An important and common Chip to Module (C2M) Channel is the so 
+ called “Universal Port” C2M, as shown in the following diagram:
+
+ Host C2M
+ “Universal Port”
+
+ Host CR
+
+• We have created a C2M channel to support “Universal Port”
+ (oif2023.171.00).
+
+ P802.3dj May 2023 2
+
+ Page 3
+
+Background and Introduction (II)
+
+• We leveraged our established/validated C2M simulation/modeling
+ tool flow methodology (TFM) (e.g., oif2022.355.00, oif2022.498.00,
+ oif2023.033.00), and updated reference package (oif2023.172.00,
+ li 3dj 02 2305), to provide link simulation and analysis with this
+ newly created C2M channel Design B.
+
+ P802.3dj May 2023 3
+
+ Page 4
+
+Preliminary 224Gbps PAM4 COM Analysis
+ for C2M Channel TP1a Test
+• Based on 802.3ck chip to module COM with the following changes
+ – TP1a COM Test Configuration:
+ • Proposed CEI 224G VSR PAM4 reference TX
+ – RLM = 0.95, SNRTX=33dB, BUJ = 0.02UIpk, RJ = 0.01UIRMS
+ – 20% 80% Rise/Fall Time (T r): 4.0ps
+ – TX FIR: 4 pre, 1 post
+ – TX Die: No change (see oif2022.065.02, mli 3df 01a 220316.pdf )
+ – Termination impedance (R d): 46.25 ohms
+ – TX Package:
+ » Zp = 33mm, Zp2 = 1.8mm
+ » 0 , a2 , and Cp are updated (see oif2023.172.00, li 3dj 02 2305)
+ • TP1a Reference Receiver (Scope)
+ – Based on scaled 802.3ck CR/C2M reference RX with DFE (8 fixed, 6 groups of 3 consecutive floating taps
+ up to 60 UI), and Input Referred Noise = 5x10 9 V2/GHz
+ – Termination impedance (R d): 46.25 ohms
+ • Measurement Window: +/ 50mUI
+ • DER: 10 6, 10 5,and 10 4
+
+ 4
+ P802.3dj May 2023 4
+
+ Page 5
+
+Preliminary 224Gbps PAM4 COM Analysis (cont.)
+ for C2M Channel TP1a Test
+
+• Preliminary COM analysis results
+
+ Channel EH VEC COM
+ DER =10 6
+ CH17 4.49 mV 17.01 dB 1.31 dB
+
+ Channel EH VEC COM
+ DER
+ CH17 7.53 mV 12.57 dB 2.33 dB =10 5
+
+ Channel EH VEC COM
+ DER
+ CH17 9.27 mV 11.01 dB 3.66 dB =10 4
+
+ P802.3dj May 2023 5
+
+ Page 6
+
+Proposed COM Configuration
+
+ Table 93A 1
+ parameters I/O control Table 93A–3 parameters Floating Tap Control
+
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units N bg 6 0 1 2 or 3 groups
+
+ f b 112 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [0.0005 0.00089 0.0002] N bf 3 taps per group
+
+ f min 0.05 GHz CSV REPORT 1 logical package tl tau 0.006141 ns/mm N f 60 UI spantapsfor floating
+ Delta f 0.01 GHz RESULT DIR .\results\100GEL C2M host {date}\ package Z c [87.5 87.5 ; 92.5 92.5 ] Ohm bmaxg 0.2 maxfloatingDFE valuetapsfor
+
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0 0 0 ] nF [TX RX] SAVE FIGURES 0 logical ICN & FOM ILD parameters
+
+ L s [ .13 .15 .14; 0 0 0 ] nH [TX RX] Port Order [ 1 3 2 4 ] f v 0.528 Fb
+
+ C b [0.3e 4, 0e 4] nF [TX RX] RUNTAG C2M eval f f 0.528 GHz f r specified in first column
+
+ z p select [ 2 ] [test cases to run] logical f n 0.528 GHz
+ COM CONTRIBUTION 0
+ z p (TX) [15 33; 1.8 1.8 ] mm [test cases] Local Search 2 f 2 40 GHz
+ z p (NEXT) [ 0 0 ; 0 0 ] mm [test cases] Operational A ft 0.600 V
+
+ z p (FEXT) [15 33; 1.8 1.8 ] mm [test cases] VEC Pass threshold 12 db A nt 0.600 V
+
+ z p (RX) [ 0 0 ; 0 0 ] mm [test cases] EH min 8 mV
+
+ C p [0.4e 4 0e 4] nF [TX RX] ERL Pass threshold 7.3 dB Histogram Window Weight Gaussian gaussian. triangle, rectangle
+
+ R 0 50 Ohm Min VEO Test 0 mV sigma r 0.02 sigma in UI fo or gaus.. Wind
+
+ R d [46.25 46.25] Ohm [TX RX] DER 0 1.00E 06
+
+ A v 0.413 V vp/vf=.694 T r 0.004 ns Table 92–12 parameters
+
+ A fe 0.413 V vp/vf=.694 FORCE TR 1 5 Parameter Setting
+
+ A ne 0.489 V PMD type C2M board tl gamma0 a1 a2 [0 3.8206e 04 9.5909e 05]
+
+ L 4 BREAD CRUMBS 0 logical board tl tau 0.00579 ns/mm
+
+ M 32 Samp/UI SAVE CONFIG2MAT 1 logical board Z c 100 Ohm
+
+ samples for C2M 100 Samp/UI PLOT CM 0 logical z bp (TX) 407 mm
+
+ T O 50 mUI TDR and ERL options z bp (NEXT) 407 mm
+ AC CM RMS 0 V [test cases] TDR 1 logical z bp (FEXT) 407 mm
+ filter and Eq ERL 0 logical z bp (RX) 407 mm
+ f r 0.5 fb ERL ONLY 0 logical C 0 0 nF
+
+ c(0) 0.54 min TR TDR 0.01 ns C 1 0 nF
+
+ c( 1) [ 0.4:0.02:0] [min:step:max] N 800 Include PCB 0 logical
+
+ c( 2) [0:0.02:0.16] [min:step:max] beta x 0
+
+ c( 3) [ 0.1:0.02: 0] [min:step:max] rho x 0.618
+
+ c( 4) [0:0.02:0.1] fixture delay time [ port1 port2 ] different for each test fixture
+ [ 0 0.2e 9 ]
+ c(1) [ 0.1:0.02:0] [min:step:max] TDR W TXPKG 1
+
+ N b 8 UI N bx 20 UI
+ b max(1) 0.5 As/dffe1 Tukey Window 1 upodated for D3.1
+ b max(2..N b) [0.3 0.2 ones(1,6)] As/dfe2..N b Receiver testing
+ b min(1) 0 As/dffe1 RX CALIBRATION 0 logical
+ b min(2..N b) [ 0.3 0.2 ones(1,6)] As/dfe2..N b Sigma BBN step 5.00E 03 V
+ g DC [ 20:1: 0] dB [min:step:max] Noise, jitter
+
+ f z 39.1334731 GHz sigma RJ 0.01 UI
+
+ f p1 59.4511386 GHz A DD 0.02
+ UI Notes: f p2 112 GHz eta 0 5.00E 09 V^2/GHz
+
+ g DC HP [ 6:1: 0] [min:step:max] SNR TX 33 dB • Changes are marked in yellow.
+ f HP PZ 1.4 GHz R LM 0.95
+ G Qual [] dB ranges • COM v4.0 was used in this study.
+ G2 Qual [] dB ranges
+
+ GDC Min 0 dB 0 disables check. maybe different for each interface.
+
+P802.3dj May 2023 6
+
+ Page 7
+
+Preliminary 224Gbps PAM4 COM Analysis (CH17)
+TP1a IL and RL
+
+ • DFE Taps = 8 + 6x3
+ • EH = 4.49 mV
+ • VEC = 17.06dB
+ ICR • DER = 1e 6
+ • COM = 1.31dB
+
+ ILD
+
+ 7 OIF Copyright © 2021
+
+ P802.3dj May 2023 7
+
+ Page 8
+
+224Gbps PAM4 C2M TP1a Time Domain Simulation (CH17)
+
+Simulation Configuration
+• Test Pattern: QPRBS13 CEI
+• Transmitter: Proposed CEI 224G VSR PAM4 reference TX, die, and package
+ – RLM = 0.95, SNRTX=33dB, BUJ = 0.02UIpk, RJ = 0.01UIRMS
+ – 20% 80% Rise/Fall Time (T r): 4ps
+ – Termination impedance (R d): 46.25 ohms
+ – TX Package:
+ • Zp = 33mm, Zp2 = 1.8mm
+ • Γ0 a2, and Cp also updated (see COM table)
+• TP1a Reference Receiver (Scope)
+ – Based on scaled 802.3ck CR/C2M reference RX with DFE (8 fixed and 6 groups of 3 consecutive TP1a RX output floating taps up to 60 UI), and Input Referred Noise = 5x10 9 V2/GHz 
+ EH = 1.16mV, EW = 0.03UI VEC = 16.28dB – Termination impedance (R d): 46.25 ohms
+• Channel: C2M channel with 2 FEXTs and 1 NEXT @ DER=1e 6
+• DER = 10 6
+
+ Notes: : RX optimizes signal to noise and distortion ratio for CDR and EQ.
+
+ P802.3dj May 2023 8
+
+ Page 9
+
+COM Analysis and Link Simulation Results
+ Summary & Observations
+
+ Simulation
+ COM COM Simulation
+ DER Channel Eye Opening
+ EH VEC VEC
+ Height
+
+ 10 6 CH17 4.49 mV 17.01 dB 1.16 mV 16.28 dB
+
+ 10 5 CH17 7.53 mV 12.57 dB 2.55 mV 12.63 dB
+
+ 10 4 CH17 9.27 mV 11.01 dB 4.41 mV 9.45 dB
+
+P802.3dj May 2023 9
+
+ Page 10
+
+Correlations between COM and Link Simulations
+ (CH17)
+
+• Link simulations and COM analysis shown to choose
+ different EQ settings, which led to EH and VEC results
+ differences, due to:
+ – Optimization method
+ – COM is SBR based and mostly LTI while link simulations
+ include nonlinear effects such as level mismatch, jitter
+ amplifications, burst errors, … etc.
+ – COM assumes constant noise SNR across the link while noises
+ are shaped by channel/device in link simulations.
+
+• However, when comparing the COM values from COM
+ analysis and link simulation results , good
+ correlations were observed.
+ Note: : COM value can be derived from link simulation’s VEC values through OIF CEI
+ Eq. 23 20:
+
+ P802.3dj May 2023 10
+
+ Page 11
+
+Summary and Next Steps
+• Reasonable solution can be found for this C2M “Universal Port” Tp0 TP1A
+ channel (Design B) for DER < 1e 5.
+• Future works including TP4 short and long channel design, simulation and
+ analysis, for C2M specification development.
+
+ P802.3dj May 2023 11

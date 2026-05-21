@@ -1,0 +1,75 @@
+Editorial Team Comment Resolution Common Track
+
+ Page 1
+
+802.3dj D2.1
+ Comment Resolution
+ Common Track
+
+ Matt Brown (Alphawave Semi), 802.3dj Chief Editor
+
+July 2025 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Introduction
+
+ ● This slide package was assembled by the 802.3dj editorial team to provide
+ background and detailed resolutions to aid in comment resolution.
+ ● Specifically, these slides are for the various common track comments.
+
+July 2025 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+Error ratio method description, part 1
+ Comment 453
+ The following text illustrates the changes proposed by the comment. It also includes
+ changing “xAUI n” to “AUI component” (rather than vice versa as proposed by the
+ comment) in 174A.8.5 and 174A.8.6 to align with 174A.8.7 and .
+
+ 174A.8.5 Error mask test method using PMA measurements
+ This test method permits measurement of evaluates the performance of each physical lane in a PMD or
+ xAUI n AUI component by measuring each physical lane independently of the others using error checkers
+ and counters in the PMA. Compliance is determined by measuring an error histogram on each lane and
+ comparing the measured histogram to a calculated limit mask. If this test passes for each lane, then the PHY
+ or xMII Extender will meet the expected codeword error ratio. If this test fails, then the performance may
+ be further verified using the method in 174A.8.6.
+
+ 174A.8.6 Block error ratio method for all lanes using PMA measurements
+ This test method permits measurement of evaluates the performance of all physical lanes in a PMD or
+ xAUI n AUI component by measuring all physical lanes as a group using error checkers and counters in the
+ PMA. Compliance is determined by measuring an error histogram on each lane, combining the histograms
+ from all lanes, and determining the block error ratio number for the set of lanes. If this test passes, then the
+ PHY or xMII Extender will meet the expected codeword error ratio.
+
+ 174A.8.7 Block error ratio method for a single lane using PMA measurements
+ This test method permits measurement of evaluates the performance of each physical lane in a PMD or AUI
+ component with p lanes by measuring each physical lanes using error checkers and counters in the PMA.
+ Compliance is determined by measuring an error histogram on each lane and determining the block error
+ ratio number for the each lane. If this test passes for all p lanes, then the PHY or xMII Extender will meet
+ the expected codeword error ratio.
+
+ Editor’s proposal is to adopted the changes as shown above.
+ Also, consider next slide.
+
+July 2025 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Error ratio method description, part 2
+ Comment 453 (pile on)
+
+ To be consistent with the rest of Annex 174A (see previous slide, 174A.10.4, Table
+ 174A 1 footnote a, Table 174A 2 footnote a, Table 174A 3 footnote a), in Figure
+ 174A 3, “xAUI n component” should be changed to “AUI component”.
+
+ Editor’s proposal is to adopted the changes as proposed above.
+
+July 2025 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+The End
+
+July 2025 IEEE P802.3dj Task Force 5

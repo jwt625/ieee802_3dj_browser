@@ -1,0 +1,51 @@
+Proposed Figure 178B 9 Optimization
+
+ Page 1
+
+Proposed Figure 178B 9
+ Optimization
+ Addresses comment 206 against D3.0
+
+ Marco Mascitto, Nokia
+
+ IEEE P802.3dj May 2026 Session 1
+
+ Page 2
+
+Description
+
+• Further to slavick 3dj 03 2603, presented at the IEEE 802
+ February 2026 Plenary, an additional optimization is proposed
+ here.
+• “Empty” states (other than IDLE, WAIT, FAIL, END, etc.,) may
+ cause the reader to wonder if there are variables set or functions
+ called within the state that are not explicitly shown.
+• The CLOCK MODE state does not update variables, nor call
+ functions, so it can be removed.
+
+ IEEE P802.3dj May 2026 Session 2
+
+ Page 3
+
+reset +
+ mr restart +
+ !adjacent intf rx readyProposed update to
+ STARTFigure 178B 9
+ Local rts <= false
+ USE TX CLOCK(local)
+
+ (isl ready + !mr training enable) 
+ uses recovered clock
+
+ SWITCH CLOCK
+ (isl ready + !mr training enable) 
+ USE TX CLOCK(recovered) !uses recovered clock
+ start forward rts timer
+
+ Forward rts timer done
+
+ FORWARD RTS
+
+ local rts <= true
+
+ IEEE P802.3dj May 2026 Session 3

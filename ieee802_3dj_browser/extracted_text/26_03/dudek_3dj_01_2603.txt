@@ -1,0 +1,120 @@
+Functional specs for AUI's reference PMD labeled registers labeled registers
+
+ Page 1
+
+Functional specs for AUI’s reference PMD labeled registers
+
+ Mike Dudek Marvell
+ Follow up to D2.3 comment 104.
+
+ Page 2
+
+The problem in D3.0 (and earlier revisions).
+
+• In the AUI Annexes (176D and 176C) the functional specification refers
+ to the PMD clauses. (example from 176C) saying
+“The C2C component shall meet the functional specifications in 178.8 and the management
+variable specifications in 178.13, unless stated otherwise. “
+• Nothing is “stated otherwise” so everything in 178.8 and 178.13 is normative.
+• 178.13 says “The PMD control and status variables are identical to those defined in 179.14. “
+• 179.14 says “
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 2
+
+ Page 3
+
+179.14 Management Variables.
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 3
+
+ Page 4
+
+178B Management variables.
+
+ • Both PMA reset and PMD reset control variables exist,
+ but they use the same MDIO register and bit number.
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 4
+
+ Page 5
+
+Another Issue.
+
+• The functional specification for the C2C AUI normatively
+ requires meeting clause 178.8. However the sub clauses in
+ 178.8 require the electrical specifications in 178.9.2 and
+ 178.9.3 which are not appropriate. (e.g.)
+
+ 178.8.2 PMD transmit function
+ The PMD transmit function specification is identical to that of 179.8.2 with the exception that
+ electrical signals are delivered to the MDI according to the transmit electrical specifications in
+ 178.9.2
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 5
+
+ Page 6
+
+The Problem
+• The AUI management is using PMD reset and other PMD labelled registers which is confusing.
+• By referencing other clauses un intended specifications are being applied.
+
+Possible solutions.
+• Option 1.
+Follow the practice used in 178B Table 178B 6.
+ • Insert tables equivalent to Tables 179 23 and 179 24 into 176C. (new tables 176C xx and xy) With PMA
+ replacing PMD in the variable names.
+ • In 176C.3 change “The C2C component shall meet the functional specifications in 178.8 and the management
+ variable specifications in 178.13, unless stated otherwise.” to “The C2C component shall meet the functional
+ specifications in 178.8 and the management variable specifications in 179.13, with the following exceptions.
+ • The management Variables are listed in tables 176C –xx and xy.
+ • References to the electrical specifications in 178.9 are replaced with references to the equivalent
+ specifications in 176C.6.
+ • In 176D.3 change “The C2M component shall meet the functional specifications in 179.8 and the management
+ variable specifications in 179.14, unless stated otherwise.” to “The C2M component shall meet the functional
+ specifications in 179.8 unless stated otherwise. The C2M component shall meet the management variable
+ specifications in 179.14, except that the Management Variables are listed in tables 176C xx and xy.
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 6
+
+ Page 7
+
+Possible solution
+• Option 2.
+
+ • In 176C.3 change “The C2C component shall meet the functional specifications in 178.8 and the management
+ variable specifications in 178.13, unless stated otherwise.” to “The C2C component shall meet the functional
+ specifications in 178.8 and the management variable specifications in 178.13, with the following exceptions.
+ • References to the electrical specifications in 178.9 are replaced with references to the equivalent
+ specifications in 176C.6.
+ • The management variables called PMD xxxx refer to PMA variables with the equivalent functionality.
+ • In 178B 6 delete the PMA reset and add a footnote to the PMD reset saying “This variable is used for
+ PMA reset in a PMA and PMD reset in a PMA.
+ • In 176D.3 change “The C2M component shall meet the functional specifications in 179.8 and the management
+ variable specifications in 179.14, unless stated otherwise. To The C2C component shall meet the functional
+ specifications in 179.8 and the management variable specifications in 178.13, unless specified otherwise and
+ with the exception that the management variables called PMD xxxx refer to PMA variables with the
+ equivalent functionality.
+
+• Option 3
+
+ • Same as Option 2 except re label all the relevant PMD xxx variables as PMD/PMA xxxx
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 7
+
+ Page 8
+
+Additional Problem and Possible solutions
+• Problem
+The notes to the tables 179 23 and 179 24 correctly apply to CR, but these tables are normatively referenced
+by clause 178 where these CR PMD references do not apply but should be replaced by other references.
+
+Solution Option 1
+In 178.13 Change “The PMD control and status variables are identical to those defined in 179.14.“ to
+“The PMD control and status variables are identical to those defined in 179.14, with the exception that
+references to CR PMD’s are replaced by references to the equivalent KR PMD’s“.
+
+Solution Option 2
+Do nothing as an equivalent problem exists in the published 802.3ck and it does not appear to have caused
+problems.
+
+ Dudek 3dj 01 2603 Functional specs for AUI's reference PMD labeled registers 8

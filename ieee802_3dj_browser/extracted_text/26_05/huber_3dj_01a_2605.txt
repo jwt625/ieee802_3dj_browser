@@ -1,0 +1,752 @@
+Refactoring APSU FSMs to separate the ILT and RTS functions
+
+ Page 1
+
+Refactoring APSU FSMs to
+separate ILT and RTS functions
+ (comments 132 137, 140)
+ Tom Huber, Nokia
+ Marco Mascitto, Nokia
+ Luz Osorio, Nokia
+
+ 1
+
+ Page 2
+
+Supporters
+
+• Gary Nicholl, Cisco
+• Mike Dudek, Marvell
+• Matt Brown, Qualcomm
+• Jeffery Maki, HPE
+
+ 2
+
+ Page 3
+
+Introduction
+
+• Comments 132 137 and 140 all relate to the architecture of APSU,
+ specifically, that the ILT and RTS functions and associated FSMs
+ are intertwined in ways that make the description complex and
+ make it complicated to extend the RTS function to PMDs that do
+ not use the ILT function
+ • Coherent PMDs in P802.3dj
+ • Future PMDs?
+• This presentation explains how the functions and associated
+ FSMs can be refactored to reduce the coupling between them and
+ simplify extension to PMDs that use RTS but not ILT without
+ changing the behavior that is already defined
+
+ 3• Detailed proposals to resolve the comments are provided
+
+ Page 4
+
+Current architecture of APSU FSMs
+
+• Training control FSM has multiple purposes, covering the ILT function and part of the RTS
+ function:
+ • Training for a single lane of an ISL (ILT function)
+ • Signaling RTS status (Signal OK status) downstream (part of RTS function)
+ • When training is enabled, even though the training frame structure is used for the signaling, this signaling
+ is not link training; it can only occur after training is completed. The training frames are the ‘local pattern’
+ that is used for signaling not RTS and RTS
+ • When training is disabled, the signaling is via squelching or transmitting a local pattern
+ • Managing the transition to mission data (part of RTS function)
+ • When training is enabled, this correlates to stopping transmission of training frames
+ • When training is disabled, this correlates to stopping transmission of the local pattern
+• RTS Update FSM provides part of the RTS function:
+ • Manages the transition to mission clock for ISLs that are not always on mission clock
+ • Sets the local rts variable that drives the RTS status that is communicated downstream by the
+ “training control” FSM
+
+ 4
+
+ Page 5
+
+Figure 178B 10 “Training control state
+ diagram” has three distinct purposes
+ that should be separated
+• The orange set of states (training mode) are related to ILT; these are per lane
+ • Two other FSMs (current figures 178B 11 and 178B 12) run when this FSM is in the
+ TRAIN START, TRAIN LOCAL, and TRAIN REMOTE states to control the details of lane
+ training for 200G PAM4 ISLs via the local tf lock, remote tf lock, local rx ready, and
+ remote rx ready variables
+ • These states should not control tx mode for the interface; that needs to be controlled by the
+ RTS function
+• The blue set of states (local pattern mode) are related to not RTS or RTS
+ signaling for an interface that does is not using ILT for training
+ • These states are showing transitions related to the RTS function (including control of what is
+ transmitted)
+ • If training is disabled (or maybe not supported at all) for an ISL, some other FSM or text
+ should describe how isl ready gets set to true, which is what the RTS function needs to see,
+ and the RTS FSM should control the tx mode transitions
+ • Keeping the same interface into the RTS FSM for all ISLs makes RTS extensible
+• The green set of states are entered when both directions of all lanes for the
+ interface are RTS; these are per interface
+ • The RTS FSM is where tx mode should be manipulated
+ • Using the training frame structure to signal RTS status does not make that signaling part of
+ the ILT process 5
+
+ Page 6
+
+Blue state behavior
+of current FSM
+
+• In both SEND LOCAL and RX READY, the transmitter is squelched if
+ local rts is false and sends the local pattern if local rts is true,
+ regardless of the status of the receiver
+ • This is accomplished by the tx disable !local rts statement
+• The difference between those two states is whether the local
+ receiver is ready
+ • Two states are needed because the local receiver being ready (local rx ready =
+ true) and the upstream adjacent interface being ready (local rts = true) can
+ occur in either order
+• The resulting behavior is:
+ • Until the upstream adjacent interface is RTS, the tx is squelched
+ • When the upstream adjacent is RTS, the local pattern is transmitted
+ • When both the upstream adjacent interface is RTS and the local receiver is ready,
+ transition to PATH READY
+• While remote rts doesn’t explicitly appear in this branch, it is
+ implicitly true if you’re receiving the local pattern, since that means
+ the peer is RTS (which is what remote rts means)
+
+ 6
+
+ Page 7
+
+Figure 178B 9 “RTS update state diagram” should
+manage the overall RTS process, not just the
+transition to mission clock and setting local rts
+ • There is nothing in this FSM related to the tx mode for the
+ interface
+ • tx mode manipulation needs to be here to enable RTS support
+ on PMDs that don’t use ILT
+ • Relates to the green states in figure 178B 10
+ • mr training enable should not appear in this FSM
+ • The RTS function should not depend on whether or how
+ training is done; it just needs an indication that training is done
+ • Relates to the blue states in figure 178B 10
+ • There is no provision for local rts or remote rts becoming
+ false after it has been true, other than resetting the interface
+ • This topic is addressed in osorio 3dj 01 2605
+ • As slavick 3dj 03 2603 showed, some states in this
+ diagram can be compressed
+
+ 7
+
+ Page 8
+
+Goals of refactoring APSU functions
+
+• Separate the ILT and RTS functions such that:
+ • The ILT function manages only link training, i.e., achieving optimal
+ configuration of the EQs at the two ends of the ISL
+ • The RTS function manages the orderly transition from power up through
+ training, switching to mission clock, and switching to mission data
+ • The FSMs are directly tied to those two functions, rather than having the
+ RTS function split across multiple FSMs
+• Enable use of RTS function and FSM by ISLs that do not use ILT
+ • Simplifies extension of APSU feature to coherent PMDs in 802.3dj
+ • Simplifies reuse of APSU feature in future projects and other SDOs
+• Avoid changes to existing behavior
+
+ 8
+
+ Page 9
+
+Characteristics of ISLs
+
+Characteristic 200G/lane IMDD 200G/lane IMDD 200G/lane IMDD Coherent Optical Coherent Optical Future PMDs/AUIs
+ Electrical Optical PMD PMD/AUI with ILT PMD (LR1) PMD (ER1)
+ PMD/AUI disabled
+Uses ILT per 178B.7 Y N N N N ???
+for EQ adjustment
+Uses ILT per 178B.7 Y Y N N N ???
+for precoder and
+modulation config
+How is !RTS E1 training frames O1 training frames Squelched signal Squelched signal Via bits in the ER1 ???
+(SIGNAL OK = control bit 10 = 1 control bit 10 = 1 (SEND LOCAL frame overhead
+IN PROGRESS) status bit 15 = x status bit 15 = x state)signaled
+How is RTS E1 training frames O1 training frames Local pattern Local pattern Via bits in the ER1 ???
+(SIGNAL OK = control bit 10 = 0 control bit 10 = 0 (RX READY state) frame overhead
+READY) signaled status bit 15 = 1 status bit 15 = 1
+How is RTS Data frames Data frames Data frames Data frames Via bits in the ER1 ???
+(SIGNAL OK = OK) frame overhead
+signaled
+
+control bit 10 (continue training) is !local rts
+status bit 15 (receiver ready) is local rx ready – so 1 if training is finished
+ To support all PMDs, RTS signaling needs to be decoupled from ILT 9
+
+ Page 10
+
+Fundamental assumptions (1)
+
+• The RTS function provides orderly transition to mission mode across a set of
+ concatenated ISLs that compose a path
+ • RTS controls what is transmitted (tx mode), the transition from local clock to mission
+ clock, and the transition to mission data
+ • It does this by signaling RTS status via service interfaces and across AUIs/PMDs; with
+ refactoring, this signaling does not depend on ILT!
+ • RTS is used on all ISLs in the path
+• The ILT function only controls training, i.e., the exchange of information to
+ configure the EQ correctly on both ends of the link
+ • ILT is used only on ISLs that support ILT
+• The only interaction between the two functions is ILT informing RTS that
+ training is completed
+ RTS signaling is not part of ILT, even if it uses the same frame structure as ILT!
+ 10
+
+ Page 11
+
+Fundamental assumptions (2)
+
+ • Any form of signaling !RTS and RTS status can be abstracted as a
+ “local pattern” that is transmitted based on the state of the ISL
+ • E1 or O1 training frame with control bit 10 and status bit 15 set a particular way
+ • PRBS31
+ • Bits in the ER1 OH frame plus a pattern mapped into the payload area
+ • Squelching is a (degenerate) local pattern
+
+Characteristic 200G/lane IMDD 200G/lane IMDD 200G/lane IMDD Coherent Optical Coherent Optical Future PMDs/AUIs
+ Electrical Optical PMD PMD/AUI with ILT PMD (LR1) PMD (ER1)
+ PMD/AUI disabled
+How is !RTS E1 training frames O1 training frames Squelched signal Squelched signal Via bits in the ER1 ???
+(SIGNAL OK = control bit 10 = 1 control bit 10 = 1 frame overhead
+IN PROGRESS) status bit 15 = x status bit 15 = xsignaled
+How is RTS E1 training frames O1 training frames Local pattern Local pattern Via bits in the ER1 ???
+(SIGNAL OK = control bit 10 = 0 control bit 10 = 0 (PMD specific) (PMD specific) frame overhead
+READY) signaled status bit 15 = 1 status bit 15 = 1
+ 11
+
+ Page 12
+
+High level vision for APSU architecture
+ separating ILT and RTS functions
+ Lane technology specific
+ mechanism for setting
+ local rx ready and
+ “training” “training” “training” remote rx ready to true … FSM for lane 0 FSM for lane 1 FSM for lane n
+ For 200G PAM4 ISLs, ILT;
+ for other types of ISLs, TBD local rx ready local rx ready local rx ready
+ remote rx ready remote rx ready remote rx ready
+
+ Existing definition of isl ready aggregates local rx ready
+ and remote rx ready inputs from all lanes into isl ready
+
+ isl readyAn interface that doesn’t support ILT and
+doesn’t need an ILT equivalent FSM to
+ One FSM for the interface that manages the transition to missionmanage whatever training it does sets
+isl ready to true to trigger the RTS FSM in RTS FSM mode clock and data when “training” (whatever that means) is
+ complete for all lanes and the upstream interface status is RTSthe same way that an interface that
+supports training does 12
+
+ Page 13
+
+Setting isl ready to true
+
+ISLs that support ILT
+ • If ILT is enabled, isl ready becomes true when local rx ready and remote rx ready are true for all
+ lanes
+ • If ILT is disabled, isl ready is always true
+ISLs related to 800GBASE LR1 or 800GBASE ER1 PMD
+ • The endpoint of the ISL is more than just the PMD; it includes also the PMA and FEC sublayers, as
+ these are monolithic for these PHYs
+ • isl ready becomes true when the receive function has performed the processes that enable the link
+ to work (e.g., aligning to DSP frame, aligning to FEC frame, etc.) and the RTS function to operate; this
+ can be described in text or in FSMs specific to the PMA or FEC sublayers, as appropriate
+Future PMDs
+ • TBD
+
+ 13
+
+ Page 14
+
+How to refactor the FSMs
+• The ILT FSM should be only the orange states in Figure 178B 10
+ • The purpose of this FSM is to control the process of training for a lane;
+ that process ends when local rx ready and remote rx ready are both
+ true
+• Revise figure 178B 9 to cover all aspects of the RTS function
+ • Include the green states from figure 178B 10
+ • Include control of tx mode, which, along with re defining isl ready to be
+ “training is done”, effectively also replaces the blue states in figure 178B 
+ 10
+ • Remove dependencies on mr training enable; RTS works the same way
+ for all ISLs, whether or not they use ILT
+• Revise definitions and related text to align to the new FSMs
+
+ 14 This doesn’t change the behavior, only the description!
+
+ Page 15
+
+reset + mr restart
+
+ QUIET
+ tx disable  true
+ training  false
+ training failure  false
+ lane training status  IN PROGRESS
+ local tp mode  synchronousPRBS13
+ local mc mode  PAM2
+ local rx ready false
+ start quiet timer
+
+ mr training enable quiet timer doneILT FSM SEND TRAINING
+ tx mode  training
+ tx disable  false
+ training  true
+ recovery event count  0
+
+ local tf lock 
+ remote tf lock
+ TRAIN START• Retains the orange states shown on slide 5,
+
+ start max wait timer except for the minor changes shown in red
+ UCT
+
+ TRAIN LOCAL • local rx ready set to false in the QUIET state for
+ clarity (existing definition means it must be false at
+ !local tf lock 
+ local tf lock !max wait timer done this point) local rx ready 
+ !max wait timer done max wait timer done A
+
+ TRAIN REMOTE • mr training enable doesn’t need to be checked;
+ this FSM only runs on interfaces with training
+ !local tf lock 
+ local tf lock !max wait timer done enabled local rx ready 
+ remote rx ready max wait timer done A
+ !max wait timer done • tx mode is an interface parameter, so it should not TRAINING COMPLETE
+ be set by a per lane FSM; the RTS FSM handles this lane training status  TRAINED
+ stop max wait timer
+
+ !local tf lock • Renamed “ISL READY” to “TRAINING COMPLETE”
+ and made it a terminal state (removing transition to RECOVERY
+ RECOVERY); this FSM is done once configuration of start recovery timer
+ recovery event count++
+ the EQs is done recovery timer done +
+ (max recovery events != 0 A local tf lock 
+ recovery event count = max recovery events) !recovery timer done • Fault handling is addressed in osorio 3dj 01 2605
+ FAIL
+ 15
+ start recovery timer
+ recovery event count++
+
+ Page 16
+
+tx mode changes
+
+• tx mode currently has three values that don’t fully distinguish the status:
+ • training means training frames are being transmitted, either for the purpose of training or
+ for the purpose of indicating RTS status after training is completed; the interface may or
+ may not be on mission clock
+ • local pattern means the interface is not using ILT; the interface may be squelched or
+ transmitting a local pattern and may or may not be on mission clock
+ • data means the interface is on mission clock and data
+• The proposed refactoring uses four values with more clearly defined
+ meanings:
+ • training means training information (whatever that means for the ISL) is being sent
+ • notRTS means training is completed but the interface is not yet on mission clock
+ because the upstream adjacent interface is not yet ready; not RTS status is being sent
+ • RTS means training is complete and the interface is on mission clock; RTS status is being
+ sent
+ • data means the interface is on mission data 16
+
+ Page 17
+
+tx mode summary
+Current definitions
+
+ tx mode value Training complete? Mission clock? Mission data?
+ training Maybe1 Maybe2 N
+ local pattern3 N/A Maybe2 N
+ data Y Y Y
+ 1 training being complete is determined by the isl ready variable, or by the lane training status for each lane being TRAINED
+ 2 mission clock is determined by the local rts variable
+ 3 this mode is used by (some) ISLs when training is disabled or not supported
+
+Proposed definitions
+ tx mode value Training complete? Mission clock? Mission data?
+ training N N N
+ notRTS Y N N
+ RTS Y Y N
+ data Y Y Y
+ 17
+ The local pattern transmitted in notRTS and RTS modes is PMD/AUI specific; some use training frames, some use other patterns
+
+ Page 18
+
+reset + mr restart + Removed !adjacent intf rx ready, as that should not cause a restart of the !adjacent intf rx ready
+ START entire RTS process. Fault handling is in the context of this FSM is addressed in
+ local rts  false osorio 3dj 01 2605
+ remote rts  false
+ tx mode  training
+ USE TX CLOCK(local) Training (whatever that means for the ISL) happens in this state; when training
+ isl ready is complete, isl ready becomes true RTS FSM
+ TRAINING COMPLETE
+ isl ready is set to true based on criteria that are specific to the PMD/AUI and
+ what sort of training it does (this definition of isl ready preserves the behavior
+ tx mode  notRTS of the blue states)
+ uses recovered clock 
+ !uses recovered clock adjacent intf rx ready adjacent intf rx ready This new state means training is completed but the upstream adjacent
+ interface is not yet RTS.
+ SWITCH CLOCK
+ new tx mode = ‘notRTS’ means the interface sends whatever it sends
+ when training is completed but it is not yet on mission clock or mission
+ USE TX CLOCK(recovered)
+ start forward rts timer data. This can be specified in each PMD/AUI or in a table in Annex 178B. If
+ the upstream adjacent interface is ready before training completes, one of
+ the exit transitions is taken immediately after entering this state
+
+ forward rts timer done
+ This state means training is completed and the ISL has switched to mission LOCAL RTS
+ clock
+ new tx mode = ‘RTS’ means the interface sends whatever it sends when
+ local rts  true
+ tx mode  RTS training is completed and is on mission clock, but not mission data. This
+ can be specified in each PMD/AUI or in a table in Annex 178B. local rts remote rts 
+ adjacent intf rx ready If remote rts becomes true before getting to this state, the exit transition
+ will be taken immediately upon entering
+ BOTH DIR RTS
+
+Moved from figure 178B start propagation timer
+10 because these states
+are about RTS This is the “PATH READY” state in current figure 178B 10
+ propagation timer done
+ PATH UP This is the “PATH UP” state in current figure 178B 10
+ 18
+
+ tx mode  data
+
+ Page 19
+
+reset + mr restart +
+ !adjacent intf rx ready
+ START
+ local rts  false
+ remote rts  false
+ tx mode  training
+ USE TX CLOCK(local) Worked example with an IMDD PMD
+ isl ready
+
+ TRAINING COMPLETE Left to right
+ 1. RTS FSMs begin in START. ILT runs independently on the AUIs and PMD. As each finishes training, it sets isl ready
+ to true, and the ILT FSM remains in the TRAINING COMPLETE state tx mode  notRTS
+ uses recovered clock 
+ 2. For the red FSM, adjacent intf rx ready is always true. When training finishes, it moves through adjacent intf rx ready !uses recovered clock adjacent intf rx ready
+ TRAINING COMPLETE to LOCAL RTS (it is always on mission clock) and signals RTS (Signal OK = READY) across
+ the AUI SWITCH CLOCK
+
+ 3. For the orange FSM, adjacent intf rx ready is false until the red FSM has signaled RTS, so it may wait in
+ TRAINING COMPLETE for that to happen and then progress through SWITCH CLOCK to LOCAL RTS, at which point USE TX CLOCK(recovered) start forward rts timer
+ it signals RTS across the medium.
+
+ 4. For the yellow FSM, adjacent intf rx ready is false until the orange FSM has signaled RTS, so it may wait in
+ TRAINING COMPLETE for that to happen and then progress through SWITCH CLOCK to LOCAL RTS. forward rts timer done
+ 5. As remote rts becomes true due to events in the right to left direction, the RTS FSMs move to BOTH DIR RTS, start LOCAL RTS
+ the propagation timer, and move to PATH UP and mission data when the timer expires
+
+ local rts  true
+ downstream upstream peer to rx tx mode  RTS
+ rx function local rts remote rts 
+ adjacent to rx adjacent intf rx ready
+
+ BOTH DIR RTS
+P P P F P P P P F P P P
+
+ start propagation timerC M M E M M M M E M M C
+ AUI medium AUIS A A C A D D A C A A S
+ tx function propagation timer done
+ PATH UP
+ RTS FSM RTS FSM RTS FSM
+ upstream 19
+ adjacent to tx downstream peer to tx tx mode  data
+
+ Page 20
+
+reset + mr restart +
+ !adjacent intf rx ready
+ START
+ local rts  false
+ remote rts  false
+ tx mode  training
+ USE TX CLOCK(local) Worked example with PMD that
+ isl ready
+
+ TRAINING COMPLETE doesn’t use ILT
+
+ tx mode  notRTS
+ 1. RTS FSMs begin in START. ILT runs on the AUIs. As each finishes it sets isl ready to true, and the ILT FSM uses recovered clock 
+ remains in the TRAINING COMPLETE state. Meanwhile, the PMD does whatever it does and sets isl readyadjacent intf rx ready !uses recovered clock 
+ to true (e.g, for IMDD PMDD with training disabled, isl ready is always true; for an ER1 PMD, isl ready is adjacent intf rx ready
+ true when the DSP frame, FEC frame, and ER1 tributary frame have been acquired). SWITCH CLOCK
+ 2. Steps 2 5 are exactly the same as for the prior case – the RTS function is the same whether or not ISLs
+ support ILT. USE TX CLOCK(recovered) start forward rts timer
+
+ forward rts timer done
+
+ LOCAL RTS
+
+ local rts  true
+ downstream upstream peer to rx tx mode  RTS
+ rx function local rts remote rts 
+ adjacent to rx adjacent intf rx ready
+
+ BOTH DIR RTS
+P P P F P P P P F P P P
+
+ start propagation timerC M M E M M M M E M M C
+ AUI medium AUIS A A C A D D A C A A S
+ tx function propagation timer done
+ PATH UP
+ RTS FSM RTS FSM RTS FSM
+ upstream 20
+ adjacent to tx downstream peer to tx tx mode  data
+
+ Page 21
+
+Key variable definitions
+(no change from current text)
+
+• adjacent intf rx ready: Boolean variable that is true when adjacent signal ok is either
+ READY or OK and false otherwise. If there is no adjacent interface this variable is always true.
+• adjacent signal ok: Enumerated variable derived from the value of the SIGNAL OK
+ parameter on the service interface. It takes one of the following values: IN PROGRESS,
+ READY, OK, FAIL.
+• local rx ready: Boolean variable that is set to true when the receiver on a lane of the
+ interface has determined that the peer interface transmitter is transmitting a PAM4 signal,
+ that the remote transmit has been optimized if mr training enable is true, the local receive
+ equalizers have been optimized, and that no further adjustments are required for normal
+ data transmission.
+• remote rx ready: Boolean variable that indicates the value of local rx ready on a lane of the
+ peer interface. If mr training enable is true, it is derived from the receiver ready bit of the
+ status field of received training frames on the corresponding lane of the interface. Otherwise
+ it is set to true.
+
+ 21
+
+ Page 22
+
+Key variable definitions that will need to change (1)
+• isl ready: Boolean variable that is set to true when training is
+ complete for an interface. The details of what it means to train an
+ interface are explained in the appropriate sublayer clause and/or
+ summarized in table X in annex 178B local rx ready and
+ remote rx ready are true for all lanes of the interface, and to false
+ otherwise.
+PMD/AUI When is isl ready set
+200G/lane IMDD When every lane has completed ILT (set local rx ready and
+PMD/AUIs with ILT remote rx ready) per Annex 178B.7
+200G/lane IMDD Always true (enables the behavior of the blue states in current figure
+PMD/AUIs without ILT 178B 10)
+800GBASE LR1 Always true
+800GBASE ER1 When the PMA has finished frame alignment to the DSP frame and the
+ FEC sublayer has aligned to the FEC frame and the ER1 tributary frame
+ 22
+
+ Page 23
+
+Key variable definitions that will need to change (2)
+
+• tx mode will need to be revised to distinguish the different signals that are transmitted during the RTS
+ process; it should support these values:
+ • training (whatever that means for the ISL in question)
+ • This could be training frames, or a local pattern, or something else entirely, but RTS doesn’t need to know this detail; that
+ belongs in an ILT FSM or PMD/AUI definition
+ • not ready to send
+ • This value is sent when training is complete, but adjacent intf is not RTS
+ • ready to send
+ • This value is sent when training is complete, adjacent intf is RTS, the interface has switched to mission clock, but peer is
+ not yet RTS
+ • data
+• Definitions for local rts and remote rts will need to be revised to remove text related to the use of
+ E1/O1 training frames since not all ISLs use those, but all ISLs can participate in RTS:
+ • local rts: Boolean variable that indicates that an interface is ready to send data. Its value is set by the RTS update state
+ diagram (Figure 178B–9). The logical NOT of this variable is encoded as the continue training bit in the control field of
+ transmitted training frames.
+ • remote rts: Boolean variable that indicates the value of local rts variable in the peer interface. The details of how the local rts
+ status is signaled are explained in the relevant sublayer clause and summarized in table X.If mr training enable is true and the
+ “continue training” bit of the control field of received training frames on all lanes of the interface is zero then remote rts is set
+ to true, otherwise it is set to false. If mr training enable is false then remote rts is always true.
+
+ 23
+
+ Page 24
+
+Comment 132
+
+ This should be one way
+ from ILT to RTS
+
+With the refactored functions/FSMs:
+• Per interface ILT function is simply the
+ aggregation of local rx ready and
+ remote rx ready for each lane into isl ready
+• All other existing per interface behavior is part
+ of RTS
+
+ 24
+
+ Page 25
+
+Comment 133
+
+ Delete
+ this
+
+• The suggested ‘training complete’ is
+ already shown as training status; this
+ could be changed to isl ready
+• Delete local rts and remote rts
+ signals, as those are entirely
+ contained in the RTS function 25
+
+ Page 26
+
+Comments 134 136
+
+• Text proposals in these
+ comments are consistent with
+ the separation of ILT and RTS
+ FSMs proposed in this
+ presentation
+
+ 26
+
+ Page 27
+
+Comment 137
+
+• The scope of the ILT function is training lanes of an ISL
+ • It should reach a stable state when training is completed, and remain
+ there unless training is re initiated
+ • As described in the presentation, tx mode is a property of the RTS
+ function, not the ILT function
+• The proposed changes to the FSMs make the RTS FSM in charge of
+ tx mode
+ • For an ISL that uses ILT, the ILT FSM would run on each lane when
+ tx mode = training
+ • When training is completed for all lanes (indicated by isl ready = true), the
+ RTS FSM would set tx mode to not RTS or RTS based on the value of
+ adjacent intf rx ready at the time isl ready becomes true
+ 27
+
+ Page 28
+
+Comment 134 135 detailed text changes
+
+178B.6 RTS function
+The RTS function facilitates the indication of the local interface readiness to switch to DATA mode (local rts) to other interfaces (peer
+and adjacent) and controls the switch over of the transmitter clock source to its DATA mode clock (when necessary). The RTS update
+state diagram (Figure 178B–9) and its associated variables define the process used for the clock source transition these transitions. The
+operation of the RTS function is different based upon the state of mr training enable and whether the interface is implemented in a
+retimer (see 178B.9).
+An overview of the behavior of the RTS function is as follows:
+— Initially, the local rts variable is set false.
+— Wait for the adjacent interface to be ready for DATA mode, as indicated by the SIGNAL OK parameter from the adjacent interface
+being equal to READY or OK
+— If the ILT function is operating in TRAINING mode (mr training enable = true), w Wait for local ISL to complete its adaptation, as
+indicated by training status equal to READY or OK isl ready equal to true
+— If the interface is implemented in a retimer that uses the recovered clock in DATA mode, initiate the swap to the recovered clock from
+the adjacent interface
+— Set the local rts variable to true, indicating readiness to move to DATA mode The state of the local rts variable is provided to the peer
+interface via the ILT function (Figure 178B–4). a PMD or AUI specific mechanism.
+The state of the rts status variable is provided by the interface to the adjacent interface via the service interface SIGNAL OK parameter.
+There is no specified timeout when waiting for either the local rts or the remote rts variables to change.
+ 28
+
+ Page 29
+
+Comment 136 137 detailed text changes
+
+178B.7 ILT function
+
+The ILT function facilitates the establishment of communication between the peer interfaces of an ISL, including clock and data recovery and the transfer of
+the RTS status of the transmitter. The per interface ILT function (see 178B.7.1) provides an aggregate status of all the per lane ILT functions (see 178B.7.1) to
+the RTS function and indicates the readiness of the transmitter to send data (local rts) to the per lane ILT functions.
+
+When the ILT function is not in DATA mode, the transmitter ignores the input service interface IS UNITDATA primitive and the ILT transmit function locally
+generates the data that is sent to its peer interface.
+
+The ILT function has three modes of operation based on the tx mode variable (see 178B.8.3.1):
+
+— TRAINING mode (tx mode = training): training frames are sent between peer interfaces
+
+— LOCAL PATTERN mode (tx mode = local pattern): a pattern is transmitted to the peer interface
+
+— DATA mode (tx mode = data): data is passed from the channel to the service interface and vice versa
+
+TRAINING mode is used when training is enabled (mr training enable = true). This mode The ILT function utilizes a training protocol, which enables the two
+peer interfaces to communicate with each other through transmission of fixed length training frames (see 178B.7.3). The training protocol provides methods
+for each interface of an ISL to request changes of the peer interface transmitter state, and provides status in response to requests received, and provides
+status of the local receiver state, and coordinates the transition to DATA mode.
+
+LOCAL PATTERN mode is used when training is disabled (mr training enable = false). This mode provides a method to indicate the readiness of the
+transmitter to transition to DATA mode to the peer interface using a locally generated pattern, as specified in the clause or annex that defines the interface.
+
+DATA mode is entered when the ILT function has successfully completed its operations. If training is enabled (mr training enable = true), when transitioning
+from TRAINING mode to DATA mode the state of certain transmitter parameters that were derived by the training protocol are retained (e.g. precoder on/off).
+
+The training control state diagram (Figure 178B–10) and its associated variables are used by both TRAINING mode and LOCAL PATTERN mode of operation.
+The as well we thestate diagrams in Figure 178B–11 and Figure 178B–12 and their associated variables, apply only to PMDs/AUIs that support ILT when training
+is enabled (mr training enable = true). 29
+
+ Page 30
+
+Comment 137 related text changes
+178B.7.2, page 870 line 50
+
+The per lane ILT function is responsible for the locally generated data that is transmitted while tx mode =
+training not in DATA mode and for the adaptation processes of the received signal. Each lane of the
+interface runs an independent instance of the per lane ILT function.
+When in TRAINING mode the frame format specified in 178B.7.3 is used by the receiver to configure its
+peer interface transmitter (see 178B.7.4). There are two formats of the training protocol frames defined,
+E1 and O1 (see 178B.7.4 and 178B.7.5). The clause or annex that defines the interface specifies which
+format is used. The transmitter parameters available for modification by the training protocol depends
+upon the interface type.
+When in LOCAL PATTERN mode the pattern transmitted is specified in the clause or annex that defines
+the interface. An interface indicates RTS to its peer interface by exiting the transmit disable state. The
+transmitter and receiver operate independently of each other. The transmitter parameters are configured
+through management control variables. A receiver adapts to the incoming signal regardless of the local
+transmitter state.
+The per lane ILT function is defined by 178B.7.3 through 178B.7.10 and the state diagrams in Figure 178B–
+10, Figure 178B–11, and Figure 178B–12.
+
+ 30
+
+ Page 31
+
+Comment 140
+
+• The presentation has proposed new FSMs to replace the existing
+ “RTS update” and “training control” FSMs
+• Text related to the functional partitioning and the FSMs will need
+ to be updated to reflect the modified FSMs
+
+ 31
+
+ Page 32
+
+Summary
+
+• The proposed modifications will separate ILT and RTS functions in a way that
+ enables understanding one of them without having to understand the other
+• This significantly simplifies extension of the RTS function to PMDs that do not
+ support the ILT function
+ • This includes not only the coherent PMDs in P802.3dj, but also future PMDs that may be
+ defined by other task forces that may need different types of link training than what is
+ provided by the E1/O1 frames defined in Annex 178B
+ • It could also extend to legacy PMDs if a mechanism to set isl ready can be implemented
+ (e.g., using SIGNAL OK to set isl ready)
+• This simplifies reuse of RTS by other SDOs for other applications
+• While the proposed modifications may appear to be large in terms of the
+ amount of text that would be affected, they do not change the behavior
+
+ 32
+
+ Page 33
+
+Thank you!
+
+ 33

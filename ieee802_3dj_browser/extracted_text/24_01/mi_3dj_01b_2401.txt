@@ -1,0 +1,172 @@
+Observations to the current baselines of 2km optical PMDs and proposal to update
+
+ Page 1
+
+Observations to the current baselines of
+ 2km optical PMDs
+ and proposal to update
+
+ Guangcan Mi
+ Huawei
+
+ Page 2
+
+Supporter
+
+• Haifeng Liu, HG Genuine
+
+ Page 3
+
+Introduction
+
+• 802.3dj adopted baselines for all 200G/lane optical PMDs,
+ except for the newly added objective 800GBASE FR4 500.
+ The group has demonstrated great team work and spirits
+ of compromise.
+• The baselines provide the group with a good starting
+ point, with the team knowing there will be technical debate
+ to come regarding particular numbers.
+• This contribution shares our observation to the baselines,
+ specifically for 2km PMDs in welch 3dj 04 2311.pdf , and
+ our proposal of updates.
+
+ Page 4
+
+Topic one: SER limit for TDECQ/TECQ
+
+ Page 5
+
+Topic one: SER limit for TDECQ/TECQ
+
+ SER limit
+ 500m spec 4.8e 4 KP4 limitation, reference to clause 91/119，aligning with other earlier
+ generations of optical spec, but may not be suitable for 800GE/1.6TE
+ 2km spec 4e 3 Arbitrary number, no reference, unclear of reasoning.
+ 10km spec 9.6e 3 KP4 + Inner FEC limitation, reference to the on going logical work, related
+ to the adopted FEC baseline. he 3dj 01a 2311.pdf
+
+Things to consider
+1. Technically relevant to other clauses/ technical aspects, so the readers and new comers could
+ understand the standard
+  An example: before 802.3df added the note on the realtion between P avg – OMA, I asked 5 different
+ colleagues, no one can be certain of how exactly the numbers are correlated in 50G PAM4 and 100G PAM4
+ specs
+2. Helps the industry to build cost effective and robust products:
+ Simplify, not complicate the manufacturing—yes, I will play the manufacturing card again
+ Optoelectrical chips comes with artifacts, and manufacture process introduces flaws. It is no
+ news to sort best, better and ok components and modules for different applications
+
+ Page 6
+
+Topic one: SER limit for TDECQ/TECQ
+
+ 1. In he 3dj 01a 2311.pdf, a thorough
+ summary on FEC performance was
+ presented to this group.
+ 2. It shows for 800GE/1.6TE,
+  the allocated BER for optical PMD is influenced
+ by AUI
+  the Inner FEC has two possible BER limits
+
+ Both unprecedent to the IMDD community
+ 3. Since we adopted KP4+Inner FEC for
+ 2 10km IMDD specs, it is straight forward
+ to refer to this chart and pick appropriate
+ values, adopt
+  SER = 9.6e 3 for 2km SMF PMDs
+  or
+  SER = 6.8e 3 for 2km SMF PMDs if decide
+he 3dj 01a 2311.pdf to adopt CI bypass
+
+ Page 7
+
+Topic two: Turn point of TDECQ/SECQ OMA relation
+
+ Page 8
+
+Topic two: Turn point of TDECQ/SECQ OMA relation
+
+ Turn point X
+ 500m spec 0.9dB Changed from 802.3df
+ 2km spec 0.9dB Suggest to align the specs for 200G/lane FECi specs, may need
+ more data to finalize.
+ 10km spec 1.4dB Same as 802.3df
+
+ What does the turn point X mean：
+ For Tx performance degradation up until TDECQ=X, the Rx could close the link with the
+ same RS and Tx output power.
+ For Tx performance degradation beyond X, performance penalty and CD penalty comes
+ in play, the Rx requires relaxation on RS to close the link, and the Tx output power
+ should increase along.
+
+ Why change it：
+
+ All the reasons said in topic one.
+
+ Page 9
+
+Topic Three: Output power in OMA of PSM 2km PMDs
+
+ Page 10
+
+Topic Three: Output power in OMA of PSM 2km PMDs
+ Current Baseline Current Baseline Consider 1.5dB
+ DR4 @ FECo DR4 2 @ FECi coding gain from
+ Inner FEC Take current Rx. Sens. in DR4@FECo 0.4
+ specification as anchor point
+ In welch 3dj 01b 2311, 1.5dB gain in Rx. 0.3
+ Sens. was assumed from using Inner FEC. 4.9+4.4= 0.5
+ Following this assumption
+ PSM could have nominal Rx. Sens. of 4.9dB
+ The Tx OMA min for DR4 2 could reach as
+ low as 0.6dB as shown in the left chart.3.1dB 4.4dB 4.4dB
+ The current adopted baseline has Tx
+ OMA min of 0.3dB.
+ Not exploiting the coding gain of Inner
+ FEC.
+ As commented in mi 3dj 01b 2311, lower Tx 3.4
+ OMA spec allows lower power consumption
+ 1.5dB gain in 4
+ Rx. Sens. From What about lower the Tx OMA min of DR4 2
+ Inner FEC
+
+ 4.9 4.9 4.9
+
+ Page 11
+
+Proposal to Update the DR4 2 baseline
+
+ Propose to lower the Tx OMA min and alignCurrent Baseline Current Baseline Proposal to Update
+ with that of DR4, green lines in the left chartDR4 @ FECo DR4 2 @ FECi DR4 2 @ FECi
+ Staying within the coding gain capability of 0.4
+ Inner FEC.
+ Requiring 4.7dB of Rx Sens. 0.3 0.3
+ 0.5 Experiment data presented in
+ rodes 3dj 01a 2311 showed promising
+ result of Rx. Sens.
+ Acquire further data to verify this
+ proposal would be next step.
+
+ From rodes 3dj 01a 2311
+
+ 3.4
+
+ 4
+
+ 4.7
+ 4.9 4.9 4.9
+
+ Page 12
+
+Summay
+
+ • Three observations were made regarding the adopted baselines for 2km optical PMDs
+ • Misalignment of the SER limit of 2km PMDs with other optical PMD, adopted FEC baseline and
+ logical layer discussion
+ • Misalignment of the turn point X in TDECQ/SECQ OMA relation with other optical PMDs
+ • Overly conservative Tx OMA and Rx Sens. for PSM 2km PMDs.
+ • Suggest to
+ • Change the SER limit to either 9.6e 3(reflecting Inner FEC) or 6.8e 3 (reflecting Inner FEC with
+ bypass CI)
+ • Change the turn point X to 1.4dB
+ • Change the OMA and RS of PSM 2km PMDs as shown in P11.

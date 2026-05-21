@@ -1,0 +1,81 @@
+Annex 176A naming
+
+ Page 1
+
+Annex 176A naming
+ (comments 196, 577 against D1.0)
+
+ David Law, Hewlett Packard Enterprise <dlaw@hpe.com 
+
+ IEEE P802.3dj interim meeting
+ 14th May 2024
+
+Version 1.0 Page 1
+
+ Page 2
+
+link segment (See IEEE P802.3dj 179.11 ‘Cable assembly
+ characteristics’ and 180.7, 185.6, 187.6 ‘Optical channel characteristics’)
+ terms Physical layer Physical layer
+ 802.3 MII Extender PHY PHY
+ Std
+ IEEE
+ xMII xAUI xMII MDI MDI xAUI xMII
+
+ XS XS
+ RS RS MAC PMA PMA PCS PMA PMD PMD PMA PMA PCS MAC DTE PHY
+
+ 136.8.11 PMD control function
+ The PMD control function performs
+ the PMD startup protocol.
+
+Version 1.0 Page 2
+
+ Page 3
+
+link segment
+ PMD startup protocol
+ terms Physical layer Physical layer
+ Inter sublayer link PMD 802.3 startup (ILS) protocol MII Extender PHY PHY
+ Std or
+ Inter sublayer link PMD
+ IEEE startup training (ILT)
+ xMII xAUI xMII MDI MDI xAUI xMII protocol
+
+ XS XS
+ RS RS MAC PMA PMA PCS PMA PMD PMD PMA PMA PCS MAC DTE PHY
+
+ terms inter sublayer
+ link
+ link link interface interface interface inter sublayer inter sublayer inter sublayer inter sublayer inter sublayer Suggested
+
+ path
+
+Version 1.0 Page 3
+
+ Page 4
+
+Suggestions
+
+ • inter sublayer link: The electrical or optical channel between two adjacent sublayers (e.g., xAUI
+ or link segment).
+ • Inter sublayer link startup (ILS): A protocol that can operate between two adjacent sublayers that
+ are connected using an electrical channel (e.g., two adjacent PMAs, or two adjacent PMDs
+ connected using an electrical channel) that allows the receiver to configure the transmitter to
+ optimize performance (see Annex 176A).
+ • Path: The series of sublayers and electrical and optical channels between two MACs.
+
+ • Annex 176A also defines a methodology through which 'Ready to start' (RTS) information can be
+ propagated in the transmit direction across the path between two MACs. If an inter sublayer link
+ supports the 'inter sublayer link startup protocol', the RTS information is communicated using the
+ status field of the training frames. If an inter sublayer link does not support the 'inter sublayer link
+ startup protocol', the RTS information is communicated using the transmit disable and signal
+ detect function of the PMA or PMD.
+
+Version 1.0 Page 4
+
+ Page 5
+
+Questions
+
+Version 1.0 Page 5

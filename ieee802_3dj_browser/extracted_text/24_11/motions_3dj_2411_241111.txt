@@ -1,0 +1,53 @@
+Motions & Strawpolls
+
+ Page 1
+
+Motions and Straw Polls
+ IEEE P802.3dj Task Force Meeting
+ November 2024 Plenary Meeting
+ Kent Lusted, Independent/Self
+ John D’Ambrosia, Futurewei, U.S. Subsidiary of Huawei
+
+ 1
+
+ Page 2
+
+Foreword
+
+ • Straw polls related to resolving comments may be found in the
+ associated comment response files.
+ • This contribution summarizes motions and straw polls not related to
+ comments.
+ • This contribution is not the official minutes of the meeting.
+
+If there is any discrepancy between this contribution and the meeting
+minutes, then the minutes take precedence.
+
+ 2
+
+ Page 3
+
+11 Nov 2024
+
+ 3
+
+ Page 4
+
+Motion 1
+
+Move to adopt the proposed responses for P802.3dj D1.2 comment resolution in ‘bucket1’
+https://www.ieee802.org/3/dj/comments/D1p2/8023dj D1p2 comments proposed bucke
+t1.pdf
+except comments 2, 20, 21, 22, 42, 62, 95, 124, 139, 157, 158, 159, 168, 176, 178, 180,
+232, 237, 388, 412, 417, 419
+and in ‘bucket2’
+https://www.ieee802.org/3/dj/comments/D1p2/8023dj D1p2 comments proposed bucke
+t2.pdf
+(Note: 421 in bucket2 was redesignated as T rather than E by the editorial team and is no
+longer in bucket2 and will be addressed on the floor.)
+M: Matt Brown
+S: Adee Ran
+Technical ( =75%) 802.3 voters only
+Result: Passed by unanimous consent. 5:19 p.m.
+
+ 4

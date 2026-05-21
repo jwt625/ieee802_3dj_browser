@@ -1,0 +1,47 @@
+Figure 178B 9 optimization
+
+ Page 1
+
+Figure 178B 9 optimization
+
+ Jeff Slavick Broadcom
+
+ 1
+
+ Page 2
+
+Figure 178B 9 could use a little optimization in structure
+
+The two highlighted conditions are the same.
+
+After SWITCH CLOCK the condition will still be
+true, it won’t be modified by the clock swap.
+
+ 2
+
+ Page 3
+
+reset +
+ mr restart +Updated diagram !adjacent intf rx ready
+
+ START
+Shift the check on whether local rts <= false
+ USE TX CLOCK(local)
+uses recovered clock to be after the
+ isl ready +
+ !mr training enableisl ready + !mr training enable
+then we reduce the number of states CLOCK MODE
+and simplify the diagram and make its uses recovered clock
+ !uses recovered clock
+flow more intuitive.
+ SWITCH CLOCK
+
+ USE TX CLOCK(recovered)
+ start forward rts timer
+
+ forward rts timer done
+ FORWARD RTS
+
+ local rts <= true
+
+ 3

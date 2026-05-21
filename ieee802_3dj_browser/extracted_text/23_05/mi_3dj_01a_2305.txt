@@ -1,0 +1,225 @@
+Updates on Baseline Proposal for 800G FR4 Objective
+
+ Page 1
+
+Updates on Baseline Proposal for 800G FR4 Objective
+
+ Guangcan Mi, Yu Tian, Ruoxu Wang
+ Huawei Technologies Co. Ltd
+
+ Page 2
+
+Supporter
+
+2
+
+ Page 3
+
+Introduction
+
+• In November 2022, we proposed a set of power budget and baseline specifications for 200G/lane optical PMDs
+ below 2km in mi 3df 01a 2211 . Since then
+ Demonstration on 200G/lane PAM4 transmission reported in OFC and journals
+ Basic structure of FEC chosen, with details left open for discussion . Motion 5 of March Plenary in 2023
+ Bypass of some of the FEC features under discussion bigger impact on the PSM objectives brown 3dj optx 01b 230413
+ Influence of AUI BER rate to optical PMD BER threshold was discussed he 3dj optx 01a 230413
+ Need of a stronger Reference receiver discussed rodes 3dj optx 01 230413 and mi 3dj optx 01 230427
+
+• This contribution updates the power budget and baseline proposal for 800G FR4 optical PMD.
+
+3
+
+ Page 4
+
+Considerations on DGD penalty
+The DGD max is calculated based on 𝐷𝐺𝐷 𝑚𝑎𝑥= 𝑃𝑀𝐷 𝑚𝑎𝑥∗𝑠𝑞𝑟𝑡𝐿𝑘𝑚∗𝑆
+
+ PMD Q PMD max S L(km) DGD max (ps) • In our 2022 November contribution, we
+ 100GBASE FR suggested 0.4dB allocation for DGD penalty
+ 0.2 0.43 3.75 2 2.3 400GBASE FR4 • There is potential to save some from this
+ allocation 800G DR4 0.2 0.45 3.75 0.5 1.14
+ • If Stronger Rx equalization be
+ 800G DR4 2
+ 0.2 0.43 3.75 2 2.282.3ps used/adopted
+ 800G FR4
+ • Progress on 200G/lane Tx with 55GHz+
+ BW performance, e.g. OFC2023 M2D.3,
+Previous analysis regarding DGD penalty in 802.3df/dj ECOC2022 Th1E.4.
+ • Relies on more experimental Data or
+ simulation based on actual device
+ performances
+
+ 0.3dB
+ ?
+
+ kuschnerov 3df 01b 221012 zhang 3df 01b 2207
+ 4
+
+ Page 5
+
+Reference Receiver and TDECQ
+
+As discussed in Mi 3dj 01 230427, the need of a stronger reference receiver was discussed
+• x taps of FFE + advanced algorithm was suggested
+• In this proposal Reference receiver left to be TBD
+• Taking 11 tap FFE as a reference point to bound the TDECQ value from our simulation result.
+• TDECQ max set to 3.4dB
+
+ • Relatively ideal case, not considering impact of temperature, BW deterioration, jitter and etc.
+
+ 5
+
+ Page 6
+
+Updated power budget of the optical link
+
+ Tx OMA max
+
+ 800G FR4
+ Tx OMA min
+ power budget 7.9
+ channel IL 4
+ MPI Penalty 0.3 maxim discrete reflectance 35
+
+ DGD Penalty 0.4 (dBm) allocation for penalties 0.7
+ maxim positive dispersion 6.6 OMA Channel IL Rx OMA min min negative dispersion 11.7 Penalty Allocations
+ DGD max 2.28
+
+ optical return loss(min) 25
+
+ TDECQ max 3.4 3.7
+ TDECQ/TECQ (dB）
+
+ 6
+
+ Page 7
+
+Updated Transmitter and Receiver Baseline
+
+ 800G FR4 800G FR4
+ Description Value Unit Description Value Unit
+ Signaling Rate, each lane(range) 113.4375 ±50ppm GBd Signaling Rate, each lane(range) 113.4375 ±50ppm GBd
+ Modulation Format PAM4 Modulation Format PAM4 
+
+ 1264.5 to 1277.5
+ 1264.5 to 1277.5
+ 1284.5 to 1297.5
+ Lane Wavelength( Range) nm 1284.5 to 1297.5
+ 1304.5 to 1317.5 Lane Wavelength( Range) nm
+ 1304.5 to 1317.5
+ 1324.5 to 1337.5
+ 1324.5 to 1337.5
+ Average Launch Power, each lane(max) 4.9 dBm
+ Average Launch Power, each lane(m,in) 2.4 dBm Damage threshold, each lane 5.4 dB
+
+ Transmitter OMA outer max 3.7 dB Average receive Power, each lane(max) 4.9 dBm
+ TDECQ<1.4dB 0.6 dBm
+ Average receive Power, each lane(min) 7.1 dBm
+ Transmitter OMAouter min
+ 1.4dB≤TDECQ≤3.4dB 0.8+TDECQ dBm
+ Receiver OMA outer max 3.7 dB
+ TDECQ(max) 3.4 dB Difference in receive power between any two lanes
+ TBD dB TECQ Same as TDECQ dB (OMAouter) (max)
+ TDECQ TECQ TBD dB Receiver reflectance(max) 26 dB
+ Average launch power of OFF transmitter, each lane(max) 16 dBm
+ TECQ<1.4dB 4.1 dBm Extionction Ratio (min) 3.5 dB Reciever Sensitivity
+ Transmitter Transition time 8 Ps OMAouter, each lane(max) 1.4dB≤TECQ≤3.4dB 5.5+TECQ dBm
+ over/under shoot(max) TBD %
+ RINxOMAa 139 dB/Hz Stressed receiver sensitivity (OMAouter), each lane(max) TBD dBm
+ Optical Return loss tolerance(max) 17.1 dB Conditions of stressed receiver sensitivity(SECQ) 3.4 dB
+ Transmitter reflectance(max) 26 dB
+ a：x refers to the value of Optical return loss tolerance(max) of each column.
+ 7 KP4 + Hamming(128,120) was assumed ; Reference receiver TBD
+
+ Page 8
+
+Considerations on RIN OMA
+
+Preliminary simulation assumed RIN OMA has impact on both Receiver Sensitivity and
+• Component BW of 50GHz the error floor.
+• BER limit 2e 3 We suggest to use 139dB/Hz RIN OMA, considering
+• FFE equalizer • It allows for two orders of magnitude protection of
+ BER error floor from the BER limit
+ • It is achievable
+ • Recent demonstrations on EML shown better
+ performance than 139dB/Hz RIN OMA
+ • For laser + MZ modulator architecture, low
+ RIN noise is achievable with high power DFB
+ lasers.
+
+8
+
+ Page 9
+
+Summary
+
+ • The power budget and baseline proposal for 800G FR4 was updated
+
+ Reconsidering DGD Penalty
+
+ Update reference receiver consideration and TDECQ max
+
+ Tx and Rx specification were shown based on CWDM wavelength plan
+
+ • PSM objectives (800G DR4 and 800G DR4 2) were not discussed in this contribution
+
+ Its major application in DC requires low latency
+
+ Details of FEC has note worthy impact on latency
+
+ Very low dispersion could potentially loosen the requirement on Rx equalization
+
+ Final decision on FEC and reference receiver will largely change the specification of these objectives
+
+ • Measurements on true devices are needed to build the specs!
+
+ CWDM was proposed to be the objective, but achievability with sufficiently low penalty will require reconfirmation by testing
+
+ Possibility of saving some power budget out of allocated penalties
+
+ TBDs in the Tx and Rx spec table
+
+9
+
+ Page 10
+
+把数字世界带入每个人、每个家庭、
+ 每个组织，构建万物互联的智能世界。Thank you.
+ Bring digital to every person, home and
+ organization for a fully connected,
+ intelligent world.
+
+ Page 11
+
+Backup Slides
+
+11
+
+ Page 12
+
+MPI penalty – 2km application
+
+For 2km applications(DR 2 & FR）, MPI penalty 0.3dB
+
+ 12
+
+ Page 13
+
+Revist the experimental result
+
+• As stated in kuschnerov 3df 01b 221012，with FEC limit @4.85e 3,
+ with a strengthened algorithm, FFE+MLSE for the data
+ • 8dBm OMA Rx sensitivity
+ • Leaves about 3dB room for a Rx sensitivity of 5dBm
+
+• Same applies to assuming FEC limit @2e 3, with a strengthened Rx
+ algorithm, FFE+MLSE for the data
+ • 7.3dBm OMA
+ • Leaves about 3dB room for Rx Sensitivity of 4dBm
+
+• The performance can still be improved as the 200G/lane technology
+ evolves
+ • Current data areacquired with bandwidth limited components
+ • Room to improve Rx Noise factors
+
+ 13

@@ -1,0 +1,81 @@
+Updated test vectors for 177A
+
+ Page 1
+
+Updated test vectors for 177A
+
+ Comment 294, 453
+
+ Xiang He, Xuebo Wang
+ Huawei
+
+July 2025 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Background
+
+ • Test vectors for Clause 177 Inner FEC was added in D1.0 (see levy 3dj 01b 2401.pdf).
+ • PRBS13 scrambler was added to pad bits in D1.2, to prevent degradation of the
+ transmitted signal (comment 471 against D1.1 by Matt).
+ • The test vectors need to be updated after the scrambler is added.
+ • Comment 294 and 453.
+
+July 2025 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+Pad structure revisit
+ • Each pad is 1024 bit long, and is inserted once every 8704 Inner FEC codewords.
+
+ Red content is suggested
+ by comment 185:
+ 1024 bits 1024 bits
+ 1088 blocks of 8 Inner FEC codewords
+
+ • The 1024 bit pad is consist of 8 (128,120) Inner FEC codewords, and bit pair interleaved just like the normal
+ payload to share the unified processing on Tx and Rx.
+
+ • Within each of the 8 “pad codewords”, there are 6 bits of FAS, 114 pad bits, and 8 bits parity. The pad bits are
+ scrambled with a PRBS13 self synchronizing scrambler.
+
+July 2025 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Misunderstandings on the scrambler
+ • During discussion how the vectors are generated, we found there were three
+ understandings on how the scrambler is done among different individuals.
+
+ Pad bits Option B FAS Option A
+ Inner FEC encode FAS Pad bits
+ Inner FEC encode
+ Scrambler Inner FEC encode pad<1023:0 Inner FEC encode pad<1023:0 Scrambler Inner FEC encode interleaver Inner FEC encode interleaver FAS
+ FAS
+ Inner FEC encode Scrambler Inner FEC encode bit pair Inner FEC encode bit pair 8:1
+ Inner FEC encode 8:1
+ Inner FEC encode Each flow has its own scrambler, and FAS is not scrambled.
+ Scrambling order
+FAS Pad bits Option C • Option C is wrong because pad is not following the
+ Inner FEC encode same process as normal data (payload). pad<1023:0 Inner FEC encode interleaver • Both option A and B can serve the purpose. Scrambler FAS
+ • Option A was the original idea when PRBS13 was proposed, Inner FEC encode bit pair Scrambler is applied after the bit pair and a match has been confirmed by Nir Levy.
+ 8:1 interleaver, and FAS is not scrambled. • Option B is more intuitive and easier to implement.
+
+ July 2025 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+Updated test vectors
+
+ • Text files can be found at: https://www.ieee802.org/3/dj/public/25 07/he x 3dj xxx 2507.7z
+ • It was generated using option A in slide 4.
+ • The test points are following the same definition as in D2.0.
+ • Depending on how comment 110 is resolved, TP4 and TP5 may be removed.
+
+July 2025 IEEE P802.3dj Task Force 5
+
+ Page 6
+
+Thank you!
+
+July 2025 IEEE P802.3dj Task Force 6

@@ -1,0 +1,245 @@
+Proposed laser specification baseline for 800GBASE LR1
+
+ Page 1
+
+Proposed laser specification
+baseline for 800GBASE LR1
+
+ Kishore Kota – Marvell
+
+ P802.3dj Plenary Meeting, Denver, USA, March 2024
+
+ IEEE P802.3dj Task Force, Mar 2024 1
+
+ Page 2
+
+Supporters
+
+• Ryan Yu Innolight
+
+ IEEE P802.3dj Task Force, Mar 2024 2
+
+ Page 3
+
+Introduction
+
+• kota 3dj 01a 2311 proposed the use of relaxed laser frequency accuracy
+ specifications for 800GBASE LR1
+
+• 800GBASE LR1 can benefit from such a specification methodology by allowing
+ more options for implementors to lower complexity of coherent module designs
+ • For e.g., simple DFB lasers with TEC in non hermetic packaging would be a possible
+ implementation choice
+
+• This presentation explores the interoperability implications of these specifications
+
+ IEEE P802.3dj Task Force, Mar 2024 3
+
+ Page 4
+
+Goals of the proposed laser specifications
+
+• Laser Types
+ • Type 1: Traditional etalon wavelocker based laser design
+ • Able to achieve tight accuracy (for e.g. ±1.8GHz) over life without DSP assist
+ • Type 2: Simpler DFB laser with TEC without wavelocker
+ • Requires use of factory calibration of each laser to ensure relaxed accuracy (for e.g. ±10GHz) over life
+ • Module firmware with DSP assist can achieve tighter relative accuracy (for e.g. ±0.9GHz) at startup and
+ over life of link
+ • Optionally use simpler non hermetic packaging
+• Provide maximum flexibility in choice of lasers for the module designer
+ • Either Type 1 or Type 2 available for module design
+ • Single shared laser for TX/RX allowed for either laser type
+ • Allow use of separate lasers for TX/RX if TX uses Type 1 lasers
+ • For interoperability reasons, the use of separate lasers is excluded when TX uses a Type 2 laser
+• Peer to peer mechanism (i.e. no out of band handshake is required)
+
+ IEEE P802.3dj Task Force, Mar 2024 4
+
+ Page 5
+
+TX and RX Laser Characteristics
+ 1311nm to match nominal frequency of
+ multiple prior clauses (e.g. 200GBASE LR4)
+Description 800GBASE LR1 Unit near the center of the zero dispersion
+ window
+Transmitter Operating Frequency (absolute 228675±10 GHz
+accuracy)
+
+Laser Relative Frequency tracking accuracy
+(max) ±0.9 GHz Laser absolute accuracy over life for either
+ Type 1 or Type 2 lasers
+Laser linewidth (max) 1 MHz
+
+Rate of laser frequency change (max) (100ns 1 THz/s
+averaging)
+
+Side mode suppression ratio (SMSR) (min) 30 dB
+
+Laser RIN Average 145 dBc/Hz
+
+ Max 140 Relative frequency offset accuracy
+ achieved through laser frequency
+ adjustments by modules using Type 2
+ lasers for transmit
+
+ IEEE P802.3dj Task Force, Mar 2024 5
+
+ Page 6
+
+Module Startup Procedure for shared TX/RX
+Type 2 laser
+
+• Module starts up and transmits signal with a laser frequency accurate to ±10GHz based on factory
+ calibration settings
+• Receiver DSP has ability to provide an estimate of the relative LO offset to module firmware
+• Module firmware makes small adjustments to transmit laser frequency in the direction which
+ reduces the relative LO offset. Laser frequency changes cannot be faster than the specified rate.
+• The frequency adjustment stops when the relative LO offset is within a pre determined threshold
+ chosen by the module designer (for e.g. ±0.25GHz)
+• Use a “dead zone” to avoid un necessary laser frequency adjustments
+• Periodic re adjustments if the relative LO offset exceeds the dead zone chosen by the module
+ designer (for e.g. ±0.4GHz) with some margin to the worst case relative offset specification of
+ ±0.9GHz
+• Any laser adjustments need to stay within the limits required to ensure absolute accuracy
+ (±10GHz)
+
+ IEEE P802.3dj Task Force, Mar 2024 6
+
+ Page 7
+
+Laser Interop Requirements for Module
+
+• Case 1: Module uses laser with wavelocker for TX
+ • Module ensures (by design) that the transmit signal is accurate to ±1.8GHz over life.
+ Therefore, no need to adjust transmit laser frequency in response to the link partner
+ • RX needs to handle the case that the remote signal at startup can be ±10GHz from the
+ nominal frequency. However, this will eventually be adjusted by the link partner to within the
+ ±0.9GHz relative to your transmit signal. This will ensure that remote signal will have ±2.7GHz
+ absolute accuracy after startup.
+ • If module chooses to use a dual laser architecture, the RX requirements are set by the
+ particular design choices made by the module designer regarding the LO laser.
+• Case 2: Module uses a DFB laser+TEC without wavelocker for TX
+ • Module uses factory calibration settings to ensure ±10GHz initial accuracy of transmit signal
+ • TX signal is adjusted during link startup to reduce relative offset to ±0.9GHz
+ • RX needs to handle the scenario that the remote signal can initially be ±10GHz from the
+ nominal frequency (i.e. ±20GHz relative offset). Module laser frequency adjustments will
+ ensure relative offset is less than ±0.9GHz after initial startup.
+ • Dual laser architecture is not possible if we want to keep the etalon based designs simple
+
+ IEEE P802.3dj Task Force, Mar 2024 7
+
+ Page 8
+
+Interop Scenarios (1/2) – Type 1 DUT
+
+DUT Type Link Partner DUT TX DUT TX LO Offset at LO Offset at
+ Type Accuracy Accuracy DUT RX DUT RX (After
+ (Initial) (After linkup) (Initial) linkup)
+
+Type 1 laser for Type 1 laser for ±1.8GHz ±1.8GHz ±3.6GHz ±3.6GHz
+TX TX
+ Shared laser or
+Shared laser non shared
+
+ Type 2 laser for ±1.8GHz ±1.8GHz ±11.8GHz ±2.7GHz
+ TX
+ Shared laser
+
+ Type 2 laser for ±1.8GHz ±1.8GHz ±11.8GHz ±11.8GHz
+ TX
+ Separate laser
+
+ IEEE P802.3dj Task Force, Mar 2024 8
+
+ Page 9
+
+Interop Scenarios (2/2) – Type 1 DUT
+
+DUT Type Link Partner DUT TX DUT TX LO Offset at LO Offset at
+ Type Accuracy Accuracy DUT RX DUT RX (After
+ (Initial) (After linkup) (Initial) linkup)
+
+Type 1 laser for Type 1 laser for ±1.8GHz ±1.8GHz ±3.6GHz ±0.9GHz
+TX TX
+ Shared laser or
+Separate RX non shared
+laser with ability Type 2 laser for ±1.8GHz ±1.8GHz ±11.8GHz ±0.9GHz
+to adjust upto TX
+±10GHz Shared laser
+
+ Type 2 laser for ±1.8GHz ±1.8GHz ±11.8GHz ±0.9GHz
+ TX
+ Separate laser
+
+ IEEE P802.3dj Task Force, Mar 2024 9
+
+ Page 10
+
+Interop Scenarios (1/2) – Type 2 DUT
+
+DUT Type Link Partner DUT TX DUT TX LO Offset at LO Offset at
+ Type Accuracy Accuracy DUT RX DUT RX (After
+ (Initial) (After linkup) (Initial) linkup)
+
+Type 2 laser for Type 1 laser for ±10GHz ±2.7GHz ±11.8GHz ±0.9GHz
+TX with ability TX
+to adjust upto Shared laser or
+±10GHz non shared
+
+ Type 2 laser for ±10GHz ±10GHz ±20GHz ±0.9GHz
+ TX
+Shared laser Shared laser
+
+ Type 2 laser for ±10GHz ±10GHz ±20GHz ±0.9GHz
+ TX
+ Separate laser
+
+ Absolute accuracy
+ IEEE P802.3dj Task Force, Mar 2024 10
+
+ Page 11
+
+Interop Scenarios (2/2) – Type 2 DUT
+
+DUT Type Link Partner DUT TX DUT TX LO Offset at LO Offset at
+ Type Accuracy Accuracy DUT RX DUT RX (After
+ (Initial) (After linkup) (Initial) linkup)
+
+Type 2 laser for Type 1 laser for ±10GHz ±10GHz ±11.8GHz ±0.9GHz
+TX TX
+ Shared laser or
+Separate RX non shared
+laser with ability Type 2 laser for ±10GHz ±10GHz ±20GHz ±0.9GHz
+to adjust upto TX
+±10GHz Shared laser
+
+ Type 2 laser for ±10GHz ±10GHz ±20GHz ±0.9GHz
+ TX
+ Separate laser
+
+ Absolute accuracy
+ IEEE P802.3dj Task Force, Mar 2024 11
+
+ Page 12
+
+Conclusions
+
+• There is an opportunity to innovate on the laser specifications for
+ 800GBASE LR1 coherent modules
+
+• For interoperability reasons, we will need to drop support for one of
+ the following module types:
+ • Module designs with Type 2 TX with separate TX/RX lasers or
+ • Module design with Type 1 TX with shared TX/RX lasers
+
+• Next step is offline consensus building around the approach and
+ specifications
+
+ IEEE P802.3dj Task Force, Mar 2024 12
+
+ Page 13
+
+Thank you!
+
+ IEEE P802.3dj Task Force, Mar 2024 13

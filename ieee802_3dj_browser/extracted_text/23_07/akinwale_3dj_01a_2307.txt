@@ -1,0 +1,442 @@
+Update to IEEE P802.3dj 200Gbps/lane AUI C2M channels
+
+ Page 1
+
+1
+
+ Mendez Ruiz channels Cesar
+ Pachon,
+
+ 2023 Arturo
+ JulyP802.3dj Heck, AUIC2M P802.3dj
+ IEEE
+IEEE Howard
+ Lustedto
+ Kent
+ Akinwale, 2023Update 200Gbps/lane Femi Intel July
+
+ Page 2
+
+2
+
+ 2023
+ July
+ P802.3dj
+ IEEE
+
+ Kocsis Hammoodi
+ Sam AliContributors • •
+
+ Page 3
+
+3
+
+ 2023
+ July
+ P802.3dj akinwale 3df elec 01 220921.pdf
+ IEEE
+ presentation
+ the
+ on
+ up
+ FollowObjective •
+
+ Page 4
+
+4
+ concept
+ updated
+ using channels
+ AUI AUI ball)
+ the C2M 2023
+ July v2 aggressors structures ) aggressors 4
+ 3 P802.3dj to included
+ to IEEE provided Silicon Chip to Module model ohms or contributed aggressors aggressor corners 100 2 (Prior 1 aggressors model. and prior of Package from from included ohms 200Gbps/Lane escape impedance 93 of not number include Increased BGA Increased ball supersedes PCB ohms, NOT v3 FEXT: NEXT: BGA 85 •• • Host• Simulationconnector Increased Includes 3 Does This(akinwale 3df elec 01 220921.pdfDescription • • • • • •
+
+ Page 5
+
+5
+
+ ohms)
+ ohms/100
+ 93
+ ohms/TP1a) (85
+to
+ stub
+ 2023 no @53.125GHz, included ohms July(TP0 loss 93 not uVias,
+ is P802.3dj
+ ball IEEE mils), Aggressors 1.6dB/in (20 BGAHost Connector Rx @53.125GHz, NEXT 13in, 4
+ and to loss included. and
+ mils) 0.5inC2M FEXT 200Gbps/lane (10 3 escape 1.6dB/in from Tx OSFP and 2in, Pairs. Swept Tx SMT Length: 4 Loss: Via Loss: footprint and
+ Tx Updated Host Host Module BGA 4Convention
+
+ Page 6
+
+6
+
+ FEXT1
+
+ VIC
+
+ NEXT1
+ 2023
+ July
+ NEXT2 P802.3dj FEXT2
+ IEEE
+ NEXT3
+ FEXT3
+
+ NEXT4
+ TX RX
+Escape
+BGA
+PCB
+
+ Page 7
+
+7
+
+ 31 30
+
+ 32 29 Rx2p Rx1p 33 28 Aggressors Rx2n Rx1n Aggressors
+
+ 34 27 Victim FEXT NEXT
+ 35 26 Rx4p Rx3p
+
+ 36 25 Rx4n Rx3n
+
+ 37 24
+
+ 38 23 Rx6p Rx5p
+
+ 39 22 NEXT4 NEXT3 Rx5n Rx6n
+
+ 40 21
+
+ 41 20 Rx8p
+ 42 NEXT1 19 Rx7p construction NEXT2 Rx8n Rx7n
+ 43 18 2023
+ 44 17 July channel 45 16
+
+ 46 15 the P802.3dj
+ in 47 14 IEEE
+ 48 13
+
+ 49 12 Tx7n Tx8n included 50 11 FEXT1 Tx7p Tx8p
+
+ 51 10 Pairs
+
+ 9 Tx5n FEXT3 8 Tx6n FEXT2 52 53 Tx5p Tx6p
+
+ 7 54MAP
+
+ 6 55 Tx3n Tx4n
+
+ 5 56 Tx3p Tx4pPin
+ 4 57
+
+ 3 58 Tx1n Tx2n
+
+ 2 59 Tx1p Tx2p
+
+ 1 60OSFP
+
+ Page 8
+
+ohms
+ 50
+ 8
+ =
+ Zref
+ Sideakinwale 3df elec 01 220921.pdf Module
+ –from channel ohms
+ 50 Loss
+ =channel updated
+= = ZrefV2 V3 Return
+ Aggressors)
+ (3
+ ohms FEXT
+ 50 = Sum
+ Zref Power 2023 Side
+ July
+ Host
+ – 13in P802.3dj Loss
+ IEEE
+ Return
+ ohms
+ 50
+ =
+ Zref
+
+ ohms Comparison Aggressors) 50
+ = (4
+ Zref NEXT
+ –
+ Sum Loss
+ Power Insertion Channel
+
+ Page 9
+
+9
+ ohms
+ 50
+ =
+ Zref
+ Side ohms
+ 50
+ = Module
+ – Zref
+ Loss
+ Return Aggressors)
+ (4
+ NEXT93ohms ohms Sum
+ 50
+ = Power
+ Zref 2023PCB
+ Side July
+– Host P802.3dj –
+ IEEE Loss
+ ohms
+ 50 Return
+ =
+ Zref
+ Aggressors)
+ (3 ohms
+ 50Performance = FEXT
+ Zref Sum
+ –
+ Loss Power
+ InsertionChannel
+
+ Page 10
+
+10
+
+ ohms
+ 93
+ =
+ PCB
+
+ 2.5 2.3 2.2 2.1 2.0 2.0 1.9 1.9 1.9 1.9 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 1.8 MDFEXT ICN 92 47 mVSummary
+ 2023
+ 0.4 0.4 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 July
+ P802.3dj MDNEXT ICN 92 46 mV
+ IEEE
+
+ 2.5 2.4 2.2 2.1 2.1 2.0 2.0 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.9 1.8 ICN mV
+
+ ERL 13.4 13.8 14.2 14.5 14.8 15.1 15.3 15.6 15.8 16.1 16.2 16.4 16.6 16.8 16.9 17.1 17.2 17.3 17.4 17.5 17.6 17.7 17.8 17.8 17.9 18.0Characteristic
+
+ 7.2 8.0 8.8 9.6 10.4 11.2 12.1 12.9 13.7 14.5 15.3 16.1 16.9 17.7 18.5 19.3 20.1 20.9 21.6 22.4 23.2 24.0 24.8 25.6 26.4 27.1 fitted IL dB at Fnq
+Channel 0p5in 1p0in 1p5in 2p0in 2p5in 3p0in 3p5in 4p0in 4p5in 5p0in 5p5in 6p0in 6p5in 7p0in 7p5in 8p0in 8p5in 9p0in 9p5in 10p0in 10p5in 11p0in 11p5in 12p0in 12p5in 13p0in PCB LengthCOM com ieee8023 93a 400.m config com ieee8023 93a=df 200G PAM4 fr55 C2M TP1a 11 2022.xlsx
+
+ Page 11
+
+11
+ and
+ package connector of
+ OSFP channels inclusive Via, C2M not PCB 2023 AUI
+ July 29dB, trace, P802.3dj to
+ IEEE PCB 7dB
+ Via, from 200Gbps/Lance model BGA
+ ball ranges
+ BGA improved connector include loss TP1a
+ to
+ Removes Updates TP0 HCBSummary Provided Channels Channel
+
+ Page 12
+
+12
+
+ in
+ 13 TP1a
+ – – Length in
+ PCB 0.5 Module
+
+ 2 4
+ 2023 Port Port July
+ P802.3dj
+ IEEE
+
+ ohms
+ 100
+
+ /Convention
+ 1 3 ohms Impedance 93 Port Port
+ Host ohms/ TP0 PCB 85 –Naming BGAFile C2M PCB XXohms 0p5in 20230620 v3
+
+ Page 13
+
+13
+
+ FEXT3ohms)(93 C2M PCB 93ohms 0p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk3 FEXT.s4p
+
+ FEXT2Aggressors
+ 2023 C2M PCB 93ohms 0p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk2 FEXT.s4p
+ July
+ P802.3djFEXT
+ IEEE
+ FEXT1and C2M PCB 93ohms 0p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk1 FEXT.s4pTHRU
+
+ 
+
+ THRUName C2M PCB 93ohms 0p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk1 FEXT.s4pFile
+
+ Page 14
+
+14
+
+ NEXT4 C2M PCB 93ohms 0p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk7 NEXT.s4p
+Ohms)
+(93 NEXT3
+
+ 2023 C2M PCB 93ohms 0p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk6 NEXT.s4p
+ July
+ P802.3dj
+ IEEEAggressors NEXT2 C2M PCB 93ohms 0p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk5 NEXT.s4pNEXT
+
+ 
+
+ NEXT1Name C2M PCB 93ohms 0p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 1p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 1p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 2p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 2p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 3p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 3p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 4p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 4p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 5p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 5p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 6p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 6p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 7p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 7p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 8p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 8p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 9p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 9p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 10p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 10p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 11p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 11p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 12p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 12p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 93ohms 13p0in 20230620 v3 xtalk4 NEXT.s4pFile
+
+ Page 15
+
+15
+
+ FEXT3ohms)(85 C2M PCB 85ohms 0p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk3 FEXT.s4p
+
+ FEXT2Aggressors
+ 2023 C2M PCB 85ohms 0p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk2 FEXT.s4p
+ July
+ P802.3djFEXT
+ IEEE
+ FEXT1and C2M PCB 85ohms 0p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk1 FEXT.s4pTHRU
+
+ 
+
+ THRUName C2M PCB 85ohms 0p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk1 FEXT.s4pFile
+
+ Page 16
+
+16
+
+ NEXT4 C2M PCB 85ohms 0p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk7 NEXT.s4p
+Ohms)
+(85 NEXT3
+
+ 2023 C2M PCB 85ohms 0p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk6 NEXT.s4p
+ July
+ P802.3dj
+ IEEEAggressors NEXT2 C2M PCB 85ohms 0p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk5 NEXT.s4pNEXT
+
+ 
+
+ NEXT1Name C2M PCB 85ohms 0p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 1p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 1p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 2p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 2p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 3p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 3p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 4p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 4p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 5p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 5p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 6p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 6p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 7p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 7p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 8p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 8p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 9p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 9p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 10p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 10p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 11p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 11p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 12p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 12p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 85ohms 13p0in 20230620 v3 xtalk4 NEXT.s4pFile
+
+ Page 17
+
+17
+
+ FEXT3ohms) C2M PCB 100ohms 0p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk3 FEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk3 FEXT.s4p(100
+
+ FEXT2Aggressors
+ 2023 C2M PCB 100ohms 0p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk2 FEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk2 FEXT.s4p
+ July
+ P802.3djFEXT
+ IEEE
+
+ FEXT1and C2M PCB 100ohms 0p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk1 FEXT.s4pTHRU
+
+ 
+
+ THRUName C2M PCB 100ohms 0p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk1 FEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk1 FEXT.s4pFile
+
+ Page 18
+
+18
+
+ NEXT4 C2M PCB 100ohms 0p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk7 NEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk7 NEXT.s4p
+
+ NEXT3
+
+ 2023 C2M PCB 100ohms 0p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk6 NEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk6 NEXT.s4p
+ July
+ P802.3dj
+ IEEEAggressors NEXT2 C2M PCB 100ohms 0p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk5 NEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk5 NEXT.s4pNEXT
+
+ 
+
+ NEXT1NameFile C2M PCB 100ohms 0p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 1p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 1p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 2p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 2p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 3p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 3p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 4p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 4p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 5p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 5p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 6p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 6p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 7p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 7p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 8p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 8p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 9p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 9p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 10p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 10p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 11p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 11p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 12p0in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 12p5in 20230620 v3 xtalk4 NEXT.s4p C2M PCB 100ohms 13p0in 20230620 v3 xtalk4 NEXT.s4p
+
+ Page 19
+
+19 ohms
+ 50
+ =
+ Zref ohms
+ Side 50=
+ Module Zref
+ –
+ Loss Aggressors)
+ (4 Return
+ NEXT
+ Sum85ohms ohms Power
+ 50
+ =
+ Zref 2023PCB
+ Side July
+– Host P802.3dj – ohms
+ IEEE Loss 50
+ =
+ Zref Return
+ Aggressors)
+ (3
+ FEXT ohms
+ Sum 50Performance
+ =
+ Zref Power
+ –
+ Loss
+ InsertionChannel
+
+ Page 20
+
+20 ohms
+ 50
+ =
+ Zref
+ Side ohms
+ 50
+ = Module
+ – Zref
+ Loss
+ Return Aggressors)
+ (4
+ NEXT100ohms ohms Sum
+ 50
+ = Power
+ Zref 2023PCB
+ Side July
+– Host P802.3dj –
+ IEEE Loss
+ ohms
+ 50 Return
+ =
+ Zref
+ Aggressors)
+ (3 ohms
+ 50Performance = FEXT
+ Zref Sum
+ –
+ Loss Power
+ InsertionChannel
+
+ Page 21
+
+21
+
+ 2023
+ July
+ P802.3dj
+ IEEE
+SETTINGS config com ieee8023 93a=df 200G PAM4 fr55 C2M TP1a 11 2022.xlsx mellitz 3dj elec 02 230223COM

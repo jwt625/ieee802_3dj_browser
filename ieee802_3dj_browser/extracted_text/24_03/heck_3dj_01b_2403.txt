@@ -1,0 +1,301 @@
+Server/NIC Chip to Chip Channels & Reference Receiver Analysis
+
+ Page 1
+
+Server/NIC Chip to Chip Channels
+ & Reference Receiver Analysis
+
+ Howard Heck, Intel
+ Femi Akinwale, Intel
+ Kent Lusted, Intel
+
+IEEE P802.3dj March 2024
+
+ Page 2
+
+Contents
+• Objective
+• Server/NIC Channels
+• Reference Rx Analysis
+ ─Options considered
+ ─Results
+• Recommendations
+• Next Steps
+
+IEEE P802.3dj March 2024 2
+
+ Page 3
+
+Objectives
+1. Provide a set of AUI C2C channels to represent common server/NIC
+ configurations.
+ ─PCB trace range: 2 inches to 14 inches with 1 inch step size
+ ─Die die insertion loss range: 9.4 dB to 34.4 dB
+2. Provide 1st cut AUI C2C reference RX recommendations.
+ ─ RXFFE fixed postcursor taps: 4, 8, 12, 16, 20, 24
+ ൗ 4 × 10−9, 8 × 10−9, 1 × 10−8, 1.25 × 10−8 ─𝜂𝜂0: 𝑉𝑉2 𝐺𝐺𝐺𝐺𝐺𝐺
+ ─TXFFE precursor taps: 3, 2, 1
+ ─𝑅𝑅𝑑𝑑: 40Ωto 60Ω
+
+Initial recommendations are based only upon the channels provided in this
+contribution.
+
+IEEE P802.3dj March 2024 3
+
+ Page 4
+
+Channels
+
+IEEE P802.3dj March 2024 July 2019 4
+
+ Page 5
+
+Physical Channel Description (Simulated)
+
+ SOC Tx Retimer Rx
+
+ • Number of Aggressors: 3 FEXT and 4 NEXT
+ • BGA escape model
+ • BGA ball not included, 5 mils stub
+ • Via Drill Depth:
+ • Tx 10 mils, Rx 20 mils
+ • Host PCB impedance
+ • 93 Ω
+ • 1.5dB/in @53.125GHz
+ • Does NOT include package or silicon structures
+IEEE P802.3dj March 2024 5
+
+ Page 6
+
+Channel Response
+
+ Insertion Loss, Differential, 𝒁𝒁𝒓𝒓𝒓𝒓𝒓𝒓 =100 Ω Return Loss (Tx Side), Differential, 𝒁𝒁𝒓𝒓𝒓𝒓𝒓𝒓 =100 Ω Return Loss (Rx Side), Differential, 𝒁𝒁𝒓𝒓𝒓𝒓𝒓𝒓 =100 Ω
+
+ Power Sum FEXT, Differential, 𝒁𝒁𝒓𝒓𝒓𝒓𝒓𝒓 =100 Ω Power Sum NEXT, Differential, 𝒁𝒁𝒓𝒓𝒓𝒓𝒓𝒓 =100 Ω
+
+IEEE P802.3dj March 2024 6
+
+ Page 7
+
+Channel Insertion Loss & PCB Trace Lengths
+
+ Ball Ball Insertion Loss vs PCB Length Die Die Insertion Loss vs PCB Length
+
+Analysis considers 9.4 34.4 dB die die insertion loss range.
+We would like to support at least 10 inch PCB trace length (12 would be better).
+• 10 inch length needs 28dB die die insertion loss (𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼) for the channels in this
+ contribution with Type A packages @ the lengths we considered.
+• 12 inch length requires 31dB
+ IEEE P802.3dj March 2024 7
+
+ Page 8
+
+Analysis
+
+IEEE P802.3dj March 2024 8
+
+ Page 9
+
+Parameters Studied
+• PCB Trace Length: 2 inches to 14 inches in 1 inch steps
+• Package: Class A w/ die model from lim 3dj 01 2401 slide 8
+ 1. Tx = 8mm, Rx = 4mm
+ 2. Tx = 24mm, Rx = 8mm
+ 3. Tx = 30mm, Rx = 12mm
+• RxFFE: fixed taps, MMSE, no MLSD
+ ─6 precursor
+ ─4/8/12/16/20/24 post cursor
+ 40 Ω to 60 Ω• 𝑅𝑅𝑑𝑑:
+• TxFFE: 2 pre cursor, 1 post cursor
+ ─Not swept no COM run resulted in any setting besides [ 0 0 1 0 ].
+
+ Analysis performed with COM 4.3 @ 0.67e 5 DER in host to retimer direction.
+
+IEEE P802.3dj March 2024 9
+
+ Page 10
+
+ RXFFE Postcursor Tap Count Sensitivity
+
+ Parameter Value
+ TxFFE 2 pre/1 post
+ η0 1.25×10 8 V2/GHz
+ Pkg class A
+ DER 0.67×10 5
+ Rd 50 Ω
+
+IEEE P802.3dj March 2024 10
+
+ Page 11
+
+RXFFE Postcursor Tap Count Sensitivity
+
+ Fit Model
+
+ Passing COM
+
+Sixteen postcursor FFE taps support 10 inch PCB route.
+
+ IEEE P802.3dj March 2024 11
+
+ Page 12
+
+Sweep Results: η0
+
+ Parameter Value
+ TxFFE 3 pre/1 post
+ RXFFe Post taps 24
+ Pkg class A
+ DER 0.67e 5
+ 𝑅𝑅𝑑𝑑 50 Ω
+
+IEEE P802.3dj March 2024 12
+
+ Page 13
+
+η0 Impact on Reach
+
+ 𝜂𝜂0 𝜂𝜂0 𝜂𝜂0
+
+ LTxpkg=8mm/LRxpkg=4mm LTxpkg=24mm/LRxpkg=8mm LTxpkg=30mm/LRxpkg=12mm
+
+ 1.25 × 10−8 𝑉𝑉2 ⁄𝐺𝐺𝐺𝐺𝐺𝐺 4 ×• Reducing 𝜂𝜂0 from to
+ 10−9 𝑉𝑉2 ⁄𝐺𝐺𝐺𝐺𝐺𝐺 improves COM by 0.3dB @ max loss
+ corner.
+• Translates to 0.7 inch length increase.
+ • For 24 postcursor FFE taps
+
+ IEEE P802.3dj March 2024 13
+
+ Page 14
+
+Sweep Results: 𝑅𝑅𝑑𝑑
+
+ Parameter Value
+ TxFFE 3 pre/1 post
+ RXFFe Post taps 24
+ Pkg class A
+ DER 0.67e 5
+ 𝜂𝜂0 1.25 × 10−8 𝑉𝑉2 ⁄ 𝐺𝐺𝐺𝐺𝐺𝐺
+• Analysis shown for 24 FFE postcursor taps.
+• Trend: lower 𝑅𝑅𝑑𝑑 gives better COM.
+• Analysis to be repeated with fewer FFE taps.
+
+ IEEE P802.3dj March 2024 July 2019 14
+
+ Page 15
+
+Preliminary Conclusions
+• RxFFE with 16 fixed postcursor taps can support 10+ inch PCB route:
+ ─Class A package: 30mm max host length, 12mm max retimer length
+ ⁄𝐺𝐺𝐺𝐺𝐺𝐺 ─𝜂𝜂0 = 1.25 × 10−8 𝑉𝑉2
+ ─no need for floating taps or MLSD for AUI C2C
+ ─for the server/NIC based channels that we are contributing
+• Reducing 𝜂𝜂0 provides modest increase in PCB routing length.
+ ─ 0.7in increase w/ 24 RXFFE postcursor taps @ max loss corner for 3 fold reduction
+ in 𝜂𝜂0.
+ ⁄ ─Not recommending to reduce from 1.25 × 10−8 𝑉𝑉2 𝐺𝐺𝐺𝐺𝐺𝐺.
+• Reducing 𝑅𝑅𝑑𝑑provides benefit but may not be needed.
+ ─Expect that to depend on the of RXFFE taps that we choose.
+• TxFFE is unused across all channels studied (post training).
+ ─for any of the RxFFE and 𝜂𝜂0cases analyzed
+• Worst case Tx/Rx package condition
+ ─tends to favor 30 mm length @ Tx (Host) and 4 mm @ Rx (retimer)
+
+IEEE P802.3dj March 2024 15
+
+ Page 16
+
+Next Steps
+Further analysis:
+• Re examine 𝜂𝜂0 & 𝑅𝑅𝑑𝑑sensitivity with varying of RXFFE postcursor
+ taps.
+ ─Propose to consider 12, 16, & 20 taps.
+• Vary package trace lengths independently.
+ ─Verify worst case & develop a more comprehensive statistical model.
+• Include PCB 𝑍𝑍0 variation.
+• Include prior channel contributions.
+ ─mellitz 3dj 03 elec 230504.zip
+ ─mellitz 3dj 04 2303.zip
+ ─mellitz 3df 02 2207.zip
+• Cover retimer to host direction.
+
+IEEE P802.3dj March 2024 16
+
+ Page 17
+
+Additional Info
+
+IEEE P802.3dj March 2024 17
+
+ Page 18
+
+COM Template
+
+IEEE P802.3dj March 2024 18
+
+ Page 19
+
+Channel Naming Convention
+
+Channel 1 Channel 2 Channel 3 Channel 4 Channel 5 Channel 6 Channel 7 Channel 8
+
+Tx 2in Rx thru1.s4p Tx 3in Rx thru1.s4p Tx 4in Rx thru1.s4p Tx 5in Rx thru1.s4p Tx 6in Rx thru1.s4p Tx 7in Rx thru1.s4p Tx 8in Rx thru1.s4p Tx 9in Rx thru1.s4p
+
+Tx 2in Rx xtalk1 Fext.s4p Tx 3in Rx xtalk1 Fext.s4p Tx 4in Rx xtalk1 Fext.s4p Tx 5in Rx xtalk1 Fext.s4p Tx 6in Rx xtalk1 Fext.s4p Tx 7in Rx xtalk1 Fext.s4p Tx 8in Rx xtalk1 Fext.s4p Tx 9in Rx xtalk1 Fext.s4p
+
+Tx 2in Rx xtalk2 Fext.s4p Tx 3in Rx xtalk2 Fext.s4p Tx 4in Rx xtalk2 Fext.s4p Tx 5in Rx xtalk2 Fext.s4p Tx 6in Rx xtalk2 Fext.s4p Tx 7in Rx xtalk2 Fext.s4p Tx 8in Rx xtalk2 Fext.s4p Tx 9in Rx xtalk2 Fext.s4p
+
+Tx 2in Rx xtalk3 Fext.s4p Tx 3in Rx xtalk3 Fext.s4p Tx 4in Rx xtalk3 Fext.s4p Tx 5in Rx xtalk3 Fext.s4p Tx 6in Rx xtalk3 Fext.s4p Tx 7in Rx xtalk3 Fext.s4p Tx 8in Rx xtalk3 Fext.s4p Tx 9in Rx xtalk3 Fext.s4p
+
+Tx 2in Rx xtalk4 Next.s4p Tx 3in Rx xtalk4 Next.s4p Tx 4in Rx xtalk4 Next.s4p Tx 5in Rx xtalk4 Next.s4p Tx 6in Rx xtalk4 Next.s4p Tx 7in Rx xtalk4 Next.s4p Tx 8in Rx xtalk4 Next.s4p Tx 9in Rx xtalk4 Next.s4p
+
+Tx 2in Rx xtalk5 Next.s4p Tx 3in Rx xtalk5 Next.s4p Tx 4in Rx xtalk5 Next.s4p Tx 5in Rx xtalk5 Next.s4p Tx 6in Rx xtalk5 Next.s4p Tx 7in Rx xtalk5 Next.s4p Tx 8in Rx xtalk5 Next.s4p Tx 9in Rx xtalk5 Next.s4p
+
+Tx 2in Rx xtalk6 Next.s4p Tx 3in Rx xtalk6 Next.s4p Tx 4in Rx xtalk6 Next.s4p Tx 5in Rx xtalk6 Next.s4p Tx 6in Rx xtalk6 Next.s4p Tx 7in Rx xtalk6 Next.s4p Tx 8in Rx xtalk6 Next.s4p Tx 9in Rx xtalk6 Next.s4p
+
+Tx 2in Rx xtalk7 Next.s4p Tx 3in Rx xtalk7 Next.s4p Tx 4in Rx xtalk7 Next.s4p Tx 5in Rx xtalk7 Next.s4p Tx 6in Rx xtalk7 Next.s4p Tx 7in Rx xtalk7 Next.s4p Tx 8in Rx xtalk7 Next.s4p Tx 9in Rx xtalk7 Next.s4p
+
+ IEEE P802.3dj 19
+
+ Page 20
+
+Channel Naming Convention
+
+ Channel 9 Channel 10 Channel 11 Channel 12 Channel 13
+
+ Tx 10in Rx thru1.s4p Tx 11in Rx thru1.s4p Tx 12in Rx thru1.s4p Tx 13in Rx thru1.s4p Tx 14in Rx thru1.s4p
+
+ Tx 10in Rx xtalk1 Fext.s4p Tx 11in Rx xtalk1 Fext.s4p Tx 12in Rx xtalk1 Fext.s4p Tx 13in Rx xtalk1 Fext.s4p Tx 14in Rx xtalk1 Fext.s4p
+
+ Tx 10in Rx xtalk2 Fext.s4p Tx 11in Rx xtalk2 Fext.s4p Tx 12in Rx xtalk2 Fext.s4p Tx 13in Rx xtalk2 Fext.s4p Tx 14in Rx xtalk2 Fext.s4p
+
+ Tx 10in Rx xtalk3 Fext.s4p Tx 11in Rx xtalk3 Fext.s4p Tx 12in Rx xtalk3 Fext.s4p Tx 13in Rx xtalk3 Fext.s4p Tx 14in Rx xtalk3 Fext.s4p
+
+ Tx 10in Rx xtalk4 Next.s4p Tx 11in Rx xtalk4 Next.s4p Tx 12in Rx xtalk4 Next.s4p Tx 13in Rx xtalk4 Next.s4p Tx 14in Rx xtalk4 Next.s4p
+
+ Tx 10in Rx xtalk5 Next.s4p Tx 11in Rx xtalk5 Next.s4p Tx 12in Rx xtalk5 Next.s4p Tx 13in Rx xtalk5 Next.s4p Tx 14in Rx xtalk5 Next.s4p
+
+ Tx 10in Rx xtalk6 Next.s4p Tx 11in Rx xtalk6 Next.s4p Tx 12in Rx xtalk6 Next.s4p Tx 13in Rx xtalk6 Next.s4p Tx 14in Rx xtalk6 Next.s4p
+
+ Tx 10in Rx xtalk7 Next.s4p Tx 11in Rx xtalk7 Next.s4p Tx 12in Rx xtalk7 Next.s4p Tx 13in Rx xtalk7 Next.s4p Tx 14in Rx xtalk7 Next.s4p
+
+ IEEE P802.3dj 20
+
+ Page 21
+
+Response Surface Model Fit for RXFFE Postcursor Tap Sweep
+
+IEEE P802.3dj March 2024 21
+
+ Page 22
+
+Response Surface Model Fit for Eta0 Sweep
+
+IEEE P802.3dj March 2024 22
+
+ Page 23
+
+Response Surface Model Fit for Rd Sweep
+
+IEEE P802.3dj March 2024 July 2019 23

@@ -1,0 +1,286 @@
+212.5 Gbps PAM4 Link Simulations and Analyses for CR and KR Channels: Using COM 4.50 Beta3 MMSE
+
+ Page 1
+
+212.5 Gbps PAM4 Link Simulations
+ and Analyses for CR and KR Channels:
+ Using COM 4.50 Beta3 MMSE
+
+ Mike Peng Li, Hsinho Wu, Masashi Shimanouchi, Itamar Levin, Ariel Cohen
+ Intel
+
+ May 2024
+
+P802.3dj May 2024 1
+
+ Page 2
+
+212.5 CR/KR (end to end) COM Investigation with MMSE 
+ based Equalization Determination/Optimization
+
+• Background / Goals
+ – MMSE based equalization optimization scheme was proposed[1], adopted, and
+ “prototyped” in COM v4.30 and updated in COM v4.5B3
+ – Using updated reference transmitter/receiver configurations and 802.3dj CR /KR
+ channels (end to end), we performed COM analysis with updated EQ
+ determination/optimization method
+ • The COM configurations were updated from the modified COM Config Set 2[2]
+ – Goals are:
+ • Identify 802.3dj CR /KR (end to end) solution space with new MMSE method for RX
+ FFE/EQ determination with COM v4.4 B3
+ • Use the simulation results to support the proposed comments against 802.3dj D1.0 spec
+ accordingly/appropriately
+
+ P802.3dj May 2024 2
+
+ Page 3
+
+Test Channels
+
+ Channel
+ Ch id Channel Source
+ Type
+
+ 1 CR https://www.ieee802.org/3/dj/public/tools/CR/lim 3dj 04 230629.zip
+
+ 2 CR https://www.ieee802.org/3/dj/public/tools/CR/lim 3dj 03 230629.zip
+
+ 3 7 CR https://www.ieee802.org/3/dj/public/tools/CR/kocsis 3dj 02 2305.zip
+
+ 8 34 KR https://www.ieee802.org/3/dj/public/tools/KR/mellitz 3dj 02 elec 230504.zip
+
+ 35 40 CR https://www.ieee802.org/3/dj/public/tools/CR/shanbhag 3dj 01 2305.zip
+
+ 41 44 KR https://www.ieee802.org/3/dj/public/tools/KR/shanbhag 3dj 02 2305.zip
+
+ 45 80 KR https://www.ieee802.org/3/dj/public/tools/KR/weaver 3dj 02 2305.zip
+
+ 81 88 KR https://www.ieee802.org/3/dj/public/tools/KR/weaver 3dj elec 01 230622.zip
+
+ P802.3dj May 2024 3
+
+ Page 4
+
+COM Reference TX/RX Configuration Highlights
+
+• TX
+ – Package: Class A reference package with TLine length 33+1.8mm
+ – TX FFE: 2 pre taps and 1 post tap
+• RX
+ – Package: Class A reference package with TLine length 31+1.8mm
+ – CTLE
+ • [fp1, fp2, fz, f HP PZ] = fb / [1.8973, 2.6562, 4.223, 80] Hz
+ • g DC = [ 15:1:0]
+ • g DC HP = [ 5:1:0]
+ – FFE:
+ • 31 fixed taps (6 pre taps and 24 post taps)
+ • 20 floating taps (4 groups of 5 consecutive taps) up to 60 UI
+ • Coefficient Range: Main tap fixed to 1, abs(Max) = 0.7 for fixed taps, abs(Max) = 0.05 for floating taps
+ – MLSE:
+ • 1 tap with max coefficient b max = 0.85
+ – EQ tuning methods
+ • FFE OPT METHOD = MMSE
+ – CDR Phase (ts anchor)
+ • ts anchor=1 with range [ 16, 16]
+ • TS SRCH METHOD=middle Changes, from Modified COM Config Set 2 as in [2], were marked in red.
+ Used COM v4.50B3 for this study.
+
+ P802.3dj May 2024 4
+
+ Page 5
+
+COM Configuration (Set 3 with no floating tap shown)
+
+Table 93A 1 parameters I/O control Table 93A–3 parameters
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units
+ f b 106.25 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [0.0005 0.00089 0.0002]
+ f min 0.05 GHz CSV REPORT 1 logical package tl tau 0.006141 ns/mm
+ .\results\100GEL KR {da
+ Delta f 0.01 GHz RESULT DIR package Z c [87.5 87.5 ; 92.5 92.5 ] Ohm
+ te}\
+ C d [0.4e 4 0.9e 4 1.1e 4 ; 0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical
+ L s [ .13 .15 .14; .13 .15 .14 ] nH [TX RX] Port Order [1 3 2 4] Table 92–12 parameters
+ C b [0.3e 4, 0.3e 4] nF [TX RX] RUNTAG KR eval Parameter Setting
+ z p select [ 2 ] [test cases to run] COM CONTRIBUTION 0 logical board tl gamma0 a1 a2 [0 3.8206e 04 9.5909e 05]
+ z p (TX) [12 33; 1.8 1.8] mm [test cases] Operational board tl tau 5.790E 03 ns/mm
+ z p (NEXT) [12 31; 1.8 1.8] mm [test cases] COM Pass threshold 3 dB board Z c 100 Ohm
+ z p (FEXT) [12 33; 1.8 1.8] mm [test cases] ERL Pass threshold 8 dB z bp (TX) 110.3 mm
+ z p (RX) [12 31; 1.8 1.8] mm [test cases] DER 0 0.0001 z bp (NEXT) 110.3 mm
+ C p [0.4e 4 0.4e 4] nF [TX RX] T r 0.004 ns z bp (FEXT) 110.3 mm
+ R 0 50 Ohm FORCE TR 1 logical z bp (RX) 110.3 mm
+ R d [46.25 46.25] Ohm [TX RX] Local Search 2 C 0 [0.29e 4] nF
+ A v 0.413 V BREAD CRUMBS 1 logical C 1 [0.19e 4] nF
+ A fe 0.413 V SAVE CONFIG2MAT 1 logical Include PCB 0 logical
+ A ne 0.608 V PLOT CM 0 Floating Tap Control
+ AC CM RMS 0 V [test cases] TDR and ERL options N bg 4 0 1 2 or 3 groups
+ L 4 TDR 1 logical N bf 5 taps per group
+ M 32 ERL 1 logical N f 60 UI span for floating taps
+ filter and Eq ERL ONLY 0 logical bmaxg 0.05 max DFE value for floating taps
+ f r 0.5 fb TR TDR 0.01 ns B float RSS MAX 0.02 rss tail tap limit
+ c(0) 0.54 min N 3500 N tail start 25 (UI) start of tail taps limit
+ c( 1) [ 0.4:0.02:0] [min:step:max] beta x 0 ICN & FOM ILD parameters
+ c( 2) [0:0.02:0.16] [min:step:max] rho x 0.618 f v 0.556 Fb
+ c( 3) 0 [min:step:max] fixture delay time [ 0 0 ] [ port1 port2 ] f f 0.556 Fb
+ c( 4) 0 [min:step:max] TDR W TXPKG 0 f n 0.556 Fb
+ c( 5) 0 [min:step:max] N bx 21 UI f 2 80.000 GHz
+ c( 6) 0 [min:step:max] Tukey Window 1 logical A ft 0.600 V
+ c(1) [ 0.2:0.02:0] [min:step:max] Noise, jitter A nt 0.600 V
+ N b 1 UI sigma RJ 0.01 UI
+ b max(1) 0.85 A DD 0.02 UI Receiver testing
+ b max(2..N b) [0.3 0.2 ones(1,22)] eta 0 5.00E 09 V^2/GHz RX CALIBRATION 0 logical
+ b min(1) 0.3 SNR TX 33 dB Sigma BBN step 5.00E 03 V
+ b min(2..N b) [ 0.3 0.2 ones(1,22)] R LM 0.95
+ g DC [ 15:1:0] dB [min:step:max]
+ f z 25.16 GHz
+ f p1 40.00 GHz
+ f p2 56.00 GHz
+ g DC HP [ 5:1:0] [min:step:max]
+ f HP PZ 1.328125 GHz
+ MLSE 1
+ ffe pre tap len 6
+ ffe post tap len 24
+ ffe tap step size 0
+ ffe main cursor min 0.7
+ ffe pre tap1 max 0.7
+ ffe post tap1 max 0.7 Notes:
+ ffe tapn max 0.7 • Parameter changes from Modified COM Config Set 2 as in [2]
+ ffe backoff 0 are marked in yellow
+ sample adjustment [ 16, 16] • COM v4.50B3 was used in this study ts anchor 1
+ RXFFE FLOAT CTL Taps
+ FFE OPT METHOD MMSE 'MMSE', 'FV LMS'
+ TS SRCH METHOD middle
+ num ui RXFF noise 2048
+P802.3dj May 2024 5
+
+ Page 6
+
+IEEE 802.3dj CR/KR Test Channels IL and COM
+ FFE OPT METHOD = MMSE, ts anchor = 1 w/ range [ 16, 16]
+ Die to Die IL and COM 40dB IL Target vs 3dB COM
+
+ 40dB
+ CR(end to 
+ end)/KR IL
+ limit
+
+ CR channels KR channels at high temp (80C/70C)
+ • With 802.3dj’s 40dB channel IL limit target
+• Among 88 channels, 87 passed 3dB COM – 77 channels met 40dB IL target
+ – Pass rate: 98.86% – 77 channels met both 40dB IL and 3dB COM
+ – Better than the pass rate as Modified COM Config Set 2 in [2] – Pass rate: 100%
+ – Better than the pass rate as Modified COM Config Set 2 in [2]
+
+ P802.3dj May 2024 6
+
+ Page 7
+
+TX FFE/FIR Usage and Observations
+
+ TX FFE/FIR
+
+ • TX FFE taps usage
+ – Pre tap 2: 1 cases, mean = 0.10
+ – Pre tap 1: 79 cases, mean = 0.1030
+ – Main tap: 88 cases, mean = 0.9064
+ – Post tap 1: 0 cases, mean = 0
+
+ • Observations
+ – Much reduced TX FFE usage than
+ previous COM revisions
+ – Possible to further reduce TX FFE/FIR
+ length
+ • 2 Pre taps + Main tap, or
+ • 1 Pre tap + Main tap
+
+ CR channels
+
+P802.3dj May 2024 7
+
+ Page 8
+
+RX EQ Usage and Observations
+ CTLE RX FFE RX DFE
+
+• RX CTLE usage • RX DFE usage
+ – CR channels tend to have higher CTLE usage – Maxed out at 0.85 (per COM configuration) for
+• Observations most cases
+ – Extend CTLE gain range?
+
+ • RX FFE usage
+ – KR channels tend to have higher RX FFE usage
+
+ CR channels
+
+ P802.3dj May 2024 8
+
+ Page 9
+
+CDR Phase Range Observations
+
+ CDR phase (itick)
+
+ • CDR phase range
+ – Min = 16
+ – Max = 9
+
+ • Observations
+ – Recommend setting sample adjustment
+ to [ 16:16]
+
+ CR channels
+
+P802.3dj May 2024 9
+
+ Page 10
+
+COM Run Time
+
+ COM Run Time Comparison
+ • Slow COM run time with MMSE method
+ – Take 3 days to run 88 COM analysis with MMSE
+ method
+ – Avg: 48 min per run, max = 85 min.
+ • Used TS SRCH METHOD = middle for this
+ study
+ – TS SRCH METHOD = full sweep is
+ suggested/recommended for optimal results but it
+ takes too much time for COM analysis
+ • Saw 4 hours for each single case (per
+ package/channel combination)
+
+ CR channels
+
+P802.3dj May 2024 10
+
+ Page 11
+
+Summary
+
+• COM with MMSE EQ optimization method analysis indicated that:
+ – Ref TX and RX/MMSE EQ can support most (87) of the 802.3dj CR /KR
+ channels (end to end) with Class A reference package
+• Results obtained from those simulation results will be used to support
+ the proposed comments against 802.3dj 1.0 spec
+ accordingly/appropriately
+• Further potential improvements
+ – Increase CTLE gain range for better perf
+ – Reduce the long run time, yet keep the same accuracy
+
+ P802.3dj May 2024 11
+
+ Page 12
+
+References
+
+[1] https://www.ieee802.org/3/dj/public/24 01/healey 3dj 01 2401.pdf
+
+[2] https://www.ieee802.org/3/dj/public/23 07/lim 3dj 03a 2307.pdf
+
+ P802.3dj May 2024 12
+
+ Page 13
+
+Thank You!
+
+ 13
+P802.3dj May 2024 13

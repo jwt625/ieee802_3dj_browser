@@ -1,0 +1,251 @@
+Cable Assembly TP1 TP4 Insertion Loss
+
+ Page 1
+
+Cable Assembly
+TP1 TP4 Insertion
+Loss
+(Comment 358)
+
+Nathan Tracy, Howard Heck, Justin Pickel,
+Tao He, Austin Stegall, Megha Shanbhag
+
+Week of Sept 15, 2025
+
+TE Connectivity
+
+EVERY CONNECTION COUNTS
+
+ Page 2
+
+Supporters
+
+Bill Simms, Nvidia Jeff Maki, HPE/Juniper
+Scott Sommers, Molex John Calvin, Keysight
+Vivek Shah, Molex Rich Melitz, Samtec
+Jim Weaver, Arista Tom Palkert, Samtec
+Jason Chan, Arista Ali Ghiasi, Ghiasi Quantum
+Rohan Phadke, Arista Steve Sekel, Wilder Technologies
+Fadi Daou, Multilane
+
+ 2 IEEE P802.3dj Task Force, September 2025
+
+ Page 3
+
+Agenda
+
+• Introduction
+• Cable Assembly Insertion Loss Data
+• Insertion Loss Budgets & Host Impact
+• Proposed Changes
+
+ 3 IEEE P802.3dj Task Force, September 2025
+
+ Page 4
+
+Introduction
+
+Comment 358
+Cable assembly TP1 TP4 insertion loss specifications prove challenging to meet when accounting
+for all sources of variation, specifically for the CA A and CA B cable assembly classes. A more
+manufacturable specification needs an additional 1 dB insertion loss to be allocated to the cable
+assembly for CA A and CA B.
+
+Suggested Remedy
+• Reduce the insertion loss allocation for all three host classes (HL/HN/HH) by 0.5 dB (Table
+ 179A 1).
+• Increase the TP1 TP4 cable assembly insertion loss (Table 179 14) for CA A from 19 dB to 20
+ dB, and for CA B from 24 dB to 25 dB.
+• Change the partial host PCB trace lengths in Table 179 19 to provide the host loss reduction
+
+ • (see slides 10 11 for full implementation details)
+
+ 4 IEEE P802.3dj Task Force, September 2025
+
+ Page 5
+
+Cable Assembly & Partial Host Loss
+Current Draft 2.1
+
+• 3 host classes. HL = 3 dB, HN = 8 dB, HH = 13 dB (maximum)
+
+ • These are partial host losses. The full host loss includes an additional 5.95 dB that includes the reference
+ packages and additional host PCB trace.
+
+ • Full host loss: HL/HN/HH = 8.95/13.95/18.95 dB (maximum)
+
+• 4 Cable Assy classes: CA A = 19 dB, CA B = 24 dB, CA C = 29 dB, CA D = 34 dB (maximum)
+
+• The 40 dB total budget (die to die) constrains the allowed combinations of hosts and cable
+ assemblies.
+
+5 IEEE P802.3dj Task Force, September 2025
+
+ Page 6
+
+Current TP0d TP5d Loss Budgets
+ Draft 2.1
+
+CA A
+
+CA B
+
+CA C
+CA D
+ Limiting case
+
+ 6 IEEE P802.3dj Task Force, September 2025
+
+ Page 7
+
+1.0m 26AWG & 1.0m 25AWG DAC, SDD21 @ 53.12GHz
+
+ Assembly yield (24dB limit) 0% Initial Pre Production
+ Builds
+ Lane yield (24dB limit) 56%
+
+ • Multiple Paddle Card Design Updates
+ • Connector/Fixture Improvements
+ • Increasing Process Automation
+ Assembly yield (24dB limit) 3%
+
+ Lane yield (24dB limit) 64%
+
+ • Multiple Twinax Improvements
+ Assembly Yield (24dB limit) 15%
+
+ Current Product that Lane Yield (24dB limit) 90%
+ meets robustness
+ standards in Industry Assembly yield (25dB limit) 62%
+
+ Lane yield (25dB limit) 97%
+
+ • Process Improvements
+ Assembly Yield (24dB limit) 82%
+ Introduces critical process
+ changes that degrade Lane Yield (24dB limit) 98%
+ robustness & product
+ quality Assembly yield (25dB limit) 87%
+ Unacceptable Product
+ Lane yield (25dB limit) 99%
+
+ At the time CA x budgets were set, there was insufficient cable assembly build experience
+ 7 IEEE P802.3dj Task Force, September 2025
+
+ Page 8
+
+Proposed Loss Budget Reallocation
+
+• Needs: Reduce combined host loss by 1 dB.
+
+ Cable Assembly Host Combination Proposal• Analysis
+ CA A HN+HN Reduce HN by 0.5 dB
+ HN+HH Reduce HH by 0.5 dB
+ CA B
+ HL+HH Reduce HL by 0.5 dB
+
+• Proposed partial host & CA insertion loss:
+ ▪HL = 2.5 dB, HN = 7.5 dB, HH = 12.5 dB
+ ▪CA A = 20 dB, CA B = 25 dB, CA C = 29 dB, CA D = 34 dB
+• Host physical design impact: Assume all reduction from host PCB (no change to pkg).
+
+ ▪0.5 dB IL reduction 10 mm trace length reduction on each host
+
+ ▪Depends on dielectric material, surface roughness and stackup/trace geometry
+
+8 IEEE P802.3dj Task Force, September 2025
+
+ Page 9
+
+TP0d TP5d Loss Budgets with Proposed Changes
+
+CA A
+
+ CA B
+
+ CA C
+CA D
+ Limiting case
+
+ 9 IEEE P802.3dj Task Force, September 2025
+
+ Page 10
+
+Proposed Changes
+
+179.11 179A.4
+
+ 20
+ 25
+
+ 8.45 12.25
+ 13.45 17.25
+ 18.45 22.25
+179.11.7.1 179A.5
+
+ 20 22.25 17.25
+ 2 61 51 25 22.25 12.25
+ 25 17.25 17.25
+ 17.25 17.25
+ 12.25 12.25
+
+ 10 IEEE P802.3dj Task Force, September 2025
+
+ Page 11
+
+Proposed Changes
+
+179A.5 25
+
+ 17.25 17.25
+ 13.45 13.45
+
+ 13.45 13.45
+
+ Channel Max (TP0d TP5d) Ildd = 40 dB @ 53.125 GHz = (25+17.25+17.25) (2 9.75)
+ Channel Max (TP0d TP5d) Ildd = 40 dB @ 53.125 GHz = (2 13.45)+13.1
+
+ 11 IEEE P802.3dj Task Force, September 2025
+
+ Page 12
+
+Summary
+
+Proposal to make the cable assembly insertion loss specifications more robust and manufacturable:
+
+ • add 1 dB to the TP1 TP4 insertion loss specifications for the CA A and CA B cable assembly
+ classes.
+
+ • remove 0.5 dB from the host loss specifications for the HL/HN/HH host classes
+
+ ▪with commensurate reductions in partial host insertion loss & PCB trace lengths
+
+12 IEEE P802.3dj Task Force, September 2025
+
+ Page 13
+
+Appendices
+
+13 IEEE P802.3dj Task Force, September 2025
+
+ Page 14
+
+Die Die Insertion Loss Budget Remains within 40 dB
+
+ No change to Total ILdd
+
+ Total Ildd decreases by 1 dB
+
+14 IEEE P802.3dj Task Force, September 2025
+
+ Page 15
+
+Detailed Loss Budgets (TP1 TP4)
+
+• Proposed values with blue/green text are increased/decreased from current values.
+ ▪CA A, CA B increase by 1 dB
+ ▪TX/RX partial PCB for HL/HN/HH decrease by 0.5 dB (each)
+
+• Limiting cases (40 dB total insertion loss) are highlighted in bold purple.
+
+15 IEEE P802.3dj Task Force, September 2025

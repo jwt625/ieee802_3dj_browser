@@ -1,0 +1,199 @@
+800G (4x200GG PAM4) Module Test Data with FECi and FECo
+
+ Page 1
+
+800G (4x200G PAM4) Module Test Data
+ with FECi and FECo
+
+ Rang Chen Yu and Michael He, InnoLight
+
+ July 11, 2024
+
+ IEEE 802.3dj 2024 July Plenary 1
+
+ Page 2
+
+Supporters
+
+• Ali Ghiasi, Ghiasi Quantum LLC
+• Shuang Yin, Google
+• Frank Chang, Source Photonics
+
+ Yu 3dj FEC 02 240711 2
+
+ Page 3
+
+Overview
+
+• Goal of this presentation is to show the FECi performance data
+ measured on the actual 4x200G PAM4 Optical Modules for field
+ deployment and the benefit of FECi providing additional Link
+ budget margin required by the Network operators for their
+ operational efficiency @ scale.
+
+ Yu 3dj FEC 02 240711 3
+
+ Page 4
+
+Agenda:
+
+• Mission mode Traffic Data for 800G (4x200G PAM4) Module
+ • Pre KP4 FEC BER with FECi Vs FECo
+
+• Mission mode KP4 FEC bin statistics:
+ • Performance measured over Temperature Ramp conditions over Long run
+
+• Mission mode Stability Test
+ • Pre FEC BER and FEC bin variation with FECi over multiple restarts of the Module
+
+• Summary
+
+ Yu 3dj FEC 02 240711 4
+
+ Page 5
+
+Mission Mode measurement Set Up
+
+ 800G Optical Module:
+ • 4x200G PAM4 Optics
+ • DSP retimer can turn on FECi, or turn off FECi for FECo test
+ Traffic Source
+
+ 1x400G Traffic LTX
+ LTX
+
+ 800G Module
+ VOA
+ 2x400G Traffic
+ Traffic Source
+
+ LRX
+ 1x400G Traffic
+
+ Yu 3dj FEC 02 240711 5
+
+ Page 6
+
+Mission Mode: FECi vs. FECo BER vs. Rx OMA
+
+ Pre KP FEC BER in Mission Mode: FECi Vs FECo
+
+ 1.00E 02
+ FECi Vs FECo: Additional 1.5dB RX OMA sensitivity margin for the theoretical KP
+ FEC BER threshold of <2e 4
+ 1.00E 03
+ KP FEC BER threshold :<2e 4
+
+ 1.00E 04
+
+ 1.00E 05
+
+ BER 1.00E 06
+ FEC
+ 1.00E 07
+
+ 1.5dB extra RX Pre KP4 1.00E 08 sensitivity margin
+ with FECi
+
+ 1.00E 09
+
+ 1.00E 10
+
+ 1.00E 11
+
+ 1.00E 12
+ 8 7 6 5 4 3 2 1 0 1 2 3
+ Rx Power (dBm)
+
+ Yu 3dj FEC 02 240711 6
+
+ Page 7
+
+Mission Mode: FECi vs. FECo BER vs. Rx OMA
+
+ Pre KP4 FEC BER in Mission Mode: FECi Vs FECo
+
+ 1.00E 02
+ FECi Vs FECo: Additional 1.7dBm RX OMA sensitivity margin for the operating KP
+ BER threshold of <1e 5
+ 1.00E 03
+
+ 1.00E 04 • Operating KP FEC BER
+ threshold is more realistic Target Operating BER threshold :<1e 5
+ 1.00E 05 target
+
+ • FECi provides the margin
+ BER 1.00E 06 needed to produce the
+ FEC modules @ scale for the
+ 1.00E 07 data center operators
+ Pre KP4 1.00E 08
+
+ 1.7dB extra RX
+ sensitivity margin 1.00E 09
+ with FECi
+
+ 1.00E 10
+
+ 1.00E 11
+
+ 1.00E 12
+ 8 7 6 5 4 3 2 1 0 1 2 3
+ Rx Power (dBm)
+
+ Yu 3dj FEC 02 240711 7
+
+ Page 8
+
+KP4 FEC Bin statistics in Mission Mode over Temperature Ramp with FECi
+
+ • FEC Bin statistics in Mission mode – Over 24
+ hours of run over Temperature Ramp FEC bin up to 4
+ condition : 20C to 60C with FECi
+
+ FEC bins • Maximum bin: 4/5 both from Cold to Hot and
+ Hot to Cold Temperature
+
+ • Significant margin with respect to IEEE FEC
+ bins,
+
+ FEC bin up to 5
+
+ FEC bins
+ Yu 3dj FEC 02 240711 8
+
+ Page 9
+
+Mission Mode Stability Test Over Multiple module restarts
+
+• 500 re starts testing on DR4 module
+• No Pre FEC BER variation / No FEC tail jump issue observed
+
+ Yu 3dj FEC 02 240711 9
+
+ Page 10
+
+Summary
+
+• 800G (4x200G PAM4) transceiver module, used for the data collection for FECi Vs FECo, is
+ one of the actual module – for deployment in the hyperscale data centers.
+
+• FECi mode shows significant Link budget improvement vs. FECo
+ • 1.5 to 1.7 dB Rx OMA sensitivity improvement at same operating conditions
+ • Lower BER floor 2 decades
+
+• FECi mode shows the real stable KP4 FEC bin statistics ( <5) over 24 hours of run across
+ Temperature ramp conditions ( Cold to Hot & Hot to Cold) with no signature of FEC tails.
+
+• Additional Optical Link margin provided by FECi is needed by the network operators for their
+ AI infrastructure for the operational efficiency @ scale.
+
+• As adopted by IEEE FR4/LR4 requires FECi support for extra link budget
+
+ Yu 3dj FEC 02 240711 10
+
+ Page 11
+
+Thank You!
+Rangchen.yu@innolight.com
+
+ 11

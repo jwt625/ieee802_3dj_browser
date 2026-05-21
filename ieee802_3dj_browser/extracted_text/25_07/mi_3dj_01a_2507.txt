@@ -1,0 +1,144 @@
+ILT for Coherent PMDs
+
+ Page 1
+
+ILT for Coherent PMDs
+ Related Comment: 397
+
+ Guangcan Mi, Xiang He
+ Huawei
+
+ IEEE 802.3dj July Plenary 2025 1
+
+ Page 2
+
+Why ILT for coherent PMDs Need
+• From the host equipment’s POV, IMDD or Coherent serve as an 800GE optical port, it doesn’t necessarily
+ differentiate the modulation technology. The difference mostly lies in the user’s experience in cost and
+ performance. An example:
+ • 10km reach sees application in Metro Access network and DC Campus networking
+ • 802.3dj provides 800GBASE LR4/800GBASE LR1. + common form factors (QSFP DD/OSFP) = 800GE optical module
+ • Both support running 800GE MAC traffic
+ • Both single pair of fiber
+ • Both support interfacing 800G AUI8 and 800G AUI4
+ • Modules are plugged in the same 800GE core switches/routers
+• A pair of host equipment with 200G/lane SERDES will be able to bring up the full path using ILT, with IMDD
+ modules.
+ • Requires a protocol coordinating host & module, CMIS & ILT.
+ • ILT also makes sure the path is up and communicate functionally.
+• The same pair of host equipment will have to run through another path up protocol, with coherent modules.
+ • This protocol is independent from the two link partners ( the set of equipment + module)
+ • Not guaranteeing quality of communication.
+• It is also likely that a host equipment is plugged with IMDD modules and coherent modules at the same time.
+
+ IEEE 802.3dj July Plenary 2025 3
+
+ Page 3
+
+Why ILT for coherent PMDs Benefit
+
+• Bringing ILT to coherent PMDs
+ • Consolidate path up protocol of the equipment, offers savings from R&D and OPEX perspective
+ • Better confidence @ link up, i.e. each ISL is up and function properly
+ • Provides possibility of coordinating settings between the two coherent PMD for better performance
+ • Tx wavelength alignment,
+ • LR1 allows ±20GHz range, and up to 40GHz offset between carrier and LO, not sure it is good for DSP
+ • XY/IQ skew and imbalance compensation
+ • a known challenge among the coherent community for higher baud rate. OIF has agreed to open up a back
+ channel, which also runs during operation.
+ • Other possibilities to be explored.
+
+ IEEE 802.3dj July Plenary 2025 4
+
+ Page 4
+
+ILT for coherent PMDs Technical feasibility
+ • Key aspects of enabling ILT
+ • Transmitting Message between the link partners, message encoded in a designed frame
+ IMDD: A frame mapped to PAM4 symbols, carrying information defined for ILT. Allows NRZ for easier
+ alignment/training.
+ Coherent: A DSP frame mapped to 16QAM symbols. PS are mapped to QPSK constellation points for
+ easier frame alignment.
+ • Deciding and Transmitting RTS/Remote RTS among interfaces and ISLs
+ IMDD: RTS based on ISL ready, requiring local rx ready and remote rx ready(informed via the message
+ carried in the frame) . i.e. based on training frame lock and signal quality (criteria is implementation specific)
+ Coherent: coherent receiver already implements an “acquisition” process, and its DSP is well capable of
+ confirm locking and signal quality, e.g., the dsp lock<x / all locked state variable of the 800GBASE LR1
+ inner FEC.
+ • Configuration of Tx settings based on decision of link partner’s receiver — A future topic
+ IMDD: O1 currently only provides pre coding configuration.
+ Coherent: many possibilities, however, needs further and careful investigation on the content
+
+ No obvious technical barriers exist in using ILT for coherent PMDs, just need to build consensus
+ IEEE 802.3dj July Plenary 2025 5
+
+ Page 5
+
+Can we extend link training to LR1?
+
+ Path Up
+
+ ILT ILT PMD PMD ILT PCSPMA PMA PMA O O PMAPCS
+ AUI AUI
+ IMDD
+ Coherent (LR)
+
+ IEEE 802.3dj July Plenary 2025 6
+
+ Page 6
+
+Can we extend link training to ER1 20 and ER?
+
+ Seems ILT function already required for xMII Extenders?
+
+ Main Path Up？
+
+ Path Up Path Up Path Up
+
+ ILT ILT ？ ILT FECPMA ER PMD ER1 ER1 PCSPMA PCS PMA PCS PMA PMAPCS PHY XS ER1 ER AUI AUI ER1 PMD PHY XS PMAFEC
+
+ • Back Channel currently discussed in OIF for 1.6T ZR+ to me, sounds like a in situ link training.
+ • Coordination between AUI path (xMII Extender) and ER1 coherent optical path needs some further explaining
+ in the draft
+ IEEE 802.3dj July Plenary 2025 7
+
+ Page 7
+
+ILT for coherent PMDs – Initial thought on solutions
+ • Baby steps, start with assigning and transmitting RTS, to allow path up based on true signal
+ acquisition and quality, instead of an assumed RTS=1
+
+ Deciding RTS
+
+ • dsp lock/all locked of the Inner FEC may be a
+ good proxy. ( receiver locking into the position
+ of the PS of the DSP frame)
+
+ • 16QAM data is detected.
+ • Signal quality is decided by the implementer.
+
+ Transmitting RTS
+• Coherent PS has two seeds as identifier for X/Y polarization. • Define a set of seeds of the PS as the RTS
+• Table 178B 1 defined 8 seeds of PRBS13 as identifier for the 8 lanes indicator across the link partners IEEE 802.3dj July Plenary 2025 8
+
+ Page 8
+
+Summary
+
+• Enabling ILT for coherent PMDs brings benefit to equipment management, plug and play
+ of Ethernet coherent interfaces
+• It also opens the door to performance tuning upon link up
+• Ethernet will see more coherent interfaces as we go to higher speed. Coherent interface
+ itself will see more technical challenge that could leverage the capability of ILT.
+• Focus on the must have function of supporting ILT for now, i.e. assigning and transmitting
+ RTS. Parameter tuning may complicates things for now, but having the possibility is
+ important for future generation.
+• The goal in 800GBASE R coherent PMDs is to bringing ILT as a building block.
+
+ IEEE 802.3dj July Plenary 2025 9
+
+ Page 9
+
+Questions?
+
+ IEEE 802.3dj July Plenary 2025 10

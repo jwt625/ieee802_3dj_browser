@@ -1,0 +1,220 @@
+Proposal for training patterns for the start up protocol
+
+ Page 1
+
+Proposal for training patterns
+ for the start up protocol
+ Adee Ran, Cisco
+ Kent Lusted, Intel
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 1
+
+ Page 2
+
+Supporters
+
+• Omer Sella, Imperial College London • Mike Wingrove, Ciena
+• Whay Lee, Marvell • Luz Osorio, Ciena
+• Mike Dudek, Marvell • Paul Brooks, Viavi
+• Margaret Johnston, Cadence • Matt Brown, Alphawave
+• Mau Lin Wu, Mediatek • David Cassan, Alphwave
+• Pirooz Tooyserkani, Cisco • Leon Bruckman, Huawei
+• Arthur Marris, Cadence • Dave Estes, Spirent
+• Zvi Rechtman, NVIDIA
+• Ali Ghiasi, Ghiasi Quantum/Marvell
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 2
+
+ Page 3
+
+Introduction
+
+• The issues with existing training patterns were initially presented in the ad
+ hoc presentation ran 3dj elec 01 240208.
+ • Brief summary of the problem statement: the existing patterns are created by zero 
+ padding a PRBS13Q sequence to a length that is a multiple of 32 UI. When these
+ patterns are processed by a time interleaved (polyphase) ADC, the pattern is
+ repetitive with a short period, and is unsuitable for training.
+• A proposal was made to add new training patterns based on free running
+ PRBS13 or PRBS31 generator, with no other change of the training frame
+ format.
+ • These new patterns are very simple to implement and test and free running PRBS
+ generators are already included in most SerDes.
+• It was demonstrated that the proposed training pattern has more uniform
+ DC content across 64 phases than the existing ones.
+ • Other properties are also improved by this choice.
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 3
+
+ Page 4
+
+Proposal
+
+• Keep the existing training patterns and their encoding in the modulation and precoding request field (PAM2,
+ PAM4, PAM4 with precoding – based on PRBS13)
+• Add another training pattern created from a free running PRBS13 generator (with same per lane polynomial
+ as in the existing pattern), without the zero pad symbols
+ • The Marker/Control/Status DME portion periodically overrides the PRBS13 generator output (288 UI every 16672 UI – same
+ as in clause 136)
+ • The PRBS generator is not stopped or reset
+• Add a similar training pattern using free running PRBS31 instead of PRBS13, without changing the frame
+ structure
+ • In this case, the same polynomial (Eq 49 2 from IEEE Std. 802.3 2022) is used in all lanes. The offset between PRBS31
+ generators on different lanes should be made sufficiently large to effectively decorrelate their patterns.
+ • Two options when used with PAM4 encoding: with/without precoding.
+• The new patterns will be selectable in training using a “pattern request” variable (replacing the “modulation
+ and precoding” variable) in the control and status fields.
+• Training starts with PAM2 as in clause 136/162. A receiver may ask to switch to another pattern (possibly
+ more than once) based on its preference.
+ • The final pattern cannot be PAM2 (same as Cl 136/162).
+ • Precoding is used after training if the final training pattern included precoding.
+• All the above are to be added in Annex 176A.
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 4
+
+ Page 5
+
+Suggested changes to the control field
+ Bit 7 can be interpreted as
+ “PRBS31 enable”, and PRBS31Current control field structure (clause 162) Proposed change is always free running.
+
+9:8 Modulation and precoding 9 8 9:7 Pattern request 9 8 7
+ request 1 1 = PAM4 with precoding 1 1 1 = PAM4 free running PRBS31 with precoding
+ 1 0 = PAM4 1 0 1 = Reserved
+ Bits 9:8 retain their 0 1 = Reserved 0 1 1 = PAM4 free running PRBS31 current meaning, except 0 0 = PAM2 0 0 1 = PAM2 free running PRBS31 for the currently reserved 1 1 0 = PAM4 PRBS13 with precoding combination “0 1” that
+ becomes “PAM4 free 1 0 0 = PAM4 PRBS13
+ running” (with PRBS13). 0 1 0 = PAM4 free running PRBS13
+ 0 0 0 = PAM2 PRBS13
+7:5 Reserved Transmit as 0, ignore on receipt 6:5 Reserved Transmit as 0, ignore on receipt
+
+4:2 Coefficient select 4 3 2 4:2 Coefficient select 4 3 2
+ 1 0 0 = Reserved 1 0 0 = Reserved
+ 1 0 1 = c(–3) 1 0 1 = c(–3)
+ 1 1 0 = c(–2) 1 1 0 = c(–2) Subject of a separate proposal
+ 1 1 1 = c(–1) 1 1 1 = c(–1)
+ 0 0 0 = c(0) 0 0 0 = c(0)
+ 0 0 1 = c(1) 0 0 1 = c(1)
+ 0 1 x = Reserved 0 1 0 = Reserved
+ 0 1 1 = Swing control
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 5
+
+ Page 6
+
+Suggested changes to the status field
+Current status field structure (Clause 162) Proposed change
+
+14:12 Reserved Transmit as 0, ignore on receipt 14 One Transmit as 1
+
+ 13 Reserved Transmit as 0, ignore on receipt
+
+ 12:10 Pattern status 12 11 10
+ 1 1 1 = PAM4 free running PRBS31 with precoding
+ 1 0 1 = Reserved
+ 0 1 1 = PAM4 free running PRBS31
+11:10 Modulation and precoding 11 10 Same values as in 0 0 1 = PAM2 free running PRBS31 Status 1 1 = PAM4 with precoding 1 1 0 = PAM4 PRBS13 with precoding 1 0 = PAM4 “Pattern request” in 1 0 0 = PAM4 PRBS13
+ 0 1 = Reserved the control field. 0 1 0 = PAM4 free running PRBS13 0 0 = PAM2 0 0 0 = PAM2 PRBS13
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 6
+
+ Page 7
+
+Thanks!
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 7
+
+ Page 8
+
+Problem statement
+
+• Currently the training patterns are created from two full
+ cycles of PRBS13Q followed two 0 symbols (zero pad)
+• This makes the training pattern consistent across frames
+• However, it can create issues in prevalent time 
+ interleaved (polyphase) ADC implementations…
+ • For example, with a 64 phase ADC, the pattern seen on each 288 UI
+ phase of the ADC repeats itself every two frames (it has a DME period of 16672/64 2=521 samples)
+ • These patterns are not PRBS of any kind, and are unfriendly for
+ calibration/adaptation algorithms
+ 16672 UI • Notably, these patterns are very unbalanced (see next slide)
+• The training pattern spectrum and statistics are not
+ representative of “mission” data
+ • Once data mode is entered, the statistics change considerably
+• Moving to 200G/lane, accurate calibration and training
+ will be more important…
+ • We should get this fixed!
+
+ March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 8
+
+ Page 9
+
+Means of the clause 136 training patterns on
+each phase of a 64 UI subsampled pattern
+
+ Full training frame Training pattern only
+ Polynomial p=0 Polynomial p=1 Polynomial p=0 Polynomial p=1
+ 0.1 0.1 0.1 0.1
+ mod select=0; peak imbalance=5.5% mod select=0; peak imbalance=5.9% mod select=0; peak imbalance=6.2% mod select=0; peak imbalance=7.0%
+ mod select=1; peak imbalance=3.0% mod select=1; peak imbalance=4.6% mod select=1; peak imbalance=4.8% mod select=1; peak imbalance=4.9%
+ 0.05 mod select=2; peak imbalance=3.8% 0.05 mod select=2; peak imbalance=3.2% 0.05 mod select=2; peak imbalance=4.9% 0.05 mod select=2; peak imbalance=4.8%
+
+ 0 0 0 0 mean/PtP mean/PtP mean/PtP mean/PtP
+
+ 0.05 0.05 0.05 0.05
+
+ 0.1 0.1 0.1 0.1
+ 0 10 20 30 40 50 60 0 10 20 30 40 50 60 0 10 20 30 40 50 60 0 10 20 30 40 50 60
+ ADC phase (out of 64) ADC phase (out of 64) ADC phase (out of 64) ADC phase (out of 64)
+
+ Polynomial p=2 Polynomial p=3 Polynomial p=2 Polynomial p=3
+ 0.1 0.1 0.1 0.1
+ mod select=0; peak imbalance=4.9% mod select=0; peak imbalance=5.5% mod select=0; peak imbalance=8.2% mod select=0; peak imbalance=8.6%
+ mod select=1; peak imbalance=3.4% mod select=1; peak imbalance=3.0% mod select=1; peak imbalance=5.5% mod select=1; peak imbalance=4.8%
+ 0.05 mod select=2; peak imbalance=3.6% 0.05 mod select=2; peak imbalance=4.2% 0.05 mod select=2; peak imbalance=5.6% 0.05 mod select=2; peak imbalance=5.6%
+
+ 0 0 0 0 mean/PtP mean/PtP mean/PtP mean/PtP
+
+ 0.05 0.05 0.05 0.05
+
+ 0.1 0.1 0.1 0.1
+ 0 10 20 30 40 50 60 0 10 20 30 40 50 60 0 10 20 30 40 50 60 0 10 20 30 40 50 60
+ ADC phase (out of 64) ADC phase (out of 64) ADC phase (out of 64) ADC phase (out of 64)
+ Worst case is offset is 6% of PtPmod select: 0=PAM2, 1=PAM4, 2=PAM4 with precoding
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 9
+
+ Page 10
+
+Means of the modified training patterns
+(free running PRBS13), same subsampling
+
+ Full training frame Training pattern only
+ Polynomial p=0 Polynomial p=1 Polynomial p=0 Polynomial p=1
+ 0.1 0.1 0.1 0.1
+ mod select=0; peak imbalance=0.4% mod select=0; peak imbalance=0.5% mod select=0; peak imbalance=0.6% mod select=0; peak imbalance=0.5%
+ mod select=1; peak imbalance=0.4% mod select=1; peak imbalance=0.4% mod select=1; peak imbalance=0.5% mod select=1; peak imbalance=0.4%
+ 0.05 mod select=2; peak imbalance=0.9% 0.05 mod select=2; peak imbalance=0.9% 0.05 mod select=2; peak imbalance=0.9% 0.05 mod select=2; peak imbalance=0.9%
+
+ 0 0 0 0 mean/PtP mean/PtP mean/PtP mean/PtP
+ 0.05 0.05 0.05 0.05
+
+ 0.1 0.1 0.1 0.1
+ 0 10 20 30 40 50 60 0 10 20 30 40 50 60 0 10 20 30 40 50 60 0 10 20 30 40 50 60
+ ADC phase (out of 64) ADC phase (out of 64) ADC phase (out of 64) ADC phase (out of 64)
+
+ Polynomial p=2 Polynomial p=3 Polynomial p=2 Polynomial p=3 0.1 0.1 0.1 0.1
+ mod select=0; peak imbalance=0.5% mod select=0; peak imbalance=0.7% mod select=0; peak imbalance=0.4% mod select=0; peak imbalance=0.4% mod select=1; peak imbalance=0.5% mod select=1; peak imbalance=0.5% mod select=1; peak imbalance=0.4% mod select=1; peak imbalance=0.4%
+ 0.05 mod select=2; peak imbalance=0.9% 0.05 mod select=2; peak imbalance=0.4% 0.05 mod select=2; peak imbalance=1.1% 0.05 mod select=2; peak imbalance=0.3%
+
+ 0 0
+ 0 0 mean/PtP mean/PtP mean/PtP mean/PtP
+ 0.05 0.05
+ 0.05 0.05
+
+ 0.1 0.1
+ 0.1 0.1 0 10 20 30 40 50 60 0 10 20 30 40 50 60
+ 0 10 20 30 40 50 60 0 10 20 30 40 50 60 ADC phase (out of 64) ADC phase (out of 64)
+ ADC phase (out of 64) ADC phase (out of 64)
+ Worst case is offset is 1% of PtPmod select: 0=PAM2, 1=PAM4, 2=PAM4 with precoding
+
+March 2024 IEEE P802.3dj Task Force, March 2024 Plenary, Denver, CO 10

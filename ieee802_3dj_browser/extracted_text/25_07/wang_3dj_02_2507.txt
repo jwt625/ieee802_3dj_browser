@@ -1,0 +1,63 @@
+ILT Send Training Timer
+
+ Page 1
+
+ILT Send Training Timer
+
+ Comment 269
+
+ Xuebo Wang, Hao Ren, Xiang He
+ Huawei
+
+July 2025 IEEE 802.3dj Task Force 1
+
+ Page 2
+
+Background and problem statement
+
+• The training control state diagram defines the
+ operation of ILT for AUI components and PMDs.
+ Could be trapped here
+
+• For avoiding unexpectedly long time consumed by
+ ILT, training timer was proposed to start in
+ TRAIN LOCAL state in ran 3dj 02a 2505.
+
+• However, a risk of being trapped in SEND TRAINING
+ state exists if either local tf lock or remote tf lock is
+ false for long. Need to resolve this!
+
+ July 2025 IEEE 802.3dj Task Force 2
+
+ Page 3
+
+SEND TRAININGProposed change tx mode ⇐training
+ tx disable ⇐false
+ training ⇐true
+ recovery event count ⇐0
+ start send training timer
+
+ local tf lock 
+ remote tf lock send training timer done
+ !send training timer done
+
+ send training timer
+ This timer is started when the training control state diagram on a lane enters the SEND TRAINING
+ state (see Figure 178B 8). The terminal count of this timer is between 100 ms and 200 ms.
+
+ July 2025 IEEE 802.3dj Task Force 3
+
+ Page 4
+
+Summary
+
+• To avoid being trapped in the SEND TRAINING state for long, send training timer is
+ proposed to use.
+
+ July 2025 IEEE 802.3dj Task Force 4
+
+ Page 5
+
+Questions?
+
+July 2025 IEEE 802.3dj Task Force 5

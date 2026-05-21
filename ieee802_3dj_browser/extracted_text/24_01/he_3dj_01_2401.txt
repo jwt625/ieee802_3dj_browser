@@ -1,0 +1,319 @@
+Low Latency Mode for Inner FEC
+
+ Page 1
+
+Low Latency Mode for Inner FEC
+
+ Xiang He, Kechao Huang Lenin Patra, Mike Dudek
+ Huawei Marvell
+
+ IEEEIEEE P802.3djP802.3dj TaskTask Force,Force, NovemberNovember 20232023
+
+ Page 2
+
+Supporters
+
+ Roberto Rodes, Coherent
+ Ali Ghiasi, Ghiasi Quantum
+ Arash Farhood, Marvell
+ Ernest Muhigana, Lumentum
+ Helen Xu, Huawei
+ Richard Xiao, Linktel Technologies
+ Haifeng Liu, HG Genuine
+ Chongjin Xie, Alibaba
+ Michael He, Innolight
+ Xu Sun, Crealights
+ Mike Teng, Hisense
+ Chris Cole, Quintessent
+
+ IEEEIEEE P802.3djP802.3dj TaskTask Force,Force, NovemberNovember 20232023
+
+ Page 3
+
+Introduction
+
+• Latency is critical to AI and ML applications.
+
+• Power limitation is another critical issue for 800GE/1.6TE in data center network.
+
+• “Inner FEC bypass” has been proposed multiple times to achieve low latency/power.
+
+ ▪ See he 3dj 02a 230206, welch 3dj 03c 2305, welch 3dj 04a 2307, bernier 3dj 01 2309,…
+• FECo mode has been adopted for 200GBASE DR1, 400G BASE DR2, 800GBASE DR4 and
+
+ 1.6TBASE DR8 for lower latency.
+
+• This contribution proposes an option to operate the inner FEC (aka FECi mode) with the
+
+ convolutional interleaver (CI) “bypassed” to lower the latency and power for other PMDs.
+
+ ▪ Performance of FECi w/o CI is analyzed.
+
+ ▪ The word “bypass” in this contribution means the CI is there, but is not used.
+
+ IEEE P802.3dj Task Force, November 2023 3/12
+
+ Page 4
+
+Revisit: Latency of Inner Code Decoder
+
+• The decoding latency of the inner FEC code itself is minimal.
+
+ ▪ Short BCH/Hamming decoding latency is as low as 1 10ns depending on algorithm (HD or SD).
+
+ ▪ 200 GbE using 2xRS codewords interleaving has a PCS latency (including FEC) of 88.2 ns.
+
+ ─ See brown 3dj optx 01b 230413
+ ─ Adding the 4x RS codewords interleaving conversion, the total FEC related latency would be 139.4ns.
+ ▪ Typical latency for the inner code encoding/decoding w/ the PAM4 interleaver is 15ns ( 10.8% of 139.4ns)
+
+ ─ Equivalent to 3m of optical fiber.
+
+ Syndrome
+
+ 128 LLR LLR Test (68,60) Correlation Find 68 128 Bit Flip
+ Calculation Patterns decode Calculation Best Code
+
+ LRPs
+
+ 128 LLR
+
+ Typical Soft decision Decoding Flow
+
+ IEEE P802.3dj Task Force, November 2023 4/12
+
+ Page 5
+
+Interleaver for Concatenated FEC
+
+ Outer Code Outer Code Inner Code Inner Code Outer Code Outer Code Interleaver De interleaver OuterOuterCodeCode OuterOuterCodeCode encode Transmission Medium decode
+ decode encode
+
+• Interleaver between outer and inner code can systematically distributed the “clustered” errors from inner
+ code decoders.
+
+• For block codes like RS FEC, convolutional interleaver (CI) is often used to lower latency compared to
+
+ block interleaver of equivalent depth.
+
+ ▪ 12 RS codeword CI was adopted to maximize the performance, but with a latency penalty especially for 200/400GbE.
+
+ he 3dj 01 2307.pdf
+
+ IEEE P802.3dj Task Force, November 2023 5/12
+
+ Page 6
+
+Type 2 FEC Performance vs Interleaving Depth of RS(544,514)
+
+• bliss 3df 01a 220517 compared FEC performance
+ with different interleavers.
+
+ ▪ 4 way RS interleaving gives 2.45dB more NCG comparing
+
+ to KP4 only, while 12 way RS interleaving gives 2.95dB.
+
+• ran 3dj logic 01 230629 analyzed distribution of
+
+ RS FEC symbol errors caused by inner FEC failure.
+
+ ▪ Following measured BER at module output is suggested:
+
+ bliss 3df 01a 220517
+
+ ran 3dj logic 01 230629
+
+ ▪ This does not mean having inner FEC with 4 way RS
+
+ interleaving performs worse than KP4 only (FECo mode).
+ ▪ Equivalent PMD BER shall be evaluated.
+
+ ran 3dj logic 01 230629
+
+ IEEE P802.3dj Task Force, November 2023 6/12
+
+ Page 7
+
+Performance Evaluation of Different FEC Schemes
+
+• We compared the FEC performance in terms of PMD BER threshold and latency, with the following
+
+ variables:
+
+ ▪ FEC scheme: Type 1, Type 2 w/ CI, Type 2 w/o CI.
+
+ ▪ Ethernet Rates: 100 GbE, 200 GbE, 400 GbE, 800 GbE and 1.6 TbE.
+
+ ▪ Physical lane rates: 100G/lane and 200G/lane PMDs.
+
+ ▪ RS FEC interleaving depth: 2x for 100G/lane PMDs, 4x for 200G/lane PMDs
+
+ ▪ AUI error propagation factor: 0, 0.75
+
+ ▪ AUI BER per PHY (Measured): 2E 5, 4E 5 (assuming precoding used for a = 0.75)
+
+• Latency for RS FEC follows the model used in brown 3dj optx 01b 230413.
+
+Note: The soft decision decoder used in this presentation was a textbook Chase II decoder, with 42 test patterns.
+
+ IEEE P802.3dj Task Force, November 2023 7/12
+
+ Page 8
+
+BER Threshold and Latency for Different FEC Schemes
+
+ RS FEC PCS latency Inner FEC CI Total AUI AUI error Available
+ Rate per codeword (incl. Outer FEC) latency CI latency Latency AUI DER0 Measured extension random BER
+ Rate lane interleaving (ns) (ns) depth (ns) (ns) per PHY BER per PHY probability for optics.
+ 100GE 100G 2 139.4 NA 139.4 2E 5 0.75 2.40E 04
+ 100G 2 88.2 NA 88.2 2E 5 0.75 2.40E 04
+ 2E 5 0 2.60E 04
+ 139.4 NA (FECo mode) 139.4
+ 4E 5 0.75 2.35E 04
+ 200GE 2E 5 0 3.65E 03
+ 200G 4 139.4 15 Bypass 0 154.4 2.67E 5
+ 4E 5 0.75 3.50E 03
+ 2E 5 0 5.00E 03
+ 139.4 15 12 way 280 434.4
+ 4E 5 0.75 4.90E 03
+ 100G 2 62.6 NA 62.6 2E 5 0.75 2.40E 04
+ 2E 5 0 2.60E 04
+ 88.2 NA (FECo mode) 88.2
+ 4E 5 0.75 2.35E 04
+ 400GE 2E 5 0 3.65E 03
+ 200G 4 88.2 15 Bypass 0 103.2 2.67E 5
+ 4E 5 0.75 3.50E 03
+ 2E 5 0 5.00E 03
+ 88.2 15 12 way 140 243.2
+ 4E 5 0.75 4.90E 03
+ 100G 4 62.6 NA 62.6 2E 5 0.75 2.40E 04
+ 2E 5 0 2.50E 04
+ 62.6 NA (FECo mode) 62.6
+ 4E 5 0.75 2.25E 04
+ 800GE 2E 5 0 3.55E 03
+ 200G 4 62.6 15 Bypass 0 77.6 2.67E 5
+ 4E 5 0.75 3.40E 03
+ 2E 5 0 5.00E 03
+ 62.6 15 12 way 56 133.6
+ 4E 5 0.75 4.80E 03
+ 2E 5 0 2.50E 04
+ 49.8 NA (FECo mode) 49.8
+ 4E 5 0.75 2.25E 04
+ 2E 5 0 3.55E 03
+ 1.6TE 200G 4 49.8 15 Bypass 0 64.8 2.67E 5
+ 4E 5 0.75 3.40E 03
+ 2E 5 0 5.00E 03
+ 49.8 15 12 way 25.6 90.4
+ 4E 5 0.75 4.80E 03
+ IEEE P802.3dj Task Force, November 2023 8/12
+
+ Page 9
+
+Burst Error Analysis
+
+• Independent studies have analyzed Type 2 FEC w/o CI, and with the 4 way interleaving of
+
+ RS(544,514) FEC, 2E 3 – 3E 3 pre FEC BER can be allowed for bursty channels based on
+
+ different soft decoding algorithms to maintain 1E 13 BER objective.
+
+ RS FEC AUI AUI error Optical Optical
+ Inner
+ codeword DER0 extension PMD PMD BER
+ FEC
+ interleaving per PHY probability 1 tap DFE incl. bursts
+
+ Yes ,
+ 4 way 2.67E 5 0.75 0.5 2E 3
+ w/o CI
+
+ 4 way No 2.67E 5 0.75 0.5 3.3E 4
+
+ This work, basic Chase II decoding.
+
+riani 3dj 01a 2303.pdf, α = 0.75, SOVA + Chase decoding
+
+ IEEE P802.3dj Task Force, November 2023 9/12
+
+ Page 10
+
+Advantages of Bypassing CI
+
+• With 15ns added latency for inner FEC, the pre FEC BER threshold for optical PMD can
+
+ be relaxed by 15x compared to FECo (KP4 FEC only).
+
+ ▪ 3.5E 3 / 2.35E 4 = 14.89x
+ ▪ 3.4E 3 / 2.25E 4 = 15.11x
+
+ ▪ Under bursty cases, FECi w/o CI still maintains 6x advantage over FECo for 1 tap DFE of 0.5.
+• Bypassing CI does not affect the baud rate on the PMD.
+
+ ▪ No new PHYs will be introduced.
+ ▪ Whether the CI is bypassed or not can be established by the PMD, to avoid complications in PMD specs.
+
+ ─i.e. CI is bypassed for DR, (and probably FR, too); LR operates with CI.
+• Bypassing CI does not affect how the padding is inserted or detected.
+
+ ▪ Padding can still be identified using the adopted method.
+
+ IEEE P802.3dj Task Force, November 2023 10/12
+
+ Page 11
+
+Illustration for Inner FEC w/o CI
+
+ Transmit path Receive path
+
+ BASE R PMA ( Symbol Muxing PMA – aligned to BASE R PMA ( Symbol Muxing PMA – aligned to
+ Symbol pair or Quartet boundaries) Symbol pair or Quartet boundaries)
+
+ Convolutional interleaver Convolutional de interleaver
+
+ 1:8 Demux for 120 bit Codeword Distribution 8:1 mux for 120 bit Codeword Distribution
+
+ Circular shift Circular shift Inv. Circular shift Inv. Circular shift
+ ... ...
+
+ Hamming Hamming Hamming Hamming
+ ... ... encoder encoder decoder decoder
+
+ PAM4 interleaver, pad insertion Self sync, de interleaver & padding removal
+
+PMA:IS UNITDATA 0.request PMA:IS UNITDATA (q 1).request PMA:IS UNITDATA 0.indication PMA:IS UNITDATA (q 1).indication
+ ... ...
+
+ PMA PMA
+ ... ...
+
+ PMD PMD
+
+ IEEE P802.3dj Task Force, November 2023 11/12
+
+ Page 12
+
+Summary
+
+• For latency/power sensitive applications with good BER floor, we recommend to use
+
+ the inner FEC without CI.
+
+ ▪ Inner FEC sublayer latency can be drastically reduced, to the equivalent of 3 meters of fibre.
+ ▪ CI is also a key contributor to power consumption.
+• CI bypass is proposed for the following PMDs in P802.3dj:
+
+ ▪ 200GBASE FR1
+
+ ▪ 400GBASE DR2 2
+ ▪ 800GBASE DR4 2, 800GBASE FR4, 800GBASE FR4 500
+
+ ▪ 1.6TBASE DR8 2
+• Data rate is not affect whether using the CI or not.
+
+ ▪ Padding insertion mechanism is not affected, either.
+
+ IEEE P802.3dj Task Force, November 2023 12/12
+
+ Page 13
+
+Thank you!

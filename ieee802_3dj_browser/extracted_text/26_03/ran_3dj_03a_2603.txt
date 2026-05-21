@@ -1,0 +1,132 @@
+Host, module, and test fixture illustrations for Annex 176D
+
+ Page 1
+
+Host, module, and test fixture
+ illustrations for Annex 176D
+ Adee Ran, Cisco
+
+March 2026 meeting IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Supporters
+
+• Norm Swenson
+• Mike Dudek
+• Rick Rabinovich
+
+March 2026 meeting IEEE P802.3dj Task Force 2
+
+ Page 3
+
+Background
+
+• During Working Group ballot there was a multitude of comments related
+ to the illustrations of modules, hosts, text fixtures, especially on the
+ “connector” label in multiple figures. The figures and notes went through
+ multiple changes.
+• Recently comment 57
+ against D2.3 noted
+ inconsistency between
+ figures, and lack of clarity of
+ what the vertical line in the
+ “connector” represents.
+
+March 2026 meeting IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Background
+
+• Comment 57 was rejected due to lack of consensus (and no
+ desire to make changes in D2.4)
+• However, it was noted that “the figures addressed in the
+ comment, and similar ones in the draft, could be improved in
+ various ways”.
+• As editor of annex 176D, I took action to create improved figures.
+
+March 2026 meeting IEEE P802.3dj Task Force 4
+
+ Page 5
+
+Points to think about
+
+• The word “connector” is ambiguous
+ • In dictionary.ieee.org in IEEE Std 1680.1 2018 as "An electrical or mechanical
+ coupling device employed to connect one element with those of another
+ element"
+ • In SFF TA 1045 (pertinent for this annex): "Each half of an interface that, when
+ joined together, establish electrical contact and mechanical retention between
+ two components. In this specification, the term connector does not apply to any
+ specific gender; it is used to describe the receptacle, the plug or the card edge,
+ or the union of receptacle to plug or card edge. Other common terms include:
+ connector interface, mating interface, and separable interface.”
+• Outside of figures, it only appears in the Annex once – in 176D.8.3 (ERL)
+ • “…the first discontinuity of the AUI C2M connector“
+• Unclear terminology should be minimized
+
+March 2026 meeting IEEE P802.3dj Task Force 5
+
+ Page 6
+
+Points to think about
+
+• Annex 176D does not specify any “connector”…
+ • But it refers to Annex 179B for test fixtures, which are associated with “MDI
+ connectors” – implicitly this means the same connectors.
+ • In practice, hosts use the MDI receptacles of Annex 179C, and modules plug into
+ them. There has been no discussion of other C2M connectivity in P802.3dj.
+• The vertical line in the “connector” seems to represent the mating
+ point, which is all we care about.
+• The current figures are a mixture of block diagrams with electrical
+ components and mechanical “hints”.
+ • Many readers know how modules and hosts look like and how they connect –
+ but the figures are far from being representative.
+ • The proposed new figures are not mechanical drawings but should be more
+ representative and clear.
+
+March 2026 meeting IEEE P802.3dj Task Force 6
+
+ Page 7
+
+Proposed modification – Figure 176D–2
+
+D3.0 Proposed
+
+ New note points explicitly to Annex 179C
+
+March 2026 meeting IEEE P802.3dj Task Force 7
+
+ Page 8
+
+Proposed modification – Figure 176D–4
+
+D3.0 Proposed
+
+March 2026 meeting IEEE P802.3dj Task Force 8
+
+ Page 9
+
+Proposed modification – Figure 176D–5
+
+D3.0 Proposed
+
+March 2026 meeting IEEE P802.3dj Task Force 9
+
+ Page 10
+
+Proposed modification – Figure 176D–6
+
+D3.0 Proposed
+
+ The note in the existing figure is not needed anymore – it is
+ evident in the new figure.
+March 2026 meeting IEEE P802.3dj Task Force 10
+
+ Page 11
+
+That’s all!
+ Questions?
+
+March 2026 meeting IEEE P802.3dj Task Force 11

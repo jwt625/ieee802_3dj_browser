@@ -1,0 +1,217 @@
+Transmitter Functional Symbol Error Histogram (TxFSEH) Additional ClarifyingText IEEE
+
+ Page 1
+
+Transmitter Functional Symbol Error Histogram
+ (TxFSEH) Additional Clarifying Text
+
+ IEEE P802.3 Ethernet Plenary
+ 802.3dj Task Force Meeting
+ November 13, 2025
+ Chris Cole, Coherent
+
+ Comment 226
+
+ Page 2
+
+180.9.9.1 Functional receiver (FRx) definition
+
+The functional receiver (FRx) is a variable optical attenuator (VOA) followed by an optical receiver
+ (ORx) that complies with characteristics as given in Table 180–8. The transmitter under test is
+ connected to the FRx by a test fiber, which meets the transmitter compliance channel specifications as
+ given in Table 180 15. VOA level is given by Equation (180–27). The first three terms in the equation
+ normalize differences in transmitters under test, test fibers, and functional receivers, so that symbol
+ errors counts are repeatable across different test conditions. The terms are defined by the same
+ algebraic expressions as define normative transmitter and receiver characteristics.
+
+ VOA level = Tx DUT power budget – Test fiber power budget – ORx TECQ allocation –
+ Test margin (180–27)
+
+ where:
+
+—Tx DUT power budget is the transmitter under test power budget as given in Table 180 9, except
+ using measured instead of maximum TDECQ, and is given by Equation (180–28)
+
+ —Test fiber power budget is the test fiber power budget as given in Table 180 9, except using
+ estimates of the test fiber channel insertion loss, MPI, DGD and transmitter under test chromatic
+ dispersion (CD) penalties instead of maximum parameters, and is given by Equation (180–29)
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 2
+
+ Page 3
+
+180.9.9.1 Functional receiver (FRx) definition (cont.)
+
+—ORx TECQ allocation is difference in receiver sensitivities versus TECQ as shown in Figure 180 4,
+ except the difference is between ORx RxS@DUT TECQ and RxS OMA@TECQ=0, and is given by
+ Equation (180–30)
+
+—Test margin is additional ORx OMA which reduces test operating BER and equals 1.5dB
+
+Tx DUT power budget = Channel insertion loss + MPI DGD penalty allocation +
+max(DUT TDECQ, DUT TECQ) (180–28)
+
+ where:
+
+ —Channel insertion loss is “Channel insertion loss” as given in Table 180–9
+
+ —MPI DGD penalty allocation is “MPI DGD penalty allocation” as given in Table 180–9
+
+—DUT TDECQ is the TDECQ measured for the transmitter under test
+
+—DUT TECQ is the TECQ measured for the transmitter under test
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 3
+
+ Page 4
+
+180.9.9.1 Functional receiver (FRx) definition (cont.)
+
+ Test fiber power budget = Test fiber loss + Test fiber MPI+DGD penalty + Test fiber DUT CD
+ (180–29)
+
+ where:
+
+— Test fiber loss is an estimate of the actual channel insertion loss of the test fiber
+
+— Test fiber MPI+DGD penalty is an estimate of the actual MPI and DGD penalty of the test fiber
+
+— Test fiber DUT CD is an estimate of the transmitter under test actual CD penalty over the test
+ fiber
+
+ ORx TECQ allocation = ORx RS@DUT TECQ – RxS OMA@TECQ=0 (180–30)
+
+ where:
+
+— ORx RS@DUT TECQ is the ORx receiver sensitivity at the TECQ measured for the transmitter
+under test
+
+—RxS OMA@TECQ=0 is the receiver sensitivity OMA for TECQ = 0.9 dB, as given in Table 180–8,
+ extrapolated down to TECQ = 0 dB ( 4.3 dBm)
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 4
+
+ Page 5
+
+181.9.9 Transmitter functional symbol error histogram
+
+The transmitter functional symbol error histogram mask for each lane is given in Table 180–18. The
+ transmitter functional symbol error histogram is measured using the method defined in 180.9.9 with
+ the following exceptions:
+
+— The transmitter functional symbol error histogram is measured using the test pattern as given in
+ Table 181–12.
+
+— The Functional Receiver (FRx) is a variable optical attenuator (VOA) followed by an Optical Receiver
+ (ORx) that complies with characteristics as given in Table 181–6. The transmitter under test is
+ connected to the FRx by a test fiber which meets the transmitter compliance channel specifications as
+ given in Table 181–13. VOA level is given by Equation (180–27). The first three terms in the equation
+ normalize differences in transmitters under test, test fibers, and functional receivers, so that symbol
+ errors counts are repeatable across these differences. The terms are defined by the same algebraic
+ expressions as define normative transmitter and receiver characteristics.
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 5
+
+ Page 6
+
+181.9.9 Transmitter functional symbol error histogram, cont.
+
+—Tx DUT power budget is the transmitter under test power budget as given in Table 181 7, except
+ using measured instead of maximum TDECQ, and is given by Equation (180–28)
+
+ —Test fiber power budget is the test fiber power budget as given in Table 181 7, except using
+ estimates of the test fiber channel insertion loss, MPI, DGD and transmitter under test chromatic
+ dispersion (CD) penalties instead of maximum parameters, and is given by Equation (180–29)
+
+—ORx TECQ allocation is difference in receiver sensitivities versus TECQ as shown in Figure 181 4,
+ except the difference is between ORx RxS@DUT TECQ and RxS OMA@TECQ=0, and is given by
+ Equation (180–30)
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 6
+
+ Page 7
+
+182.9.9 Transmitter functional symbol error histogram
+
+The transmitter functional symbol error histogram mask for each lane is given in Table 180–18. The
+ transmitter functional symbol error histogram is measured using the method defined in 180.9.9 with
+ the following exceptions:
+
+— The transmitter functional symbol error histogram is measured using the test pattern defined in
+ Table 182–14.
+
+— The functional receiver (FRx) is a variable optical attenuator (VOA) followed by an optical receiver
+ (ORx) that complies with characteristics in Table 182–8. The transmitter under test is connected to the
+FRx by a test fiber which meets the transmitter compliance channel specifications in Table 182–15.
+VOA level is given by Equation (180–27). The first three terms in the equation normalize differences in
+ transmitters under test, test fibers, and functional receivers, so that symbol errors counts are
+ repeatable across these differences. The terms are defined by the same algebraic expressions as
+ define normative transmitter and receiver characteristics.
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 7
+
+ Page 8
+
+182.9.9 Transmitter functional symbol error histogram, cont.
+
+—Tx DUT power budget is the transmitter under test power budget as given in Table 182 9, except
+ using measured instead of maximum TDECQ, and is given by Equation (180–28)
+
+ —Test fiber power budget is the test fiber power budget as given in Table 182 9, except using
+ estimates of the test fiber channel insertion loss, MPI, DGD and transmitter under test chromatic
+ dispersion (CD) penalties instead of maximum parameters, and is given by Equation (180–29)
+
+—ORx TECQ allocation is difference in receiver sensitivities versus TECQ as shown in Figure 182 4,
+ except the difference is between ORx RxS@DUT TECQ and RxS OMA@TECQ=0, and is given by
+ Equation (180–30)
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 8
+
+ Page 9
+
+183.9.9 Transmitter functional symbol error histogram
+
+The transmitter functional symbol error histogram mask for each lane is given in Table 180–18. The
+ transmitter functional symbol error histogram is measured using the method defined in 180.9.9 with
+ the
+
+ following exceptions:
+
+— The transmitter functional symbol error histogram is measured using the test pattern as given in
+
+ Table 183–14.
+
+— The functional receiver (FRx) is a variable optical attenuator (VOA) followed by an optical receiver
+ (ORx) that complies with characteristics as given in Table 183–7. The transmitter under test is
+ connected to the FRx by a test fiber which meets the transmitter compliance channel specifications
+ as given in Table 183–15. VOA level is given by Equation (180–27). The first three terms in the
+ equation normalize differences in transmitters under test, test fibers, and functional receivers, so
+ that symbol errors counts are repeatable across these differences. The terms are defined by the
+same algebraic expressions as define normative transmitter and receiver characteristics.
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 9
+
+ Page 10
+
+183.9.9 Transmitter functional symbol error histogram, cont.
+
+—Tx DUT power budget is the transmitter under test power budget as given in Table 183 9, except
+ using measured instead of maximum TDECQ, and is given by Equation (180–28)
+
+ —Test fiber power budget is the test fiber power budget as given in Table 183 9, except using
+ estimates of the test fiber channel insertion loss, MPI, DGD and transmitter under test chromatic
+ dispersion (CD) penalties instead of maximum parameters, and is given by Equation (180–29)
+
+—ORx TECQ allocation is difference in receiver sensitivities versus TECQ as shown in Figure 183 4,
+ except the difference is between ORx RxS@DUT TECQ and RxS OMA@TECQ=0, and is given by
+ Equation (180–30)
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 10
+
+ Page 11
+
+TxFSEH Additional Clarifying Text
+
+ Thank you
+
+TxFSEH Additional Clarifying Text / IEEE P802.3 Ethernet Plenary / 802.3dj Task Force Meeting / November 13, 2025 / Chris Cole, et al. 11

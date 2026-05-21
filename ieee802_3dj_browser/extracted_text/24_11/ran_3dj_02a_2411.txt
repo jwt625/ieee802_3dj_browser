@@ -1,0 +1,161 @@
+CR and C2M host channel model parameters
+
+ Page 1
+
+CR and C2M host channel
+ model parameters
+ Comments 92, 83
+ Adee Ran, Cisco
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 1
+
+ 
+
+ Page 2
+
+TP1 TP2 What’s in the host, what’s not
+ 9.75 dB (Example, cartoon, not to scale)
+
+ TP2
+ Host Device
+ Connector Package
+ HCB
+ BGA Connector
+ transition transition
+ PCB trace TP0d (From Figure 179A–1) TP1
+ Host
+ Connector
+ Cable assembly
+
+ MCB via
+ Coaxial
+ Connector
+ C1 capacitance added to the PCB model to counteract the effect of
+ This part needs to be modeled! the coaxial connector included in cable assembly measurements.
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 2
+
+ 
+
+ Page 3
+
+Adopted CR host channel and MTF ILdd
+
+ CR Host class Max ILdd
+ (TP0d TP1 or TP4 TP5d)
+ d
+ HL 12.75 9.75=3
+ HN 17.75 9.75=8
+ HH 22.75 9.75=13
+
+ Should be
+ 18.95
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 3
+
+ 
+
+ Page 4
+
+Adopted C2M host channel and MTF ILdd
+
+ C2M Host class Max ILdd
+ (TP0d TP1 or TP4 TP5d)
+ (there is only one) 32 9.75=22.25
+
+ The response to comment 115 included the statements:
+ “Based on the straw polls, there is consensus to use 32 dB as
+ the TP0d to TP1a budget.
+ Per ghiasi 3dj 03a 2409, the module ILdd allocation is 3.8 dB,
+ same as the HCB.
+ Therefore, TP0d to TP1d is also 32 dB.”
+ Note: This “Host channel” is not the same as the “Host channel” in
+ the diagram on the top left. A different name could be considered.
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 4
+
+ 
+
+ Page 5
+
+Host channel model and parameters
+
+ Parameters adopted based on comment 537:
+
+ Table 179–16
+
+ Table 176D–5
+ This “Host channel” row could be renamed to
+ differentiate it from the host channel shown in
+ Figure 176D 6.
+
+ Lengths (TBD) need to be adopted
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 5
+
+ 
+
+ Page 6
+
+Package model parameters
+
+ • For CR HL: assume a loss optimized package (class A)
+ with very short trace length, to enable some PCB loss
+ • For CR HH: assume radix optimized package (class B)
+ with long traces
+ • For CR HN: assume package class B with short traces
+ • For C2M: assume package class B with long traces
+
+ Trace lengths should be adjusted per case
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 6
+
+ 
+
+ Page 7
+
+Proposed CR host channel parameter values
+ (comment 92)
+
+ Updated Table 179 18
+ Parameter Host class Units
+ HL HN HH
+ Package class A B B —
+ Package transmission line 1 length, zp(1) 8 15 45 mm (No “Test 1 / 2”)
+ Host transmitter or receiver transmission line length, zp(h) 9 70 60 mm
+
+ Resulting ILdd [dB] 3 8 13
+
+ Note: the “Host transmission line length” above may seem too short
+ but remember this is just a model which complements the MCB
+ included in the cable assembly measurement.
+ In practice, the host includes the loss allocated to the MCB. Also,
+ package/PCB loss allocation may be different, and “host trace” may
+ be implemented as twinax cable instead.
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 7
+
+ 
+
+ Page 8
+
+Proposed C2M host channel parameter values
+ (comment 83)
+
+ Change Table 176D–5
+ Parameter Value Units
+ Package parameters [Keep class B parameters, —
+ delete class A parameters]
+ Package transmission line 1 length, zp(1) 45 mm (No “Test 1 / 2”)
+ Host transmitter or receiver transmission line length, zp(h) 250 mm
+
+ Resulting ILdd [dB] 22.44
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 8
+
+ 
+
+ Page 9
+
+That’s all
+ Questions?
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 9

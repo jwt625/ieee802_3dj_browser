@@ -1,0 +1,537 @@
+Low Loss C2M Hosts Models with Cabling between the Front Panel Connector and an ASIC Package
+
+ Page 1
+
+Low Loss C2M Hosts Models with Cabling between the Front Panel
+Connector and an ASIC Package
+Data for Comments: 189, 193, 194, 195 196, 412, 418, 522, 566
+
+Richard Mellitz, Brandon Gore, Steve Krooswyk, John Abbott
+Samtec
+
+September 2024, Hamburg, Germany
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+
+ Page 2
+
+Supporters
+
+❑Howard Heck, Intel
+❑Mike Dudek, Marvel
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 2
+
+ Page 3
+
+Table of contents
+
+❑Front panel connector cabled to package modeling description
+❑Front panel connector cabled to package modeling topology
+❑COM Usage Example
+ • HCB Emulation
+ • Module E/O and package (electrical)
+ • ASIC models
+❑S parameter report
+❑File list
+❑COM report
+❑Summary
+❑Backup (COM Configuration Sheets)
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 3
+
+ Page 4
+
+Front Panel Connector Cabled to Package
+
+M o d e l D e s c r i p t i o n
+
+❑The models provided are channel topologies not previously considered and
+ which broaden market potential
+ • Background data for the resolution of comments (189, 193, 194, 195, 196, 412, 418, 522,
+ 566)
+❑Channel models are between TP0 and the end of the connector pad on the
+ module
+ • Most of the channel is twin ax cable
+ • Models with cabling lengths of 50 mm, 150 mm, 250 mm, and 500 mm are provided
+ • Cable models have worse than expected skew
+ • The 33 AWG twin ax cable differential impedance targets 92.5 
+❑Not in the provided channel models
+ • Package and die models
+ • Module routing (HCB)
+❑The usage model is intended to be flexible
+ • A COM example is shown
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 4
+
+ Page 5
+
+Front Panel Connector Cabled to Package
+
+To p o l o g y a n d L o c a t i o n o f s p a r a m e t e r M o d e l s
+
+ Cable to
+ package OSFP 50 mm to 500 mm
+ connector Connecter
+ ASIC e/o
+ package Max skew twin ax
+ Module
+ 33 AWG 92.5 
+
+ Host
+ TP1a TP5d
+
+ s parameters COM COM OFSP COM COM COM
+ die + package Pad trace package + die
+ Host PCB
+ model model model model model
+ Assembly 
+ ❑ Provided S parameter channel models are between TP0 and
+ 1.1 dB to 7.7 dB the end of the pad on the module
+ TP0d @ 53.125GHz
+ • HCB is not included but may be applied with the COM script TP0
+ ❑ In this example, “Host PCB Assembly” has no PCB routing
+ • Akin to references to routing on a PCB trace route
+ • Host interconnect loss of the model is 1.1 dB to 7.7 dB
+
+ ❑ Tp1a is not really tp1a. Explanation on next slide
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 5
+
+ Page 6
+
+COM Example
+
+❑The COM results are for one usage example and illustrates flexibility
+❑The s parameters end is at the OSFP pad.
+ • There are many options for usage in COM which were not available with Tp0 to TP1a models.
+❑A note on TP1a in this example
+ • In practice an HCB includes an instrumented connector at TP1a
+ • As in many other presentations, the COM example just adds HCB loss of a PCB trace to end of the OSFP pad
+ calling this TP1a.
+ • The OSFP pad to TP1a represent module and package.
+ • The high end of the HCB loss in sekel 3dj elec 01 240620 of 3.8 dB was used in the example.
+ • Other channel models use 3.4 dB HCB loss (lim 3dj 01 2309, akinwale 3dj 01 2307,
+ rabinovich 3dj 01 230116, sekel 3dj elec 01 240620)
+ • Adding a COM module package at TP1a completes the die to die channel
+❑Improvements to this simple method are welcome and contributions could
+ • Include their own PCB or module routing instead
+ • Include their own HCB
+ • Refine the Rx added PCB trace models and C0/C1
+ • Refine the module package die model
+ • Reduce the added module PCB trace loss to complement the module package loss
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 6
+
+ Page 7
+
+COM Usage Example: HCB Emulation
+
+ M o d u l e R o u t i n g E m u l a t i o n
+
+ Cable to package
+ connector 50 mm to 500 mm OSFP
+ Connecter
+ ASIC e/o
+ package Max skew twin ax
+ 33 AWG 92.5  Module
+
+ Host TP1a
+ 3.8 dB
+ s parameters COM COM OFSP COM COM COM
+ die + package Pad trace package + die
+ model model model model model
+
+ Parameter Setting
+ board tl gamma0 a1 1.1 dB/in @
+ [0 2.61e 4 5.75e 5]
+ a2 53.125GThe configuration file board tl tau 5.790E 03 ns/mm
+ board Z c 100 Ohmchange here is to set
+ z bp (TX) 0 mm
+Include PCB to 1 z bp (NEXT) 87 mm
+and add 3.8 dB of PCB z bp (FEXT) 0 mm z bp (RX) 87 mm (3.8 dB)
+trace C 0 [0 0] nF
+ C 1 [0 0] nF
+ Include PCB 1 logical
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 7
+
+ Page 8
+
+COM Usage Example: E/O and Module Package
+
+ C O M m o d u l e p a c k a g e a n d d i e m o d e l
+
+ Cable to package
+ connector 50 mm to 500 mm OSFP
+ Connecter
+ ASIC e/o
+ package Max skew twin ax
+ 33 AWG 92.5  Module
+
+ Host TP1a TP5d
+
+ COM COM s parameters COM COM COM
+ die + package trace package + die
+ model model model model model
+
+ .START PKG Module ❑ The example uses a module model used in
+ mellitz 3dj COM 01a 240625.xlsx. package tl gamma0 a1 a2Parameter [ 0.0005 0.00089Setting 0.0002 ] Units
+ package tl tau 0.006141 ns/mm
+ ❑ The number Zp selections need to be the same for package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] Ohm
+ all package models z pR d(TX) [8 8 8 8 8 8 ; 0 0 0 0 0[ 050; 500 0] 0 0 0 0 ; 0 0 0 0 0 0 ] Ohmmm
+ z p (NEXT) [8 8 8 8 8 8 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mm
+ ❑ There are 6 Zp cases selectors here. z p (FEXT) [8 8 8 8 8 8 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mm
+ • There we 4 case in z pC p(RX) [8 8 8 8 8 8 ; 0 0 0[0.4e 40 0 0 ; 0.4e 4]0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mmnF
+ mellitz 3dj COM 01a 240625.xlsx A v 0.413 V
+ A fe 0.413 V
+ A ne 0.45 V
+ .START PKG Module
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 8
+
+ Page 9
+
+COM Usage Example: ASIC model
+
+ C O M A S I C p a c k a g e a n d d i e m o d e l
+
+ Cable to package
+ connector 50 mm to 500 mm OSFP
+ Connecter
+ ASIC e/o
+ package Max skew twin ax
+ 33 AWG 92.5  Module
+
+ Host
+
+ s parameters
+ COM COM COM COM COM
+ TP0
+ die + package New package name based on package B trace package + die
+ model model in mellitz 3dj COM 01a 240625.xlsx model model model
+ .START PKG HiR CLASSB top
+ TP0d Parameter Setting Units Information
+ package tl gamma0 a1 a2 [ 0.0005 0.00065 0.000293 ] • This example uses [8 24 30 45
+ package tl tau 0.006141 ns/mm
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 78 78] Ohm 85 130] mm package lengths to
+ R d [ 46.25 46.25 ] Ohm [TX RX]
+ z p (TX) [ 8 24 30 45 85 130; 0 0 0 0 0 0 ; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases] create large ranges of ILdd
+ z p (NEXT) [ 7 23 29 45 84 129; 0 0 0 0 0 0; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [ 8 24 30 45 85 130; 0 0 0 0 0 0 ; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases]
+ z p (RX) [ 7 23 29 45 84 129; 0 0 0 0 0 0; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases] PKG NAME PKG HiR CLASSB top PKG Module
+ C p [0.1e 4 0.1e 4] nF [TX RX] z p select [ 1 2 3 4 5 6]
+ A v 0.413 V Vf=0.400
+ A fe 0.413 V Vf=0.399
+ A ne 0.45 V Vf=0.400
+ .END
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 9
+
+ Page 10
+
+S parameters
+
+❑Are betweenTP0 to OSFP pad
+❑[ 1 3 ] are Tx ports
+❑[ 2 4 ] are Rx ports (victim port)
+❑50 mm, 150 mm, 250 mm, and 500 mm cables
+❑Files
+ • 1 Through, 5 FEXT, 6 NEXT
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 10
+
+ Page 11
+
+File list
+
+Through FEXT NEXT
+host pkg top 150mm max skew cable module pin pad thru.s4p host pkg top 150mm max skew cable module pin pad fext1.s4p host pkg top 150mm max skew cable module pin pad next1.s4p
+ host pkg top 150mm max skew cable module pin pad fext2.s4p host pkg top 150mm max skew cable module pin pad next2.s4p
+ host pkg top 150mm max skew cable module pin pad fext3.s4p host pkg top 150mm max skew cable module pin pad next3.s4p
+ host pkg top 150mm max skew cable module pin pad fext4.s4p host pkg top 150mm max skew cable module pin pad next4.s4p
+ host pkg top 150mm max skew cable module pin pad fext5.s4p host pkg top 150mm max skew cable module pin pad next5.s4p
+ host pkg top 150mm max skew cable module pin pad next6.s4p
+host pkg top 250mm max skew cable module pin pad thru.s4p host pkg top 250mm max skew cable module pin pad fext1.s4p host pkg top 250mm max skew cable module pin pad next1.s4p
+ host pkg top 250mm max skew cable module pin pad fext2.s4p host pkg top 250mm max skew cable module pin pad next2.s4p
+ host pkg top 250mm max skew cable module pin pad fext3.s4p host pkg top 250mm max skew cable module pin pad next3.s4p
+ host pkg top 250mm max skew cable module pin pad fext4.s4p host pkg top 250mm max skew cable module pin pad next4.s4p
+ host pkg top 250mm max skew cable module pin pad fext5.s4p host pkg top 250mm max skew cable module pin pad next5.s4p
+ host pkg top 250mm max skew cable module pin pad next6.s4p
+host pkg top 500mm max skew cable module pin pad thru.s4p host pkg top 500mm max skew cable module pin pad fext1.s4p host pkg top 500mm max skew cable module pin pad next1.s4p
+ host pkg top 500mm max skew cable module pin pad fext2.s4p host pkg top 500mm max skew cable module pin pad next2.s4p
+ host pkg top 500mm max skew cable module pin pad fext3.s4p host pkg top 500mm max skew cable module pin pad next3.s4p
+ host pkg top 500mm max skew cable module pin pad fext4.s4p host pkg top 500mm max skew cable module pin pad next4.s4p
+ host pkg top 500mm max skew cable module pin pad fext5.s4p host pkg top 500mm max skew cable module pin pad next5.s4p
+ host pkg top 500mm max skew cable module pin pad next6.s4p
+host pkg top 50mm max skew cable module pin pad thru.s4p host pkg top 50mm max skew cable module pin pad fext1.s4p host pkg top 50mm max skew cable module pin pad next1.s4p
+ host pkg top 50mm max skew cable module pin pad fext2.s4p host pkg top 50mm max skew cable module pin pad next2.s4p
+ host pkg top 50mm max skew cable module pin pad fext3.s4p host pkg top 50mm max skew cable module pin pad next3.s4p
+ host pkg top 50mm max skew cable module pin pad fext4.s4p host pkg top 50mm max skew cable module pin pad next4.s4p
+ host pkg top 50mm max skew cable module pin pad fext5.s4p host pkg top 50mm max skew cable module pin pad next5.s4p
+ host pkg top 50mm max skew cable module pin pad next6.s4p
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 11
+
+ Page 12
+
+Channel IL,RL, PST, and ICR plots
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 12
+
+ Page 13
+
+Channel plots to 100 GHz
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 13
+
+ Page 14
+
+NEXT and FEXT to 60 GHz and 100 GHz
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 14
+
+ Page 15
+
+COM Example Results are Promising
+
+ ❑Magenta diamond markers
+ represent package lengths of
+ 45 mm or less.
+ ❑COM results here suggest
+ cabled hosts can perform well.
+ ❑COM script is 4.7beta1
+
+COM configuration starting reference is
+https://www.ieee802.org/3/dj/public/adhoc/COM/24 0625/mellitz 3dj COM 01a 240625.xlsx
+Modified configuration is in back up slides and previously annotated
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 15
+
+ Page 16
+
+Thoughts in Summary
+
+❑Short low loss channels are not always poor performers
+❑Host ILDD can go down to 1.1 dB
+❑Passing channel loss ranges are tempered by topology, components, and
+ manufacturing choices
+❑Channel models provide new flexibility using COM analysis
+❑Consider words used before ‘up to at least’ to widen the market potential
+ • Resolve comment 195 and 522 by defining two ranges acknowledging a wider market
+ potential. One for hosts based on PCB routing and another for advanced (or other) routing
+❑Previously, larger packages were not considered but may be possible
+❑The following contributions would be considered useful to be used in future
+ work which align to the models provided in this presentation
+ • DAC cable models between connector pads
+ • Module models starting at the connector pad
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 16
+
+ Page 17
+
+Thank You!
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force
+
+ Page 18
+
+Backup Reference
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 18
+
+ Page 19
+
+COM Configuration Section 1
+
+Parameter Keyword Parameters Values I/O control Parameter Setting Units nformatio SAVE CONFIG2MAT 0
+ Parameter Setting Units nformation DIAGNOSTICS 1 logical Operational Receiver testing
+ f b 106.25 GBd DISPLAY WINDOW 1 logical ERL Pass threshold 7 dB RX CALIBRATION 0 logical
+ f min 0.05 GHz CSV REPORT 0 logical COM Pass threshold 3 db Sigma BBN step 5.00E 03 V
+ Delta f 0.01 GHz RESULT DIR .\results\C2M {date}\ DER 0 2.00E 05 ICN parameters
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] SAVE FIGURES 0 logical T r 0.00400 ns f v 0.278 Fb
+ L s [0.13 0.15 0.14; 0.13 0.15 0.14 ] nH [TX RX] Port Order [ 1 3 2 4 ] input fi FORCE TR 1 logical required f f 0.278 Fb
+ C b [0.3e 4 0.3e 4 ] nF [TX RX] RUNTAG C2M PMD type C2C f n 0.278 Fb
+ R 0 50 Ohm [TX RX] COM CONTRIBUTION 1 logical samples for C2M 100 f 2 60.000 GHz
+ PKG NAME PKG HiR CLASSB top PKG Module TX RX A nt 0.450 V A ft 0.450 V
+ TDR and ERL options 50
+ TDR 1 logical 1 Parameter Setting
+ ERL 1 logical 0 logical ts anchor 1
+ z p select [ 1 2 3 4 5 6] ERL ONLY 0 logical sample adjustment [ 12 12] board tl gamma0 a1 a2 [0 2.61e 4 5.75e 5] 1.1 db/in @ 53.125G
+ L 4 TR TDR 0.005 ns Local Search 0 if set to 2 board tl tau 5.790E 03 ns/mm
+ M 32 N 1600 UI Filter: Rx FFE board Z c 100 Ohm
+ filter and Eq TDR Butterworth 1 ffe pre tap len 5 UI z bp (TX) 0 mm
+ f r 0.565 fb beta x 0 ffe post tap len 14 UI z bp (NEXT) 87 mm
+ c(0) 0.54 min rho x 0.618 ffe pre tap1 max 0.7 interpreted as +/ COM to z bp (FEXT) 0 mm
+ c( 1) 0 [ 0.34:0.02:0min:step:ma TDR W TXPKG 1 UI ffe post tap1 max 0.7 interpreted as +/ COM to z bp (RX) 87 mm (3.8 dB)
+ c( 2) 0 [0:.02:0.14]min:step:ma N bx 0 UI ffe tapn max 0.7 interpreted as +/ COM to C 0 [0 0] nF
+ c( 3) 0 0 min:step:ma fixture delay time [ 0 0 ] S FFE OPT METHOD MMSE FV LMS or M C 1 [0 0] nF
+ c( 4) 0 0 min:step:ma Tukey Window 1 num ui RXFF noise 1024 Include PCB 1 logical
+ c(1) 0 [ 0.2:0.02:0]min:step:ma Noise, jitter Floating Tap Control Seletions (rectangle, gaussian,dual rayleigh,triangle
+ N b 1 UI sigma RJ 0.01 UI N bg 2 0 1 2 or 3 groups Histogram Window Weight gaussian selection
+ b max(1) 0.85 As/dffe1 A DD 0.02 UI N bf 4 taps per group Qr 0.02 UI
+ b max(2..N b) 0 As/dfe2..N b eta 0 1.00E 08 V^2/GHz N f 50 UI span for floating taps
+ b min(1) 0 As/dffe1 SNR TX 33.5 dB bmaxg 0.2 max DFE value for floating taps
+ b min(2..N b) 0.15 UI NA if Nb=1 R LM 0.95 B float RSS MAX 1 rss tail tap limit
+ g DC [ 20:1:0] dB min:step:max] N tail start 15 (UI) start of tail taps limit
+ f z 42.50 GHz
+ f p1 42.50 GHz Host chip to Module (AUI)
+ f p2 106.25 GHz
+ g DC HP [ 6:1:0] [min:step:max]
+ f HP PZ 1.328125 GHz
+ Butterworth 1 logical include in fr
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 19
+
+ Page 20
+
+COM Configuration Section 2
+
+ .START PKG HiR CLASSB top
+ Parameter Setting Units Information
+ ackage tl gamma0 a1 a [ 0.0005 0.00065 0.000293 ]
+ package tl tau 0.006141 ns/mm
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 78 78] Ohm
+ R d [ 46.25 46.25 ] Ohm [TX RX]
+ z p (TX) [ 8 24 30 45 85 130; 0 0 0 0 0 0 ; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases]
+ z p (NEXT) [ 7 23 29 45 84 129; 0 0 0 0 0 0; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [ 8 24 30 45 85 130; 0 0 0 0 0 0 ; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases]
+ z p (RX) [ 7 23 29 45 84 129; 0 0 0 0 0 0; 0 0 0 0 0 0; 0 0 0 0 0 0 ] mm [test cases]
+ C p [0.1e 4 0.1e 4] nF [TX RX]
+ A v 0.413 V Vf=0.400
+ A fe 0.413 V Vf=0.399
+ A ne 0.45 V Vf=0.400
+ .END
+
+ .START PKG Module
+ Parameter Setting Units Information
+ ackage tl gamma0 a1 a [ 0.0005 0.00089 0.0002 ]
+ package tl tau 0.006141 ns/mm
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] Ohm
+ R d [ 50 50 ] Ohm [TX RX]
+ z p (TX) [8 8 8 8 8 8 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mm [test cases]
+ z p (NEXT) [8 8 8 8 8 8 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [8 8 8 8 8 8 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mm [test cases]
+ z p (RX) [8 8 8 8 8 8 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ; 0 0 0 0 0 0 ] mm [test cases]
+ C p [0.4e 4 0.4e 4] nF [TX RX]
+ A v 0.413 V Vf=0.400
+ A fe 0.413 V Vf=0.399
+ A ne 0.45 V Vf=0.400
+ .START PKG Module
+
+IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 20
+
+ Page 21
+
+Starting Configuation Sheet. Page 1
+
+ m e l l i t z 3 d j C O M 0 1 a 2 4 0 6 2 5 . x l s x
+
+ Table 93A 1 parameters stds ref. I/O control stds ref. Table 93A–3 parameters stds ref. SAVE CONFIG2MAT 0
+ Parameter Setting Units Information DIAGNOSTICS 1 logical Parameter Setting Units Information Receiver testing
+ f b 106.25 GBd DISPLAY WINDOW 1 logical package tl gamma0 a1 a2 [5e 4 0.00065 0.0003] RX CALIBRATION 0 logical
+ f min 0.05 GHz CSV REPORT 0 logical package tl tau 0.006141 ns/mm Sigma BBN step 5.00E 03 V
+ Delta f 0.01 GHz RESULT DIR .\results\C2M {date}\ package Z c 2 92 ; 70 70; 80 80; 100 10 Ohm ICN parameters
+ C d [0.4e 4 0.9e 4 1.1e 4 ;0.4e 4 0.9e 4 1.1e 4 ] nF [TX RX] d1.0 SAVE FIGURES 0 logical z p (TX) ; 1 1 1 1; 1 1 1 1 ; 0.5 0 mm [test cases to run] f v 0.278 Fb
+ L s [0.13 0.15 0.14; 0.13 0.15 0.14 ] nH [TX RX] d1.0 Port Order [ 1 3 2 4 ] input fi z p (NEXT) ; 1 1 1 1; 1 1 1 1 ; 0.5 0 mm [test cases] f f 0.278 Fb
+ C b [0.3e 4 0.3e 4 ] nF [TX RX] d1.0 RUNTAG C2M z p (FEXT) ; 1 1 1 1; 1 1 1 1 ; 0.5 0 mm [test cases] f n 0.278 Fb
+ R 0 50 Ohm [TX RX] d1.0 cmt 396 COM CONTRIBUTION 1 logical z p (RX) ; 1 1 1 1; 1 1 1 1 ; 0.5 0 mm [test cases] f 2 60.000 GHz
+ R d [ 46.25 46.25 ] Ohm [TX RX] C p [0.4e 4 0.4e 4] nF [test cases] A ft 0.450 V
+ PKG NAME PKG HiR CLASSB PKG Module TX RX module is really TBD TDR and ERL options Operational A nt 0.450 V
+ A v 0.413 V TDR 1 logical ERL Pass threshold 10 dB
+ A fe 0.413 V ERL 1 logical COM Pass threshold 3 db d1.0 cmt 250 Parameter Setting
+ A ne 0.45 V ERL ONLY 0 logical DER 0 2.00E 05 board tl gamma0 a1 a2 [0 6.44084e 4 3.6036e 05] 1.4 db/in @ 53.125G
+ z p select [ 3 4] TR TDR 0.005 ns d1.0 cmt 48 T r 0.00400 ns d1.0 176E.4.2 board tl tau 5.790E 03 ns/mm
+ L 4 N 1600 UI FORCE TR 1 logical required for backward compatability board Z c 100 Ohm
+ M 32 TDR Butterworth 1 PMD type C2C d1.0 176E.4.2 z bp (TX) 32 mm
+ filter and Eq beta x 0 d1.0 cmt 48 samples for C2M 100 z bp (NEXT) 32 mm
+ f r 0.565 fb d1.0 cmt 60 (60 GHz) rho x 0.618 d1.0 cmt 48 T O 50 z bp (FEXT) 32 mm
+ c(0) 0.54 min d1.0 cmt 37 TDR W TXPKG 1 UI ERL computed at TP1a EW 1 z bp (RX) 32 mm
+ c( 1) [ 0.34:0.02:0] [ 0.34:0.02:0 [min:step:max] d1.0 cmt 37 N bx 0 UI d1.0 MLSE 0 logical C 0 [0.2e 4 0] nF
+ c( 2) [0:.02:0.14] [0:.02:0.14] [min:step:max] d1.0 cmt 37 fixture delay time [ 0 0 ] S ts anchor 1 C 1 [0.2e 4 0] nF
+ c( 3) 0 0 [min:step:max] Tukey Window 1 sample adjustment [ 12 12] Include PCB 0 logical
+ c( 4) 0 0 [min:step:max] Noise, jitter Local Search 0 if set to 2 validate resuults Seletions (rectangle, gaussian,dual rayleigh,triangle
+ c(1) [ 0.2:0.02:0] [ 0.2:0.02:0] [min:step:max] d1.0 cmt 37 sigma RJ 0.01 UI d1.0 cmt 271 Filter: Rx FFE Histogram Window Weight gaussian selection
+ N b 1 UI d1.0 A DD 0.02 UI d1.0 cmt 271 ffe pre tap len 5 UI d1.0 cmt 72 Qr 0.02 UI
+ b max(1) 0.85 As/dffe1 d1.0 cmt 279 eta 0 1.00E 08 V^2/GHz d1.0 cmt 269 straw poll ffe post tap len 14 UI d1.0 cmt 72
+b max(2..N b) 0 As/dfe2..N b SNR TX 33.5 dB d1.0 cmt 45 ffe pre tap1 max 0.7 interpreted as +/ COM to change to W d1.0 cmt 279
+ b min(1) 0 As/dffe1 d1.0 cmt 279 R LM 0.95 d1.0 cmt 273 ffe post tap1 max 0.7 interpreted as +/ COM to change to W d1.0 cmt 279
+b min(2..N b) 0.15 UI NA if Nb=1 ffe tapn max 0.7 interpreted as +/ COM to change to W d1.0 cmt 279
+ g DC [ 20:1:0] dB [min:step:max] d1.0 FFE OPT METHOD MMSE FV LMS or MMSE
+ f z 42.50 GHz d1.0 Host chip to Module (AUI) num ui RXFF noise 1024
+ f p1 42.50 GHz d1.0 Floating Tap Control
+ f p2 106.25 GHz d1.0 N bg 2 0 1 2 or 3 groups d1.0 cmt 72
+ g DC HP [ 6:1:0] [min:step:max] d1.0 N bf 4 taps per group d1.0 cmt 72
+ f HP PZ 1.328125 GHz d1.0 N f 50 UI span for floating taps d1.0 cmt 72
+ Butterworth 1 logical include in fr bmaxg 0.2 max DFE value for floating taps
+ B float RSS MAX 1 rss tail tap limit
+ N tail start 15 (UI) start of tail taps limit d1.0 cmt 72
+
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force 21
+
+ Page 22
+
+.START PKG LowR CLASSA [2.44 5.7] db
+ Table 93A–3 parameters
+ Parameter Setting Units Information
+ package tl gamma0 a1 a2 [ 0.0005 0.00089 0.0002 ] d1.0
+ package tl tau 0.006141 ns/mm d1.0
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] Ohm d1.0
+ R d [ 46.25 46.25 ] Ohm [TX RX] d1.0 cmt 396
+ z p (TX) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] d1.0Starting Configuation
+ z p (NEXT) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] d1.0
+ z p (FEXT) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] d1.0
+ z p (RX) [ 12 33 33 33 ; 1.8 1.8 1.8 1.8 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] d1.0
+ C p [0.4e 4 0.4e 4] nF [TX RX] d1.0
+ A v 0.413 V Vf=0.400 d1.0 cmt 434Sheet. Page 2 A fe 0.413 V Vf=0.399 d1.0 cmt 434
+ A ne 0.45 V Vf=0.400 d1.0 cmt 434
+ .END
+
+ .START PKG HiR CLASSB [2.8 5.6 6.7 9.4] db m e l l i t z 3 d j C O M 0 1 a 2 4 0 6 2 5 . x l s x
+ Table 93A–3 parameters
+ Parameter Setting Units Information
+ package tl gamma0 a1 a2 [ 0.0005 0.00065 0.000293 ] d1.0
+ package tl tau 0.006141 ns/mm d1.0
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 78 78] Ohm d1.0
+ R d [ 46.25 46.25 ] Ohm [TX RX] d1.0 cmt 396
+ z p (TX) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] d1.0
+ z p (NEXT) [ 8 24 29 44 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] d1.0
+ z p (FEXT) [ 8 24 30 45 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] d1.0
+ z p (RX) [ 8 24 29 44 ; 2 2 2 2; 1.3 1.3 1.3 1.3 ; 1.5 1.5 1.5 1.5 ] mm [test cases] d1.0
+ C p [0.4e 4 0.4e 4] nF [TX RX] d1.0
+ A v 0.413 V Vf=0.400 d1.0 cmt 434
+ A fe 0.413 V Vf=0.399 d1.0 cmt 434
+ A ne 0.45 V Vf=0.400 d1.0 cmt 434
+ .END
+
+ .START PKG Module
+ Table 93A–3 parameters
+ Parameter Setting Units Information
+ package tl gamma0 a1 a2 [ 0.0005 0.00089 0.0002 ] TBD
+ package tl tau 0.006141 ns/mm TBD
+ package Z c [87.5 87.5 ; 95 95 ; 100 100; 100 100] Ohm TBD
+ R d [ 50 50 ] Ohm [TX RX] TBD
+ z p (TX) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] TBD
+ z p (NEXT) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] TBD
+ z p (FEXT) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] TBD
+ z p (RX) [8 8 8 8 ; 0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases] TBD
+ C p [0.4e 4 0.4e 4] nF [TX RX] TBD
+ A v [ 0.4057 0.4057 0.4057 0.4057] V Vf=0.400 TBD
+ A fe [ 0.4057 0.4057 0.4057 0.4057] V Vf=0.399 TBD
+ A ne [ 0.600 0.600 0.600 0.600] V Vf=0.400 TBD
+ .END
+
+ .START PKG Null
+ Table 93A–3 parameters
+ Parameter Setting Units Information
+ package tl gamma0 a1 a2 [5e 4 0.001 0.03]
+ package tl tau 0.006141 ns/mm
+ package Z c [92 92 ; 70 70; 80 80; 100 100] Ohm
+ R d [ 50 50 ] Ohm [TX RX]
+ z p (TX) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (NEXT) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (FEXT) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ z p (RX) [ 0 0 0 0 ;0 0 0 0 ; 0 0 0 0 ; 0 0 0 0 ] mm [test cases]
+ C p [0 0 ] nF [TX RX]
+ IEEE P802.3dj 200 Gb/s, 400 Gb/s, 800 Gb/s, and 1.6 Tb/s Ethernet Task Force A feA v 0.50.5 VV Vf=0.400Vf=0.400 22
+ A ne 0.61 V
+ .END

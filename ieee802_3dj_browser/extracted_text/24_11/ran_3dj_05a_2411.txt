@@ -1,0 +1,152 @@
+Peak to peak output measurement results and proposal
+
+ Page 1
+
+Peak to peak output
+ measurement results and
+ proposal
+ Comments 82, 93, 94
+ Adee Ran, Cisco
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 1
+
+ 
+
+ Page 2
+
+Existing differential peak to peak specification
+ (focusing on C2M, but it’s the same everywhere)
+
+ Neither this diagram nor the text around it define the peak to peak voltage. <… The diagram does not resemble a PAM4 signal after IL of 30 dB.
+
+ Contrary to the footnote, 93.8.1.3 does not describe a measurement method. The
+ only relevant information is the test pattern, which is overridden by the footnote.
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 2
+
+ 
+
+ Page 3
+
+The origins of the text
+
+ As presented in ran 3dj 02a 2409, the original definition of peak to peak is in clause 72, with a 1010 pattern measured
+ after negligible insertion loss. The diagram there is an illustration, not a definition.
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 3
+
+ 
+
+ Page 4
+
+Previous discussion on this topic
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 4
+
+ 
+
+ Page 5
+
+Demonstration of the pattern dependence of
+ pk pk differential voltage measurement
+
+ Test pattern Vmin Vmax Pk Pk % of “true” • Setup:
+ Pk Pk • Packaged Transmitter at 106.25
+ GBd PRBS13Q 353.7 358.7 710.4 79%
+ • Tx FFE: 2 taps, [ 0.1, 0.9] PRBS31Q 379.1 375.8 754.9 84%
+ Slow clock 445.5 450 895.5 100% • Test channel (board+cables+DC
+ block) with IL 7.5 dB
+ • Same device settings generate all The measurement was performed with Tx equalization, which reduces the peak to peak seen test patterns after the channel (DC attenuation of 1.9 dB).
+ The % results are relative to the “slow clock” pattern. • Measurement:
+ • Keysight UXR The specification should be for measurement with
+ • Measurement filter: 56 GHz no equalization.
+ Bessel Thomson
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 5
+
+ 
+
+ Page 6
+
+Feedback on previous proposal
+
+ • “It was suggested that measurement with a pattern such as SSPRQ may be
+ more adequate than the PRBS13Q defined in D1.1. The probability of the
+ peak should also be addressed.”
+ • SSPRQ is not defined for electrical interfaces and may not be widely implemented. In
+ addition, like PRBS31Q, it does not capture the true peak to peak either.
+ • Specifying the test pattern will reduce ambiguity of results
+ • PRBS31Q may cause concerns of measurement time and repeatabilty.
+ • Peak to peak measurement using a slow square wave would capture the true value
+ quickly and accurately to very low probability. Such patterns are expected to be
+ available in all transmitter implementations.
+ • We can add formal test pattern definitions… but it is not necessary for practical
+ measurements.
+ • Less prescriptive definition (e.g., number of samples per UI) may be
+ preferable.
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 6
+
+ 
+
+ Page 7
+
+AC common mode peak to peak
+
+ (These comments are resubmission of comments against D1.1 that were left open)
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 7
+
+ 
+
+ Page 8
+
+Updated proposal (pk pk differential and AC CM)
+ Modify 176D.7.1 based on the text below, and refer to this subclause for differential and common mode
+ specifications in clauses 178 and 179, and annexes 176C and 176D.
+ Delete the definition common mode AC in 179.9.4.4. Implement with editorial license.
+ 176D.7.1 Maximum voltages
+ Differential and common mode signals are defined in 93.8.1.3.
+ Peak to peak output voltages are defined to a probability P, with respect to the distribution of the output voltage Vout sampled at an effective
+ rate of at least two samples per UI. The sampling may be either synchronous or asynchronous.
+ A maximum output voltage is defined as the value Vmax such that the probability that Vout Vmax is P/2. A minimum output voltage is
+ defined as the value Vmin such that the probability that Vout < Vmin is P/2. A peak to peak output voltage is defined as Vmax – Vmin.
+ Specifications of peak to peak output voltage apply with any pattern that appears on the service interface, at any equalizer setting. For
+ compliance testing, it is sufficient to perform measurements with the transmitter set to preset 1 (maximum swing without equalization) on
+ all lanes.
+ Differential peak to peak output voltage is defined with P=10 9 for the differential output signal. For compliance testing, it is sufficient to
+ measure it from a square wave output with a period of at least 128 UI, while lanes not under test transmit PRBS31Q.
+ Full band AC common mode peak to peak voltage, VCMFB, is defined with P=10 7 for the common mode output signal. For compliance
+ testing, it is sufficient to measure it from the PRBS13Q test pattern, while lanes not under test transmit PRBS31Q.
+ Low frequency AC common mode peak to peak voltage, VCMLF, is defined with P=10 7 for the common mode output signal filtered by a
+ low pass filter as defined by Equation (93A–20) with fr set to 100 MHz. For compliance testing, it is sufficient to measure it from a square
+ wave output with a period of at least 128 UI, while lanes not under test transmit PRBS31Q.
+ NOTE 1—AC common mode measurement may be sensitive to mismatches between the single ended paths in the test fixture and the test setup. Careful design and calibration of the test
+ system are recommended.
+ NOTE 2—AC common mode measurement should take into consideration frequencies down to the specified AC coupling frequency.
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 8
+
+ 
+
+ Page 9
+
+Summary
+
+ • Updated proposal for differential and common mode peak to peak
+ definitions
+ • Replaces outdated, partial and irrelevant definitions
+ • Definitions include specific probability “depths”
+ • Measurement for compliance defined with specific patterns that
+ would enable fast results
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 9
+
+ 
+
+ Page 10
+
+That’s all
+ Questions?
+
+ November 2024 IEEE P802.3dj Task Force Plenary meeting, Vancouver 10

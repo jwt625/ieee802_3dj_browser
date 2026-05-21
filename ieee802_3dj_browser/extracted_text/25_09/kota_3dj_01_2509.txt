@@ -1,0 +1,81 @@
+Addressing ETCC comments against D2.1
+
+ Page 1
+
+Addressing ETCC comments against
+ D2.1
+
+(Support contribution for Comment 437/438/439)
+
+ Kishore Kota – Marvell
+
+ P802.3dj Interim Meeting, Minneapolis, Sep 2025
+
+ IEEE P802.3dj Task Force, Sep 2025 1
+
+ Page 2
+
+Comment 437/438/439
+
+ IEEE P802.3dj Task Force, Sep 2025 2
+
+ Page 3
+
+Comment 437/438/439: Background
+
+• Section 185A.2.3 describes offline digital signal processing steps to
+ calculate the ETCC. The number of taps for the reference equalizer
+ and reference post equalizer blocks need to be defined.
+• In Annex 185A, propose to add a new table with the parameters for
+ offline processing. This is similar in concept to Table 185A 1 in D2.1
+ which defines the parameters for the front end.
+• In Clause 185 and 187, propose to add new tables specifying values
+ for these parameters. This is similar in concept to Table 185 12 and
+ 187 12 in D2.1 which define specific values for the parameters in
+ Table 185A 1.
+
+ IEEE P802.3dj Task Force, Sep 2025 3
+
+ Page 4
+
+Proposed remedy for comment 438
+
+• Update Section 185.9 which references Annex 185A to define values
+ for the offline DSP parameters:
+ • Update text “The ETCC is computed using the test setup and calculation
+ defined in Annex 185A and the parameter values listed in Table 185 12, Table
+ 185 13 and Table 185 14.”
+ • Add Table 185 14 containing parameter values
+
+ Parameter Value
+
+ Reference equalizer number of taps 16
+
+ Post equalizer number of taps 3
+
+ IEEE P802.3dj Task Force, Sep 2025 4
+
+ Page 5
+
+Proposed remedy for comment 439
+
+• Update Section 187.9 which references Annex 185A to define values
+ for the offline DSP parameters:
+ • Update text “The ETCC is computed using the test setup and calculation
+ defined in Annex 185A and the parameter values listed in Table 187 12, Table
+ 187 13 and Table 187 14.”
+ • Add Table 187 14 containing parameter values
+
+ Parameter Value
+
+ Reference equalizer number of taps 32
+
+ Post equalizer number of taps 5
+
+ IEEE P802.3dj Task Force, Sep 2025 5
+
+ Page 6
+
+Thank you!
+
+ IEEE P802.3dj Task Force, Sep 2025 6

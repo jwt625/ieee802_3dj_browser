@@ -1,0 +1,363 @@
+Considerations on the testing methodology for 200G/L optical links
+
+ Page 1
+
+Considerations on the testing
+methodology for 200G/L optical links
+ Relating comments 318,316,314,317
+ Guangcan Mi Lu Liu
+ Huawei CAICT
+
+ IEEE P802.3dj September Interim 1
+
+ Page 2
+
+Contributor
+
+• Peter Stassar, Huawei
+
+ IEEE P802.3dj September Interim 2
+
+ Page 3
+
+Introduction
+
+• In D1.1, two new metrics of error ratio were introduced for data
+ reliability, i.e. block error ratio and FEC codeword error ratio.
+• The two metrics are referenced in the definition of (stressed) receiver
+ sensitivity in all IM DD optical spec.
+• However, how to apply these two metrics in the development of the
+ specs of 200G/L optics are yet to be discussed by the task force.
+• This contributions reviews the common method of optical spec,
+ discusses the distinctions caused by the new metrics and offers
+ suggestion on moving forward.
+
+ IEEE P802.3dj September Interim 3
+
+ Page 4
+
+The metric system of PAM4 optical signaling
+ Tx and Rx
+
+ IEEE P802.3dj September Interim 4
+
+ Page 5
+
+What was used in 100G/L optics, and earlier generations
+ Tp2 Tp3 DSP
+ BERT KP4 KP4 BERT DSP EQ.
+ ① ②
+ TECQ TDECQ Ref. Scope EQ. ③
+For Transmitter(Tx) Compliance Test
+ • Equipment: Module + scope
+ • Pattern SSPRQ to stress out the transmitter for TECQ/TDECQ
+ • OMA, RINxxOMA, ER measured along the way 2.4e 4 Margin x
+
+ Target PAM4 SER ③= 2 x BER threshold ② BER Margin
+ SRS
+
+For Receiver(Rx) Compliance Test RS in 802.3 OMA RS of DUT • BERT + A reference(typical) Tx+ Receiver DUT
+ • BER threshold depicts the Receiver Sensitivity (RS)
+ • A stressed Tx signal + Rx. DUT depicts Stressed RS IEEE P802.3dj September Interim 5
+
+ Page 6
+
+Changes to 200G/L optics, and possible future generations
+ Tp2 Tp3 DSP
+ BERT KP4 KP4 BERT DSP EQ.
+ ①
+ ② ②
+ TECQ TDECQ Ref. Scope EQ. BERT : Bit Error Ratio Tester ③
+
+ Starts from Changing BER ②to Block Error Ratio ②
+
+ Bit Error Ratio ②: pre KP4, over single PMD lane. Simple translation to ①(or to be more precise, BER at TP4)
+ Block Error Ratio ②:
+ • post KP4
+ • over all PCS lanes of one 800GE/1.6TE MAC, we need to evaluate optical lanes individually (not discussed here
+ • with additional BER allocation for AUI links, need to be supported by equipment algorithms.
+ • no direct relation to ① next page
+ • A equivalent metric FEC CW error ratio, may not be very handy for optical spec.
+ IEEE P802.3dj September Interim 6
+
+ Page 7
+
+Changes to 200G/L optics, and possible future generations
+ Tp2 Tp3 DSP
+ BERT KP4 KP4 BERT DSP EQ.
+ ① ②
+ Worry about Inner FEC later.
+ BERT : Bit Error Ratio Tester
+ TECQ TDECQ Ref. Scope
+ EQ. ③For Transmitter(Tx) Compliance Test
+• Equipment: Module + scope
+• Pattern SSPRQ to stress out the transmitter for TECQ/TDECQ
+• OMA, RINxxOMA, ER measured along the way
+ 2.4e 4 Margin x
+
+ Target PAM4 SER ③= 2 x BER threshold ② BER Margin
+ SRS
+
+For Receiver(Rx) Compliance Test RS in 802.3 OMA RS of DUT • BERT + A reference(typical) Tx+ Receiver DUT
+ • BER threshold depicts the Receiver Sensitivity (RS)
+ • A stressed Tx signal + Rx. DUT depicts Stressed RS IEEE P802.3dj September Interim 7
+
+ Page 8
+
+Changes to 200G/L optics, and possible future generations
+ Tp2 Tp3 DSP
+ BERT KP4 KP4 BERT DSP EQ.
+ ① ②
+ BERT : Block Error Ratio Tester
+ TECQ TDECQ Ref. Scope EQ. ③For Transmitter(Tx) Compliance Test
+• Equipment: Module + scope
+• Pattern SSPRQ to stress out the transmitter for TECQ/TDECQ
+• OMA, RINxxOMA, ER measured along the way
+ 1.45e 11 Margin x
+ Ratio
+Target PAM4 SER ③ ? Block ER threshold ② Error Via ①? SRS ? ? Block
+For Receiver(Rx) Compliance Test RS in 802.3 OMA RS of DUT • BERT + A reference(typical) Tx+ Receiver DUT
+ • Block ER threshold depicts the Receiver Sensitivity (RS) Need
+ • A stressed Tx signal + Rx. DUT depicts Stressed RS IEEE P802.3dj September Interim feedback 8
+
+ Page 9
+
+Practical Issues, some answered, some still hanging
+
+ IEEE P802.3dj September Interim 9
+
+ Page 10
+
+Possible architectures of deploying 200G/L optics
+ With Legacy 100G/L electrical links
+
+ May not be friendly to the new Metrics, Likely be the testing setup for next year or two
+
+ 200G/LType I KP4 KP4 100G/L AUI 100G/L AUI
+
+ Should we assume same BERadded? possibly over pessimistic. users will not complain on the extra allowed margin.
+ Theoretically, the 100G/L generation is eligible for BlockER, but will ASIC or equipment be updated to support BlockER?
+
+ New Metrics describes the link between the two re timers, what is the assumption of BER for the 100G/L AUI link?
+
+ 200G/L Retimer RetimerType II KP4 KP4 100G/L 200G/L 200G/L 100G/L
+ C2C AUI AUI C2C
+
+ IEEE P802.3dj September Interim 10
+
+ Page 11
+
+Possible architectures of deploying 200G/L optics
+ With 200G/L electrical links
+ In CL174A: A PMD is expected to meet the block error ratio specification in 174A.6 with BERadded equal to 4x10 5
+ BERadded represents the total random BER allocated to other physically instantiated inter sublayer link in the PHY
+
+ Confirmed by logical and electrical experts:
+ 4x10 5 represents that of a two part 200G/L AUI architecture at both ends of the link, i.e. the worst case possible
+
+ 200G/LType I KP4 KP4 200G/L AUI 200G/L AUI
+
+ 200G/L Retimer RetimerType II KP4 KP4 200G/L 200G/L 200G/L 200G/L
+ C2C AUI AUI C2C
+
+ IEEE P802.3dj September Interim 11
+
+ Page 12
+
+Need feedback fromConsistency between new and legacy testing setup
+ Logical track
+
+ BERT This is how 200G/L optical specs are being tested and built on now
+
+ 200G/L
+ KP4 KP4 100G/L AUI 100G/L AUI
+
+ w/ BER
+ Is there approximation between the two methods?
+ Is there one to one projection of optical parameters?
+ • E.g. x dB of RS under the two different scale system
+ • Need to prevent a complete update to optical specs two years from now.
+
+ New Metrics Suggested
+ 200G/L
+ KP4 KP4 200G/L AUI 200G/L AUI
+
+ This could be how 200G/L optical specs being tested when the test instruments are ready
+ IEEE P802.3dj September Interim 12
+
+ Page 13
+
+What was used in practical manufacturing
+
+ This waterfall curve is important
+ BERT KP4 Need one for BlockER too, at least at
+ early stage Generate Pattern DUT module 2.4e 4 Report BER
+ Report FEC bin
+ Vendor Specific BER goal
+ Golden Tx
+ Vendor’s choice BER Margin
+ • Impossible to collect modules from all possible
+ manufacturers—Needed for interoperability RS ≤ RS in 802.3 OMA
+ • Impractical to test Rx against multiple designs
+ • DUT self loopback/ Golden Tx was commonly used
+ • RS and SRS combined provide good margin to • Vendor specific BER goal varies, 1e 6 being a typical value.
+ tolerate variations • RS in 802.3 holds to be the bar of interoperability
+ • FEC bin are also tested • The BER error floor
+ • In design stage and some manufacturing cases • Not yet captured by the spec in 802.3
+ • Helps to understand Error behavior • Commonly considered in the design of sub systems
+ • Helps to identify impairments • Incorporated in validation, qualification and manufacturing
+ • Possible to generate FEC bin Mask • Often mentioned in the discussion of 802.3 specs
+ IEEE P802.3dj September Interim 13
+
+ Page 14
+
+Need feedback fromSome more practical questions Logical track
+
+ 802.3 standardized metrics Vendor specific metrics
+ BER
+ Enhanced BER FEC bin
+ Error Floor
+ FEC bin mask – method dependent Block Error ratio
+ FEC codeword Error
+
+ Last and very importantly
+ What is the suggested data collection time? Largely impact cost/module
+ ( how to calculate, should it be different for 800GE and 1.6TE
+
+ User habit will not change easily.
+ If This TF deems certain change necessary, we should work on it and advertise it fast,
+ or we are writing things on paper without actual usage.
+
+ IEEE P802.3dj September Interim 14
+
+ Page 15
+
+Suggestion
+
+• This contribution raised a series of questions regarding the new
+ metric of data reliability, hoping to advance understanding between
+ the optics and the logic mathematics.
+• The authors believes more discussions on the new metrics are
+ needed when applying to 200G/L optical PMDs.
+• Gap between new and legacy metric system of optical PMDs exists
+ and needs to be written for reference, if the TF decide to follow
+ through with new metrics
+
+ IEEE P802.3dj September Interim 15
+
+ Page 16
+
+BACK UP SLIDES
+
+ IEEE P802.3dj September Interim 16
+
+ Page 17
+
+Changes in 200G/L
+One part AUI link
+
+ Tp2 Tp3
+ ASIC KP4 Inner Inner KP4 ASIC 200G/L 200G/L FEC FEC ① ④ ②
+
+ For Tx
+ • Module Tx + scope
+ • TDECQ/TECQ measured at Tp2 and Tp3 Scope ③
+ • Target PAM4 SER at ③to be discussed. Preferably one single value per FEC mode.
+ For Rx
+ • A typical module Tx commonly used in place of a reference Tx + the module Rx to be tested
+ • BERT needed. In practice, DSP could generate PRBS for testing conveniencenot sure if this still holds.
+ • Block Error Ratio(referred to as BlockER) defined in 174A.6. (not fully understand yet). But should be reported at ②.
+ • Should the encoder and decoder of inner FEC in the module be turned on when recording BlockER ?
+ • Does the BlockER require change of BERT or other equipment alike?
+ • BlockER doesn’t seem to have a straight forward relation to the target SER at ③used in Tx. Is it so?how to correlate the Tx and Rx performance, so
+ that we could say a Tx with TECQ=a & TDECQ=b is capable of closing the link.
+ • BlockER curve drawn using numbers reported at ②. Or FEC codeword error ratio at ②
+ • Can module vendors later build some kind of relation between metric at ①and BlockER @ ②, so they could simplify the testing de debugging.
+ • Will there be inner FEC codeword error ratio at ④?
+ • Inner FEC bin counter defined at ④, will it be used to measure optical link performance? How? Normative or informative? IEEE P802.3dj September Interim 17
+ • KP4 FEC bin reported at ②
+
+ Page 18
+
+Changes in 200G/L
+Two part AUI link
+
+ Tp2 Tp3
+ PMA Inner Inner PMA KP4 KP4 200G/L 200G/L FEC FEC ① ④ ② ASICASIC
+ ⑤
+
+ For Tx Scope ③
+ • Module Tx + scope
+ • TDECQ/TECQ measured at Tp2 and Tp3
+ • Target PAM4 SER at ③to be discussed. Preferably one single value per FEC mode.
+ For Rx
+ • A typical module Tx commonly used in place of a reference Tx + the module Rx to be tested
+ • BERT needed. In practice, DSP could generate PRBS for testing conveniencenot sure if this still holds.
+ • Block Error Ratio reported at ②.
+ • BlockER curve drawn using BlockER reported at ②, not exactly pre KP4 BER.
+ • Inner FEC bin counter defined at ④
+ • KP4 FEC bin reported at ⑤
+ • It seems Testing of BlockER need to assume certain 200G/L AUI link, correct? (applies to both one part and two part AUI link)
+
+ IEEE P802.3dj September Interim 18
+
+ Page 19
+
+Changes in 200G/L, with 100G/L AUI
+
+ Tp2 Tp3
+ Inner Inner 100G/L KP4 PMA PMA KP4 100G/L FEC FEC ① ASICASIC ④ ②
+ ⑤
+
+ For Tx Scope ③
+ • Module Tx + scope
+ • TDECQ/TECQ measured at Tp2 and Tp3
+ • Target PAM4 SER at ③to be discussed. Preferably one single value per FEC mode.
+ For Rx: first of all, do we use 200G/L methodology or 100G/L pre KP4 FEC
+ • A typical module Tx commonly used in place of a reference Tx + the module Rx to be tested
+ • BERT needed. In practice, DSP could generate PRBS for testing conveniencenot sure if this still holds.
+ • Block Error Ratio reported at ②, correct?
+ • BlockER curve drawn using BlockER reported at ②
+ • Pre KP4 BER as we know in 100G/L at ⑤
+ • Inner FEC bin counter defined at ④
+ • KP4 FEC bin reported at ⑤
+
+ IEEE P802.3dj September Interim 19
+
+ Page 20
+
+Sum = NT Sum = NE
+ Assume Random Error，
+
+ Optics AUI links Block error ratio KP4 decoder A e 4 + 0.4e 4 1.45e 11 Symbol Mux@PCS A=?
+ Optics AUI links Block error ratio KP4 decoder A e 4 + 0.4e 4 1.45e 11 Bit Mux@PCS A=?
+
+ Ref: https://arista.my.site.com/AristaCommunity/s/article/monitoring link quality using forward 
+ error correction fec data on arista switches Optics :Output at Optical Rx of interest
+ FEC CW Error Ratio = NE/NT
+
+ Steeper Roll off 1.45e 112.4e 4
+ Ratio
+ Ratio
+ Error
+ Error Pre KP4
+ Bit Block
+ RS in 802.3 OMA RS in 802.3 OMA RS of DUT RS of DUT IEEE P802.3dj September Interim 20
+
+ Page 21
+
+The missing Piece to connect Tx and Rx performance
+ To independently quantify the performance of Tx, Crucial for qualification and manufacturing
+
+ Tp2 DSP Tp3
+ BERT KP4 KP4 Inner BERT DSP EQ. ④ FEC
+ ① ②
+ BERT : Block Error Ratio Tester
+ TECQ TDECQ Ref. Scope EQ. ③
+
+ B depends on implementation of Rx Optics @ Rx put of module
+ OE, Inner FEC and EQ
+Block error ratio Optics @ ① Tx @④ Equalizer1.45e 11 A e 4 B e 4 and/or Inner FEC Say we agree on this
+ Build a Ref. (standard/universal) Rx Ref. Equalizer
+ Tx measured by ③ and/or Ref. Inner FEC C e 4
+ IEEE P802.3dj September Interim 21

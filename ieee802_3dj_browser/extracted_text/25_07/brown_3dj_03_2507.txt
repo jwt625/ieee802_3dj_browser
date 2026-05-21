@@ -1,0 +1,293 @@
+Editorial Team Comment Resolution Common Track
+
+ Page 1
+
+802.3dj D2.0
+ Comment Resolution
+ Common Track
+
+ Matt Brown (Alphawave Semi), 802.3dj Chief Editor
+ Adee Ran (Cisco), 802.3dj Electrical Track Lead Editor
+
+July 2025 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Introduction
+
+ ● This slide package was assembled by the 802.3dj editorial team to provide
+ background and detailed resolutions to aid in comment resolution.
+ ● Specifically, these slides are for the various common track comments.
+
+July 2025 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+July 2025 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Also the hierarchy 174A.9.1 and 174A.10.1 are unnecessary. These can be removed, the underlying
+ headings promoted. Some rewording is necessary. 174A – Subclause hierarchy
+
+ Current hierarchy: Comment 403
+ 174A.8 Error ratio tests for 200 Gb/s per lane ISLs <reword this one 
+ 174A.8.1 Block error ratio test methods using PMA based measurements <delete this one 
+ 174A.8.1.1 PMA block error ratio test configurations <promote heading level 
+ 174A.8.1.2 PMA block error counters <promote heading level 
+ 174A.8.1.3 PMA error histogram measurement <promote heading level 
+ 174A.8.1.4 Convolution of error histograms <promote heading level 
+ 174A.8.1.5 Error mask test method using PMA based measurements <promote heading level 
+ 174A.8.1.6 Block error ratio method for all lanes using PMA based measurements <promote heading level 
+ 174A.8.1.7 Block error ratio method for a single lane using PMA based measurements <promote heading level 
+ 174A.9 Error ratio tests for 800GBASE LR1 ISLs <reword this one 
+ 174A.9.1 Block error ratio test methods using Inner FEC measurements <delete this one 
+ 174A.10 Error ratio tests for a PHY <reword this one 
+ 174A.10.1 Block error ratio method using PCS based measurements <delete this one 
+
+ Proposed hierarchy:
+ 174A.8 Error ratio tests for 200 Gb/s per lane ISLs using PMA measurements
+ 174A.8.1 PMA block error ratio test configurations
+ 174A.8.2 PMA block error counters
+ 174A.8.3 PMA error histogram measurement
+ 174A.8.4 Convolution of error histograms
+ 174A.8.5 Error mask test method using PMA measurements
+ 174A.8.6 Block error ratio method for all lanes using PMA measurements
+ 174A.8.7 Block error ratio method for a single lane using PMA measurements
+ 174A.9 Error ratio tests for 800GBASE LR1 ISLs using Inner FEC measurements
+ 174A.9.1 Block error ratio test methods using Inner FEC measurements
+ 174A.10 Error ratio tests for a PHY
+ 174A.10.1 Block error ratio method using PCS measurements
+
+July 2025 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+July 2025 IEEE P802.3dj Task Force 5
+
+ Page 6
+
+174A — Error ratio figures
+ Comment 106, 292
+
+ 292 and 106 propose adding figures to help
+understand the context for each of the error ratio
+allocations.
+Note also, that 590 (in bucket 1) proposes to rename
+“network path” to “mac to mac path”.
+
+July 2025 IEEE P802.3dj Task Force 6
+
+ Page 7
+
+174A — Error ratio figures
+ Proposed generalized figure for MAC to MAC path
+ Relevant to 174A.3, 174A.4, 174A.5 (excluding 800GBASE ER1/ER1 20)
+
+ xMII Extender PHY PHY xMII Extender
+
+ AUI(s), AUI(s), AUI(s), AUI(s),
+ MII MII Electrical or optical medium MII MII (RS FEC) etc. (RS FEC) (RS FEC) etc. PMD PMD etc. (RS FEC) (RS FEC) etc. (RS FEC) MAC/RS MAC/RS
+ XS XS XS XS PCS PCS
+
+ XS to XS PHY to PHY (PCS to PCS) XS to XS
+ FLR < 0.1E 11 FLR < 6E 11 FLR < 0.1E 11
+
+ MAC to MAC path (Ethernet network path)
+ FLR < 6.2E 11
+
+July 2025 IEEE P802.3dj Task Force 7
+
+ Page 8
+
+174A — Error ratio figures
+ Proposed generalized figure for MAC to MAC path
+ Relevant to 174A.3, 174A.4, 174A.5 (for 800GBASE ER1/ER1 20)
+
+For 800GBASE ER1/ER1 20…
+Option 2 (above) was adopted in Draft 1.5.
+ Requires different figure
+D2.0 comment xxx proposes to adopt option (right)
+ Can use same figure as previous slide, if adopted
+These options were proposed in the following contribution:
+https://www.ieee802.org/3/dj/public/25 03/brown 3dj 04a 2503.pdf
+ July 2025 IEEE P802.3dj Task Force 8
+
+ Page 9
+
+174A — Error ratio figures
+ Comment 585
+
+Comment 585 proposes to change the FLR budgeting for 800GBASE LR1.
+The appropriate diagram can be used once that decision is made.
+Shown here for reference.
+
+ July 2025 IEEE P802.3dj Task Force 9
+
+ Page 10
+
+174A — Error ratio figures
+ Proposed figure for optical PHY types
+
+ PHY PHY
+
+ C2C AUI C2M AUI Optical fiber C2M AUI C2C AUI MII MII (RS FEC) PMA PMA PMA PMD PMD PMA PMA PMA (RS FEC) MAC/RS MAC/RS
+ PCS PCS
+
+ FEC FEC
+ C2C AUI C2M AUI Optical fiber C2M AUI C2C AUI MII MII (RS FEC) PMA PMA PMA PMD PMD PMA PMA PMA (RS FEC) MAC/RS Inner Inner MAC/RS
+ PCS PCS
+
+ C2C link C2M link PMD link C2M link C2C link BER limits assume errors
+ BER < 0.08E 4 BER < 0.24E 4 BER < 2.28E 4 BER < 0.24E 4 BER < 0.08E 4 are uncorrelated
+
+ PCS to PCS
+ CER < 1.45E 11, BER < 2.92E 4
+
+July 2025 IEEE P802.3dj Task Force 10
+
+ Page 11
+
+174A — Error ratio figures
+ Proposed figure for electrical PHY types
+
+ PHY PHY
+
+ Electrical medium C2C AUI C2C AUI MII MII (RS FEC) PMA PMA PMD (backplane, cable) PMD PMA PMA (RS FEC) MAC/RS MAC/RS
+ PCS PCS
+
+ C2C link PMD link C2C link BER limits assume errors
+ BER < 0.08E 4 BER < 2.76E 4 BER < 0.08E 4 are uncorrelated
+
+ PCS to PCS path
+ CER < 1.45E 11, BER < 2.92E 4
+
+July 2025 IEEE P802.3dj Task Force 11
+
+ Page 12
+
+July 2025 IEEE P802.3dj Task Force 12
+
+ Page 13
+
+ILT 178B — Adjacent service interface
+ Comment 123, 448
+
+ Proposal…
+
+ Add definition to 178B.3…
+ "Adjacent service interface – The inter sublayer service
+ interface between the PMD or AUI component and the
+ adjacent sublayer within the same device."
+
+ Change the note in 178B.14.2.1 to:
+ NOTE — For ILT in a PMD or an AUI component below
+ a PMA SIGNAL OK is received via the
+ IS SIGNAL.request primitive of the adjacent service
+ interface (see 178B.3). For ILT in an AUI component
+ above a PMA, the SIGNAL OK is received via the
+ IS SIGNAL.indication primitive of the adjacent service
+ interface (see 178B.3).
+
+July 2025 IEEE P802.3dj Task Force 13
+
+ Page 14
+
+July 2025 IEEE P802.3dj Task Force 14
+
+ Page 15
+
+DATA/TRAINING mode
+ Comments 191, 190, 192, 193, 195, 196, 198
+
+July 2025 IEEE P802.3dj Task Force 15
+
+ Page 16
+
+DATA/TRAINING mode
+ Comments 191, 190, 192, 193, 195, 196, 198, 163, 166, 177
+
+Suggested change in 179.8.2
+ Suggested change in 179.8.9
+
+Similar paragraphs should be added in other “PMD transmit function”
+subclauses 180.5.2, 181.5.2, 182.5.2, and 183.5.2.
+Example in 180.5.2:
+
+ Similar changes should be made in all instances of “DATA mode”.
+
+If ILT is added to coherent PMDs (175 and 187) then changes should be applied in 185.5.2
+and 187.5.2 too.
+
+Note that, in these PMDs, TRAINING mode does not use a PAM4 symbol stream; it has a
+different effect (send local pattern). Appropriate modifications should be made.
+
+ July 2025 IEEE P802.3dj Task Force 16
+
+ Page 17
+
+July 2025 IEEE P802.3dj Task Force 17
+
+ Page 18
+
+ILT state diagrams
+ Comments 459, 626
+
+July 2025 IEEE P802.3dj Task Force 18
+
+ Page 19
+
+ILT state diagrams
+ Comments 459, 626
+
+ Problem:
+
+ training status is defined as a per interface
+ variable (in 178B.14.2.1), but it appears in both
+ per lane and per interface state diagrams.
+ Formally there needs to be more than one
+ variable.
+
+ Note that the value READY is assigned only be
+ the per interface state diagram; READY is
+ equivalent to (all lanes are IN PROGRESS) and
+ (local rts is true).
+
+ Per lane state diagram Per interface state diagram
+
+July 2025 IEEE P802.3dj Task Force 19
+
+ Page 20
+
+ILT state diagrams
+ Comments 459, 626
+
+ Proposed changes:
+ Define a new variable in 178B.14.3.1 (Per lane variables): lane training status
+
+Use this new variable in the per lane state diagrams instead of training status.
+
+ For the per interface variable training status:
+
+Option A: keep it as a state diagram variable and change its Option B: delete its assignment from the per interface state diagram
+definition as follows: (Figure 178B 8), making it a non state diagram variable, and use the
+ following definition:
+
+ July 2025 IEEE P802.3dj Task Force 20
+
+ Page 21
+
+July 2025 IEEE P802.3dj Task Force 21
+
+ Page 22
+
+174A – terminology A related presentation has not been requested (yet).
+ Comment 52 However,The diagramthiscapturesslide providesthe variousan figure,entitiesupdateas definedsince presentedfor ILT in D2.0.to the ad hoc.
+ Provided to the editorial team by John D’Ambrosia.
+ This diagram is provided as a reference for discussion and as a proposed diagram to add
+ into Annex 178B.
+
+ As shown, the diagram includes two path types: XS to XS in an xMII extender and
+ PCS to PCS across a pair of PHYs and the medium between.
+
+July 2025 IEEE P802.3dj Task Force 22

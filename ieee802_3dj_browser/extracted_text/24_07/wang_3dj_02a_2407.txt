@@ -1,0 +1,149 @@
+Consideration on optical management for network maintenance
+
+ Page 1
+
+Consideration on optical management for
+ network maintenance
+
+ Weiqiang Cheng, China Mobile
+
+ Haojie Wang, China Mobile
+ Guangcan Mi, Huawei
+
+ Page 2
+
+Supporters
+
+ • Ruibo Han, China Mobile • Lijie Zhuang, Hengtong Group
+ • Ali Ghiasi, Ghiasi Quantum • Frank Chang, Source Photonics
+ • Aihua Liu, ZTE • Guangpeng Ma, Lumentum
+ • Chengbin Wu, ZTE • Fangchao Li, Tencent
+ • Paul Brooks, Viavi
+ • Huijun Sha, Viavi
+ • Xue Wang, H3C
+ • Auster Chen, Spirent
+ • Zhan Su, Ruijie Networks
+
+ 2
+
+ Page 3
+
+Background
+
+ • The 802.3dj task force has discussed optical AN and optical LT for sometime,
+ recognizing the requirements and benefit of automatic management of optical
+ PMDs with the new development of technology and use cases.
+ • Since 2023, the rapid development of large language models promote the
+ booming construction of AI infrastructure globally. Multiple telecom operators
+ and cloud service providers, including China Mobile, all have began construction
+ of AI Date Center with the scale over 10,000 GPU cards.
+ • High reliability is a crucial requirement for AI clusters. Automated management
+ of optical modules and network could contribute to enhancing the reliability of AI
+ clusters.
+ • Here we share our view on the necessity of OAN and OLT to support link
+ awareness and network management in the AI cluster as well as telecom
+ network.
+
+ 3
+
+ Page 4
+
+Automated management and intelligent networking
+
+• The large bandwidth required to move data within AI clusters, necessitates the use of the most
+ advanced interconnect technology such as 200G/L optical interfaces.
+ • A big series of optical PHY types are being defined
+ • Two FEC modes used by optical modules that have the same MDI, DRn vs DRn 2 and FR4 500 vs FR4
+ • With the large amount of optical modules deployed, it is anticipated that interop abruption occurs due to
+ mis use or shortage of correct module types
+
+• The Optical AN method proposed in brown 3dj 03a 2405 and brown 3dj 04a 2405 would allow
+ automate deployment of the optical modules and reduced engineering intervene
+ • Automated configuration of FEC modes
+ • Plug and play without having to hold the knowledge of all the module types, cost down on workers
+ • Eases supply management, use DRn 2 in place of DRn
+ • Expedites link up process
+ • Reduces link fault alert ratio
+
+ 4
+
+ Page 5
+
+Reliability of AI/ML network
+
+• A top priority of AI network is reliability. Depending on the training algorithm and network design, failure of one optical
+ link could require re do of hours of precedence work.
+• A recent survey performed by Tencent Cloud pointed out optical link down, i.e. optical module failure, being a major
+ source of network failure. Optical link faults occur with a failure rate of approximately 0.1% to 0.2%, that is close to one
+ link down alert per week.
+• For larger models using more computing resources and bigger network, the risk of optical link failure grows along.
+• Current network management has been quite manual and costly:
+ • LOS /Link failure reported, engineer sent in, fiber cleaned/module unplug and plugged multiple times, then the link miraculously
+ become up again or the module discarded and changed.
+• What is needed next to improve the reliability of the AI network
+ • Automated adjustment of Link performance, adapting to changed operation conditions.
+ • Prediction of failure, allowing “prepared” training interruption Failure rate of AI network with thousands of ports
+ • Remote management of link 16 1.00%
+ 12 12
+ 10 0.80% Fault proportion of different components 11
+ 6 0.60%
+ 6 4
+ 3.20% Receiver接收机 0.40%
+ 2.60% oDSPoDSP 0.17% 0.17% 1 0.14%
+ 0.60% PCBPCB 0.08% 0.06% 0.20%
+ 3.08% others其他 6.19 6.25 6.26 7.02 7.03 7.09 7.10 7.16 7.17 7.19
+ 4 0.00% Laser激光器 90.5…
+ Numbers of Faults故障数 故障率Fault rates Data from Tencent clould
+ Data from China’s vender
+
+ Page 6
+
+Optical layer awareness and management for high
+reliability
+
+ • Modern optical modules are capable of monitoring various performance factors, such as OMA level,
+ laser efficiency, and etc. Some status data depicts component aging. Some status data are being
+ shared to its host switch for network management. However, such information has only been used
+ locally, with the link partner kept blind from the other side, making it difficult to locate link failures
+ or optimize link performance.
+ • With the broadcasting function supported by OAN (brown 3dj 02 2401 and brown 3dj 03 2403)
+ and the expandable features of OLT , it is possible to extend the monitor and diagnostic to both
+ ends of the link and the media in between.
+ • Support of FEC modes and Ethernet rates could be shared.
+ • Optical loss in both direction can be shared.
+ • Warning of aging or other defects could be synchronized.
+ • These measures could facilitate better management of the network and build up its reliability.
+
+ 6
+
+ Page 7
+
+Telecom network also benefits from OAN and OLT
+
+ • FR and LR PMDs are used in IP Metro and backbone network, and 5G front haul network. Manual
+ maintenance in these use cases are costly and sometimes impossible. The difficulties described in the
+ contribution from Ulf parkholm 3dj 01 2403 is very much echoed here.
+ • China shows huge geographic diversity in population, economics, natural resources and infrastructure. These
+ also affects our network:
+ • Some links has better condition than others, e.g. newer fibers, newly spliced connectors, better managed
+ service plant
+ • Essentially lower power budget required
+ • Power is valuable in many places
+ • Automatically “down grade” the optical module could allow for saving in both energy and OPEX
+ • Bypassing convolutional inter leaver
+ • Even OMA adjustment as proposed in ghiasi 3dj 01a 2405
+ • Automatic parameter re adjustment after change occurred in link condition can only be facilitated by further
+ expanding and exploiting the adopted OLT baseline in ghiasi 3dj 01a 2405.
+
+ 7
+
+ Page 8
+
+Summary
+
+ • In this contribution, we identify the potential of OAN and OLT in facilitating
+ automated and intelligent management of the new AI clusters of CMCC
+ • The OAN and OLT function could also brings benefit to telecom network,
+ providing new ways of cost down in the over all networking expenses.
+
+ 8

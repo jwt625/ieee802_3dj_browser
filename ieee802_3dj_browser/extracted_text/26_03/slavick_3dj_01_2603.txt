@@ -1,0 +1,175 @@
+rts forward timer duration concern
+
+ Page 1
+
+rts forward timer
+duration concern
+
+ Jeff Slavick – Broadcom
+ Xuebo Wang – Huawei
+
+ 1
+
+ Page 2
+
+The concern is with rts forward timer min duration
+
+One side could go to FAIL while the other
+goes to PATH UP due to RTS asserting
+before recovery timer expires.
+
+ (10 90ms)
+
+ (20 30ms)
+
+ (100 200ms)
+
+ 2
+
+ Page 3
+
+A scenario
+
+Peer interfaces A and B are in ISL READY
+and TRAIN REMOTE states in Fig. 178B 10
+and WAIT ADJACENT in Figure 178B 9.
+
+ A B B
+
+ A
+
+ 3
+
+ Page 4
+
+A scenario
+
+Interface B transitions to ISL READY.
+
+ A B B
+
+ A B
+
+ 4
+
+ Page 5
+
+A scenario
+
+isl ready goes true once both interfaces are in ISL READY state.
+Both interfaces transition to SWITCH CLOCK state
+where the transmit clock reference is updated to a
+forwarded clock source
+ A B
+
+ A B A B
+
+ 5
+
+ Page 6
+
+A scenario
+
+Both interfaces lose local tf lock with the
+change in the peer transmit clock
+reference
+
+ A B A B
+
+ A B
+
+ 6
+
+ Page 7
+
+A scenario
+
+Interface A regains local tf lock
+
+Interface B does not regain local tf lock
+
+ A B A
+
+ A B
+
+ 7
+
+ Page 8
+
+A scenario
+
+forward rts timer expires for both
+interfaces A and B after 10ms.
+
+Both interfaces set local rts <= TRUE
+
+ A B A
+
+ B
+
+ A B
+ 8
+
+ Page 9
+
+A scenario
+
+local rts and remote rts are both TRUE.
+Interface A moves to PATH READY
+
+Interface B is still in RECOVERY.
+
+ A
+
+ B
+ A
+ A B
+ 9
+
+ Page 10
+
+A scenario
+
+Interface B moves to FAIL as its
+recovery timer expires without regaining
+local tf lock
+
+ B
+ A
+ A B
+ B 10
+
+ Page 11
+
+A scenario
+
+Interface A moves to PATH UP after
+propagation timer expires.
+
+The peer interfaces did not end up in the same place!
+(both should be in FAIL or PATH UP)
+
+ A
+ A B A B 11
+
+ Page 12
+
+Solution
+
+Change the minimum duration for forward rts timer to be 40ms
+ Which is larger than the maximum duration of the recovery timer.
+ If one sides enters FAIL, other follows due to squelch.
+
+ (40 90ms)
+
+ (20 30ms)
+
+ (100 200ms)
+
+ 12
+
+ Page 13
+
+Thank you
+
+ 13

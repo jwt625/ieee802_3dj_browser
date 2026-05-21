@@ -1,0 +1,251 @@
+200G/Lane KR Baseline for 802.3dj
+
+ Page 1
+
+200G/Lane KR Baseline for 802.3dj
+
+Mike Peng Li, Hsinho Wu, Masashi Shimanouchi, Itamar Levin, Ariel Cohen
+ Intel
+
+ Mar, 2024
+
+ 1
+ P802.3dj Mar 2024 1
+
+ Page 2
+
+Contributors and Supporters
+
+ Mike Dudek, Marvell
+
+ Bill Simms, Nvidia
+
+ 2
+ P802.3dj Mar 2024 2
+
+ Page 3
+
+Background
+
+• Progresses had been made in 802.3dj related to KR spec development[1]
+ – CRU BW and JTOL corner frequency had been set at 4 MHz
+ – DER 0 had been set to 2e−4 for KR and CR
+ – die to die insertion loss (IL) <= 40 dB at 53.125 GHz had been set for KR and CR
+ – COM reference die model and parameters had been set for KR, CR, AUI (C2M/C2C)[2]
+ – COM reference package model and parameters (Class A and B) had been set KR and CR[3]
+• Several 200G/Lane TCs had been demonstrated and related results had been published
+ [4],[5],[6],[7]
+• OIF/CEI 224G LR PAM4 spec draft had been developed[8]
+• It is the time to start developing the KR baseline for 802.3dj
+
+ P802.3dj Mar 2024 3
+
+ Page 4
+
+Methodologies
+• Start with the 802.3ck 100G/Lane KR spec [9]
+• Use the same test fixture related signal definitions (TP0, TP0V for TX, TP5, TP5V for RX)
+• Maintain BAUD independent TX/RX parameters when appropriate
+• Frequency/time scale for BAUD dependent TX/RX parameters
+• Validated and checked against available TC measurements and silicon/circuit
+ simulations/modeling over PVT and distributions
+• Leverage the OIF/CEI 224G LR PAM4 latest specification draft[9]
+ – Maintain the alignment when appropriate/possible
+ – Benefit the datacom, telecom, DC, AI/ML, and ecosystem at large
+
+ P802.3dj Mar 2024 4
+
+ Page 5
+
+Scope of the Baseline
+• TX parameter specifications
+ – no dependence on the reference RX EQ which are under development/to be matured
+• RX JTOL parameter specifications
+ – no dependence on the reference RX EQ which are under development/to be matured
+
+ P802.3dj Mar 2024 5
+
+ Page 6
+
+Proposed TX Spec at TP0v (Part1)
+
+ TBI
+ 106.25 ± 50 ppm
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+P802.3dj Mar 2024 6
+
+ Page 7
+
+Proposed TX Spec at TP0v (Part2)
+
+ TBD
+
+ TBD
+ TBD
+
+ TBD
+
+ TBD
+
+ TBD
+ J2.7u03 TBD
+ J2.7 TBD
+ 
+
+ J2.7u
+ Note that the change of J3u J2.7u is due to the DER 0 is
+P802.3dj Mar 2024 7
+ now 2e 4, while J3u is for DER 0 of 1e 4.
+
+ Page 8
+
+Proposed TX Spec at TP0v (Part3)
+
+ TBD
+
+ 80
+
+ TBD
+
+ TBD TBD
+
+ TBD
+
+ TBD
+
+ 0.005
+
+ 400
+
+ TBD
+
+P802.3dj Mar 2024 8
+
+ Page 9
+
+Proposed TX Spec at TP0v (Part4)
+
+ TBD
+
+ TBD
+ 80
+
+ TBD
+
+ TBD
+
+ 400 TBD
+
+ TBD
+
+ TBD
+
+ TBD
+
+ TBD
+
+P802.3dj Mar 2024 9
+
+ Page 10
+
+Proposed TX Spec at TP0v (Part5)
+• Signal to AC common mode noise ratio is calculated using the measurement method specified in 163.9.2.6
+ (with the following exception TBDs)
+
+ TBD
+
+ TBD
+
+ TBD
+
+ TBD
+
+ TBD
+
+ TBD
+
+ P802.3dj Mar 2024 10
+
+ Page 11
+
+Proposed RX Spec at TP5v (Part1)
+
+ 106.25 ± 100 ppm
+ 
+
+ TBD
+
+ TBD
+
+ Slide 13
+
+P802.3dj Mar 2024 11
+
+ Page 12
+
+Proposed RX Spec at TP5v (Part2)
+
+ TBD
+
+ TBD, see slide 13
+
+ TBD
+
+ J2.7u
+
+ TBD, see slide 13
+
+ TBD TBD, see slide 13
+
+P802.3dj Mar 2024 12
+
+ Page 13
+
+Proposed RX Spec at TP5v (Part3)
+
+ TBD
+
+P802.3dj Mar 2024 13
+
+ Page 14
+
+References
+
+[1] https://www.ieee802.org/3/dj/projdoc/KeyMotions 3dj 240125.pdf
+
+[2] https://www.ieee802.org/3/dj/public/24 01/lim 3dj 01 2401.pdf
+
+[3] https://www.ieee802.org/3/dj/public/23 11/lim 3dj 01a 2311.pdf
+
+[4] J. Kim et al, “A 224Gb/s DAC Based PAM 4 Transmitter with 8 Tap FFE in 10nm CMOS”, ISSCC, 2021.
+
+[5] A. Khairi “A 1.4 pJ/b 224 Gb/s PAM4 SERDES Receiver with 31 dB Loss Compensation “, ISSCC, 2022.
+
+[6] M. Cusmai et al., “A 224Gb/s sub pJ/b PAM 4 and PAM 6 DAC Based Transmitter in 3nm FinFET”, ISSCC, 2024.
+
+[7] D. Pfaff et al. “A 224Gb/s 3pJ/b 40dB Insertion Loss Transceiver in 3nm FinFET CMOS”, ISSCC, 2024.
+
+[8] oif2023.235.02
+
+[9] https://ieeexplore.ieee.org/document/9999414
+
+ P802.3dj Mar 2024 14
+
+ Page 15
+
+Thank You!
+
+ 15
+P802.3dj Mar 2024 15

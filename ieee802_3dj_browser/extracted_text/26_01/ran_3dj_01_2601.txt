@@ -1,0 +1,117 @@
+Editorial Team Comment Resolution Background Electrical Topics
+
+ Page 1
+
+802.3dj D2.3
+ Comment Resolution
+ Electrical Track
+
+ Adee Ran (Cisco), 802.3dj Electrical Track Lead Editor
+ Matt Brown (Qualcomm), 802.3dj Chief Editor
+ Adam Healey (BroadCom), 802.3dj electrical editor
+
+January 2026 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Introduction
+
+ ● This slide package was assembled by the 802.3dj editorial team to provide
+ background and detailed resolutions to aid in comment resolution.
+ ● Specifically, these slides are for the various electrical track comments.
+
+January 2026 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+TX noise model
+
+ Comment 39
+
+January 2026 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+TX noise model
+ Comment 39
+
+ Comment proposes to add a factor of 𝜎X 2 to the transmitter output noise
+ spectral density
+
+This factor was present in D1.3 but removed in response to comment 511 (see 8023dj D1p3 comments final id 250212)
+
+It was removed to make the noise model consistent with the definition of transmitter
+signal to noise and distortion ratio (SNDR)
+
+The transmitter output noise model is intended to represent impairments related to
+SNDR
+
+The SNDR definition does not include a factor of 𝜎X 2
+
+More importantly, the SNDR specification limits have been computed using the current transmitter output noise model
+(see comment 481 in 8023dj D2p0 comments final id v2 and the documentation referenced in that comment response)
+
+ January 2026 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+TX noise model
+ Comment 39 continued
+
+ Error in slide
+
+ Reference: healey 3dj 01 2411 slide 5
+
+January 2026 IEEE P802.3dj Task Force 5
+
+ Page 6
+
+TX noise model
+ Comment 39 continued
+
+ Addition of a factor of 𝜎X 2 to the transmitter output noise model would make it inconsistent with the definition of SNDR.
+
+ The consequence would be that transmitter model used to compute Channel Operating Margin (COM) would not be
+ consistent with transmitters that comply with the specification.
+
+ For the specification to be consistent, the 𝜎X 2 term would need to be added to the definition of SNDR, the SNDR limits
+ would need to be adjusted accordingly, and the COM SNRTX value may also need to be reconsidered.
+
+ Editors’ recommendation:
+ Reject.
+ The draft is self consistent as it is written.
+ The proposed change would introduce an inconsistency between the noise model and the definition of the impairment it is
+ intended to represent.
+ A consensus proposal including a self consistent set of changes could be considered during Standards Association ballot.
+
+January 2026 IEEE P802.3dj Task Force 6
+
+ Page 7
+
+Connector Delineation
+
+ Comment 57
+
+January 2026 IEEE P802.3dj Task Force 7
+
+ Page 8
+
+Topic
+ Comment 
+
+January 2026 IEEE P802.3dj Task Force 8
+
+ Page 9
+
+Topic
+
+ Comment 
+
+January 2026 IEEE P802.3dj Task Force 9
+
+ Page 10
+
+Topic
+ Comment 
+
+January 2026 IEEE P802.3dj Task Force 10

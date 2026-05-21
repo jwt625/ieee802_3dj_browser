@@ -1,0 +1,862 @@
+Update
+
+ Page 1
+
+802.3dj D2.0
+ Comment Resolution
+ Electrical Track
+
+ Adee Ran (Cisco), 802.3dj Electrical Lead Editor
+ Adam Healey (Broadcom)
+ Howard Heck (TE Connectivity)
+ Sam Kocsis (Amphenol)
+ Matt Brown (Alphawave Semi), Chief Editor
+
+July 2025 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+AC common mode
+
+ Comments 506, 504, 354, 507
+
+July 2025 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+AC common mode
+ Comments 506, 504, 354, 507
+
+July 2025 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+AC common mode
+ Table 178–6—Summary of transmitter specifications at TP0v
+ Comments 506, 504, 354, 507
+
+ Table 179–7—Summary of transmitter specifications at TP2
+
+VCMLF values: Table 176C–2—Transmitter electrical characteristics at TP0v
+●In clauses 178 & 179 – same as those of 802.3ck (162 & 163).
+●In Annex 176C – same as 802.3ck (120F)
+●In Annex 176D –
+ ○ Host output modified from 802.3ck (it was 32 mV) to match 179
+ (There are no AC CM tolerance specifications for the above)
+ ○ Module input is the same as 802.3ck (does not match host output)
+
+VCMFB values were all 80 mV in 802.3ck
+●For C2M host output, 85 mV adopted by ran 3dj 02 2405 (comment 186
+ against D1.0), but module input was not updated to match
+
+ Table 176D–2—Summary of host output specifications at TP1a
+
+ Table 176D–5—Summary of module input specifications at TP1a
+
+ July 2025 IEEE P802.3dj Task Force 4
+
+ Page 5
+
+AC common mode
+ Comments 506, 504, 354, 507
+
+Comment 354 suggest increasing the VCMLF limit to 0.02 V noting
+the decrease from the 802.3ck value.
+ ● VCMLF values were modified from 802.3ck by comment 399
+ against D1.2, with a detailed justification.
+
+Comment 507 addresses VCMFB mismatch between C2M module
+output and host input.
+ ● VCMFB reduction from 80 mV to 60 mV adopted by
+ ran 3dj 02 2405 (comment 186 against D1.0)
+ ● Host input was not updated to match.
+ ● The suggested remedy is to use 60 mV for both.
+
+ Table 176D–3—Summary of module output specifications at TP4
+
+ Table 176D–4—Summary of host input specifications at TP4a
+
+ July 2025 IEEE P802.3dj Task Force 5
+
+ Page 6
+
+AC common mode
+ Comments 506, 504, 354, 507
+
+Observations
+●C2M host specifications are based on CR assumptions with some modifications due to the higher host channel loss.
+●For VCMFB:
+ ○ Host output increase to 85 mV was adopted by ran 3dj 02 2405, the rationale was “Higher AC common mode noise can be allowed, since
+ there is no additional contribution from the cable and remote host”. Also, longer host channel can have increased mode conversion.
+ ○ Module input tolerance should match; Either increase module input tolerance to 85 mV, or decrease host output maximum back to 80 mV
+ ○ Module output decrease to 60 mV was adopted by ran 3dj 02 2405, the rationale was “it is measured closer to the transmittter, and the host
+ channel can cause large conversion to differential noise”
+ ○ Host input tolerance should match; Either decrease host input tolerance to 60 mV, or increase module output maximum back to 80 mV
+●For VCMLF the different values for PMDs (30 mV) and AUIs (32 mV) originate from 802.3ck
+ ○ The values were finalized by comments R1 29 (PMDs and host output), R2 20 (module output). The rationale was the different probabilities
+ at which the peak to peak is defined: 1e 4 for PMDs, 1e 5 for AUIs.
+ ○ In 802.3dj we specify VCMLF to a probability of 1e 7 for both PMDs and AUIs, so there should be no difference.
+ ○ However, based on the adopted response to comment 399 against D1.2, the VCMLF values for module outptut were halved.
+ ○ Recommend increasing to 32 mV everywhere except for module output and host input.
+●The reference for VCMLF in Table 178 6 is stale it should be 176D.8.1 as in all other tables.
+●Except for C2M, there are no receiver tolerance specifications. This is not new, but we may consider adding explicit specifications.
+
+ Editor’s recommendations:
+ ● For C2M module input, change VCMFB tolerance to 0.085 V (aligning with host output)
+ ● For C2M host input, change VCMFB tolerance to 0.06 V (aligning with module output)
+ ● Change VCMLF maximum output to 0.032 V for KR and CR (aligning with C2C and C2M host)
+ ● Change VCMLF tolerance to 0.032 V for C2M module inputs (aligning with host output)
+ ● In Table 178–6, change the reference from 179.9.4.1 to 176D.8.1
+
+ July 2025 IEEE P802.3dj Task Force 6
+
+ Page 7
+
+Reference impedance
+
+ Comments 59 62, 63, 64 66, 235, 236 239, 514, 595 599,
+ 606 618, 620 624
+
+July 2025 IEEE P802.3dj Task Force 7
+
+ Page 8
+
+Reference Impedance
+ Comments 59 62, 595 599, 606 608, 615 617, 620, 622, 624
+
+ C Clause SC
+ ERL
+ These comments all propose changing the
+ (21) 59, 595, 616 178 178.9.2.1.2
+ reference impedance R0 for ERL to 92.5 Ω 617 178 178.9.2.2
+ differential.
+ 596, 615 178 178.10.3
+
+ 60, 597, 620 179 179.9.4.7
+
+ 598 179 179.5.5
+
+ 61, 599, 622 179 179.11.3
+
+ 62, 606 176C 176C.6.3.5
+
+ 607 176C 176C.7.3
+
+ 608 176D 176D.8.2
+
+ 624 179B 179B.4.2
+
+July 2025 IEEE P802.3dj Task Force 8
+
+ Page 9
+
+Reference Impedance
+ Comments 63 66, 514, 609 614, 618, 621, 623
+
+ Measurement (11)
+
+ C Clause SC
+ These comments all propose changing the reference impedance
+ 63, 611 178 178.9.1
+ to 92.5 Ω differential (for non ERL measurements).
+ 618 178 178.10
+
+ 64, 612 179 179.9.3
+
+ 623 179 179.9.5.3
+
+ 621 179 179.11
+
+ 65, 613 179 179.11.1
+
+ 66, 614 176C 176C.6.2
+
+ 609 176D 17D.7.2
+
+ 610 178A 178A.1.3
+
+ 514 179B 179B.1
+
+July 2025 IEEE P802.3dj Task Force 9
+
+ Page 10
+
+Reference Impedance
+
+D2.0 values:
+●R0 = 50 Ω adopted during D1.0 comment resolution
+ ○ COM parameter table in all clauses
+●Rd = 46.25 Ω adopted during D1.0 comment resolution
+ ○ COM parameter table in all clauses
+●Reference impedance for differential specifications is 100 Ω since D1.0
+ ○ Exists in PMDs: 178.9.1, 179.9.3; cable assembly: 179.11.1; C2C:
+ 176C.6.2
+ ○ Not mentioned for KR channel (178.10) nor anywhere in Annex
+ 176D
+●Refer to slides 8 10 of
+ ran 3dj 01f 2406 comment resolution electrical.
+
+The numerous comments on this topic indicate a trend to change the
+reference impedance (R0) to 46.25 Ω.
+ This would make all RL/ERL measurements refer to the intended
+ characteristic impedance (which Rd is equal to).
+ IL will show lower ILD for impedance matched channels.
+
+ July 2025 IEEE P802.3dj Task Force 10
+
+ Page 11
+
+Reference Impedance
+ Comments 236 239
+
+COM differential output amplitude (4) These comments propose changing COM differential output amplitudes to
+ account for changing to 46.25 Ω reference impedance.
+ C Clause SC
+ ● Av from 0.385 V to 0.415 V
+ 236 178 178.10 ● Afe from 0.385 V to 0.415 V
+ ● Ane from 0.481 V to 0.608 0.611 V
+ 237 179 179.11.7.1
+
+ The current values were calculated (see ran 3dj 04a 2409 slide 20) as:
+ 238 176C 176C.7.1
+ Av: 2 Vf(min) Rd/(Rd+RL)=2 0.4 V 46.25/(46.25+50)=0.385 V
+ 239 176D 176D.7.2
+ Afe: Same as A v
+ Ane: 2 Vf(max) Rd/(Rd+RL)=2 0.5 V 46.25/(46.25+50)=0.481 V
+
+ Where RL is the load impedance (50 Ω for scopes, where vf is measured).
+
+ The calculation for the proposed values is unclear. Note also that there are no
+ comments proposing to change the scope termination impedance, and it seems
+ unlikely that this will happen.
+
+ July 2025 IEEE P802.3dj Task Force 11
+
+ Page 12
+
+Reference Impedance
+ Comments 59 66, 236 239, 514, 595 599, 606 609, 611 618, 620 624
+
+Editorial team recommendation:
+ ● Change reference impedance for all ERL measurements to 92.5 Ω differential
+ (add explicit statement in the ERL subclauses).
+ ● Change reference impedance for frequency domain measurements (IL,
+ RLCD, RLDC, RLCC) to 92.5 Ω diff., 23.125 Ω CM. Specify for both PMDs
+ and channels/cable assemblies.
+ ● Specify that transmitter time domain measurements are made with a 50 Ω
+ single ended load.
+ ● Change R0 in all COM model tables to 46.25 Ω. No change in Av, Ane, Afe.
+ ● Implement in 178, 179, 176C, 176D, as appropriate.
+
+July 2025 IEEE P802.3dj Task Force 12
+
+ Page 13
+
+Comments 235 and 610
+
+Comment 610 suggests changing the reference
+impedance defined in 178A.1.3 from 100 Ω to 92.5 Ω
+
+Comment 235 suggests adding to Annex 178A
+equations that change the s parameter port reference
+impedance. No justification is provided.
+
+However, it is observed that:
+● The reference impedance for the measured
+ channel s parameters must agree with the value
+ of the single ended reference resistance
+ parameter R0
+● Equations proposed in 235, or their equivalent,
+ would be useful to describe how to convert the
+ s parameter reference impedance to a value that
+ agrees with R0
+● This would allow a clause or annex to define
+ whatever reference impedance is desired without
+ requiring changes to Annex 178A
+
+ Editor’s recommendation:
+ ● Response to comment 235: Implement the changes
+ shown with editorial license.
+ ● Resolve comment 610 with the response to comment
+ 235.
+
+ July 2025 IEEE P802.3dj Task Force 13
+
+ Page 14
+
+SNDR
+
+ Comments 481, 351, 736, 737, 355, 356, 414, 542
+
+July 2025 IEEE P802.3dj Task Force 14
+
+ Page 15
+
+dSNDR/Reference SNDR
+ Comments 351, 736, 737, 355, 356, 414
+
+July 2025 IEEE P802.3dj Task Force 15
+
+ Page 16
+
+dSNDR/Reference SNDR
+ Comments 481, 542
+
+ Source: healey 3dj 01 2411, slide 5
+
+ If we replace dSNDR with SNDR, there will be no need for an example test fixture.
+
+July 2025 IEEE P802.3dj Task Force 16
+
+ Page 17
+
+Reference SNDR
+ Comments 481, 351, 736, 737, 355, 356, 414, 542
+
+CR
+ ● Promote 179.9.4.5.1 (Measured SNDR) into 179.9.4.5 (Difference
+ signal to noise and distortion ratio), renaming as required.
+ ● In 179.9.4.5, add a table based on healey 3dj 01 2411 slide 5, adding
+ preset 6 with a limit of 31 dB. Add text noting that the limits are consistent
+ with the values in Table 179 18.
+ ● Delete 179.9.4.5.2 (Reference channel transfer function) and 179.9.4.5.3
+ (Reference SNDR).
+ ● Change the specification in Table 179 7 to SNDR with “Value” referring to
+ the new table.
+KR/C2C
+ ● Change the specifications in Table 178 6 and Table 176C 2 to SNDR with
+ “Value” referring to the new table.
+ ● Delete 178.9.2.7 and refer to 179.9.4.5 instead in in Table 178 6.
+AUI C2M
+ ● Change the specifications in Table 176D 2 and Table 176D 3 to SNDR with
+ “Value” referring to the new table. Editor’s recommendation:
+ ● In 176D.8.7, delete the first and second dashed items from the lists of ● Implement the changes listed on this
+ exceptions for both host output and module output. slide with editorial license.
+
+ July 2025 IEEE P802.3dj Task Force 17
+
+ Page 18
+
+ITOL & min channel loss for KR/C2C
+
+ Comments
+
+July 2025 IEEE P802.3dj Task Force 18
+
+ Page 19
+
+COM Quantization noise
+
+ Comments 243 253 (method)
+ Comments 254 261 (parameter values)
+
+July 2025 IEEE P802.3dj Task Force 19
+
+ Page 20
+
+COM quantization noise method (comments 244 to 253)
+
+ References:
+ [1] IEEE P802.3dj May 2025 Task Force interim meeting shakiba 3dj 01b 2505
+ [2] Attachment to D2.0 comment 243 8023dj D2p0 comment 243 attachment
+
+From minutes 3dj 2505 unapproved Comment 243
+
+ Straw Poll 1:
+ For the quantization noise modeling in COM Annex 178A, I prefer
+ the direction of:
+ A. no change
+ B. direct method (e.g. shakiba 3dj 01a 2505, slide 5 & 15)
+ C. need more information/something else
+ D. abstain
+ (choose one)
+ Results: A: 14, B: 28, C: 8 , D: 10
+
+ ● Support for adding a quantization noise model indicated in May 2025 interim meeting straw poll 1.
+ ● Accompanying document referred to in comment 243 is reference [2].
+ ● Need agreement on values for new parameters.
+
+July 2025 IEEE P802.3dj Task Force 20
+
+ Page 21
+
+COM quantization noise parameter values (comments 254 261)
+
+ Reference:
+ [3] 26 June 2025 IEEE P802.3dj Joint Electrical/Logic/Optics ad hoc shakiba 3dj adhoc 01b 250626
+
+ Parameter Draft 2.0 [3] Option 1 [3] Option 2 [3] Option 3.a [3] Option 3.b [3] Option 4
+ (no change) [2] slides 15 18
+
+ 7.4e 9 Cl. 178
+ 7.4e 9 Cl. 179
+ One sided noise spectral 4.6e 9 An.
+ 1e 8 5e 9 5e 9 7.5e 9 1e 8
+ density, eta 0 176C
+ 2.4e 9 An.
+ 176D
+
+ 5.48 Cl. 178
+ Noise equivalent 5.48 Cl. 179
+ n/a 6 6 6 6
+ quantization bits, N qb 6.08 An. 176C
+ 6.37 An. 176D
+
+ (2 x DER 0)
+ 4e 4 Cl. 178
+ Quantization clip
+ n/a 4e 4 Cl. 179
+ probability, P qc
+ 1.34e 5 An. 176C
+ 4e 5 An. 176D
+
+From 3dj adhoc Straw Polls 250626 Straw Poll 2:
+ For the modeling of quantization noise in COM Annex 178A, I prefer proposed eta 0
+ Straw Poll 1: and N qb values (CR/KR, C2M, C2C) in shakiba 3dj adhoc 01b 250626 (page 15)
+ For the modeling of quantization noise in COM Annex 178A, I would support the (chicago rules)
+ proposed Option 3.a or Option 3.b eta 0 and N qb values (CR/KR, C2M, C2C) in A. option 3a
+ shakiba 3dj adhoc 01b 250626 (page 15) B. option 3b
+ Y: 21 N: 1 NMI: 2 A: 11 C. abstain
+ Results: A: 6, B: 17, C: 12
+
+ July 2025 IEEE P802.3dj Task Force 21
+
+ Page 22
+
+COM quantization noise recommendations
+
+ Editor’s recommendations:
+ ● Resolve comment 243 as follows
+ ○ Implement the changes in 8023dj D2p0 comment 243 attachment slides 3 to 14 with editorial license
+ ○ Add new parameters to, and update existing parameters in, the COM tables in Clause 178, Clause 179, Annex 176C, and
+ Annex 176D with the values from Option 3.b in shakiba 3dj adhoc 01b 250626
+ ● Resolve comments 244 to 261 with the response to comment 243.
+
+July 2025 IEEE P802.3dj Task Force 22
+
+ Page 23
+
+KR link diagram
+
+ Comments 640, 303, 92, 304, 302
+
+July 2025 IEEE P802.3dj Task Force 23
+
+ Page 24
+
+KR Link Diagram
+ Comments 640, 303, 92, 304, 302
+
+July 2025 IEEE P802.3dj Task Force 24
+
+ Page 25
+
+KR Link Diagram
+ Comments 640, 303, 92, 304, 302
+
+ Proposed changes to 178.8.1/Figure 178 2.
+ ●92: Add the ILT function & SIGNAL OK
+ above PMD function.
+ ●302: Label “Die to package interface at
+ TP0d. Also apply to Figure 176C 2.
+ ●303: Show channel going from TP0 to TP5.
+ Add “MDI” at TP0 & TP5. (and in Figure
+ 176C 2)
+ ●304: Change label on die at left from
+ ‘device’ to ‘die’.
+ ●640: Change subclause title. Add sentence
+ to 1st paragraph stating that the PMD is
+ specified at TP0v & TP5v.
+ ○Note: the MDI is specified at TP0 & TP5 Editor’s recommendations: Implement the suggested changes
+ (ref 178.11). with the exception that “device” not not be changed to “die.”
+
+July 2025 IEEE P802.3dj Task Force 25
+
+ Page 26
+
+Updated figures and text. KR Test Fixture Diagrams
+ Comment 306 5
+
+ 1
+
+ 4
+
+ 2
+
+ 3
+
+ 1
+ 2
+ 3
+ 4
+
+ 5
+
+Editor’s recommendations: Implement the suggested remedy as shown
+in the updated figures and text on the right hand side of this slide.
+
+ July 2025 IEEE P802.3dj Task Force 26
+
+ Page 27
+
+KR SCMR
+
+ Comment 48
+
+July 2025 IEEE P802.3dj Task Force 27
+
+ Page 28
+
+SCMR
+ Comment 48
+
+ The comment proposes to align SCMR
+ (eq 178 1) with SNDR (eq 179 9)
+
+ (179 9)
+
+ (179 7)
+
+ (179 8)
+
+ (178 1)
+
+ Change to
+
+ ran 3dj 01f 2406.pdf
+ Editor’s recommendation: Implement the suggested remedy.
+
+July 2025 IEEE P802.3dj Task Force 28
+
+ Page 29
+
+Amplitude tolerance
+
+ Comments 410, 667
+
+July 2025 IEEE P802.3dj Task Force 29
+
+ Page 30
+
+Amplitude tolerance
+ Comment 410 Proposed change (modified from the original response)
+
+ Additional text taken from the ITOL subclause, plus
+ a reference to the test method of 174A.8.
+
+July 2025 IEEE P802.3dj Task Force 30
+
+ Page 31
+
+The comment suggests clarifying that the amplitude Amplitude tolerance
+ tolerance requirement does not mean the receiver has
+ Comment 667 to tolerate the maximum transmitter output voltage at
+ its input (referring to the presentation ran 3dj 03 2503).
+
+ In addition, it suggests aligning the amplitude tolerance text
+ to that of Annex 176D (addressed by comment 667),
+ which is phrased as a specific test (pattern generator, etc.).
+
+ Assuming the response to 667 is adopted, such alignment
+ would require some changes due to the existence of a
+ cable assembly between the Tx and Rx.
+
+ Existing text in 179.9.5.2:
+
+July 2025 IEEE P802.3dj Task Force 31
+
+ Page 32
+
+Existing text in 179.9.5.2
+ Amplitude tolerance
+ Comment 667
+
+ Proposed replacement text, based on 176D.8.11. Differences are highlighted.
+
+Depending on the resolution of
+ 666, the NOTE may also need
+to refer to the “initialize” value as
+in 176D.8.11.
+
+ July 2025 IEEE P802.3dj Task Force 32
+
+ Page 33
+
+CR host classes
+ C2C package classes
+
+ Comments 370, 372, 373, 362
+
+July 2025 IEEE P802.3dj Task Force 33
+
+ Page 34
+
+CR host classes
+ Comment 370, 372
+
+ …
+
+July 2025 IEEE P802.3dj Task Force 34
+
+ Page 35
+
+CR host classes
+ Comment 370, 372
+
+July 2025 IEEE P802.3dj Task Force 35
+
+ Page 36
+
+CR host classes
+ Comment 370, 372
+
+The comments suggest adding references
+to Table 179A 1 in two places. However, this
+table is not a definition or specification of the
+host classes it is only an informative
+recommendation for host design.
+
+The host output specifications (Table 179 7)
+and the COM partial host model parameters
+(Table 179 17) are normative, and should
+not refer to this table.
+
+The overview in 179.1 provides the context
+of having three host classes and their
+combinations with cable assembly classes.
+
+ Editor’s recommendation: reject both comments.
+
+ July 2025 IEEE P802.3dj Task Force 36
+
+ Page 37
+
+CR host classes
+ Comment 373
+
+ The table was added by the response to comment 92 against D1.2
+ (See slide 7 in ran 3dj 02a 2411)
+ The values were chosen such that:
+ ILdd(Partial host channel) + ILdd(reference MTF) = ILdd(TP0d to TP2)
+
+July 2025 IEEE P802.3dj Task Force 37
+
+ Page 38
+
+C2C package classes
+ Comment 362
+
+ …
+
+The existence of two package classes is stated in the last paragraph of Table 176C 7, mentioned in the suggested remedy, contains reference
+176C.3. package model parameters. It is not a definition/specification of the
+ package classes and should not be referenced.
+
+ Similar text appears in 178.1, the “Overview” subclause.
+ It makes sense to move this text into the overview 176C.1.
+ Editor’s recommendation:
+ ACCEPT IN PRINCIPLE.
+ Move the last paragraph of 176C.3 to 176C.1, with editorial license.
+
+ July 2025 IEEE P802.3dj Task Force 38
+
+ Page 39
+
+ERL Tfx
+
+ Comments 139, 361
+
+July 2025 IEEE P802.3dj Task Force 39
+
+ Page 40
+
+ERL Tfx
+ Comments 139, 361
+
+ This comment is specifically about the span of Tfx in a cable
+ assembly test fixture (aka MCB).
+
+ This comment seems to address both MCB and HCB.
+
+July 2025 IEEE P802.3dj Task Force 40
+
+ Page 41
+
+ERL Tfx
+ Discussion points:
+ Comments 139, 361 ●ERL for cable assembly / module should include
+ anything that is not included in the host.
+ ●For host ERL: “the test fixture delay is defined as the
+ Possible time gating options in an MCB/CATF: propagation delay between the test connector and the
+ host facing connection, excluding the mating interface
+ discontinuity”
+ ○ The receptacle is excluded from Tfx, thus included
+ in the host
+
+ Tfx
+
+A: MCB connector pads (Top of Figure 179A–1)
+B: Receptacle mating point
+(Cable/HCB pads/Gold Fingers)
+
+C: Somewhere else? (from Figure 179A–1)
+ ●Option A would make the ERL dependent on the MCB’s
+ receptacle
+ ○ But Tfx is relatively well defined and easy to measure
+ ●Option B would reduce the dependence
+ ○ Measurement of Tfx may require mating the MCB to a
+ cable or HCB
+
+ July 2025 IEEE P802.3dj Task Force 41
+
+ Page 42
+
+ERL Tfx
+ Comments 139, 361
+
+ Editor’s recommendations (based on option B):
+
+ In 179.11.3, change from:
+ “The test fixture delay is defined as the propagation delay between the test connector and the
+ cable facing connection, excluding the mating interface discontinuity”
+ To:
+ “The test fixture delay is defined as the propagation delay between the test fixture’s coaxial
+ connector and the mating point with a cable assembly or a TP2 or TP3 test fixture”.
+
+ In 176D.8.2 change from:
+ “For module input and output ERL, the test fixture delay is defined as the propagation delay
+ between the test connector and the module facing connection, excluding the mating interface
+ discontinuity.”
+ To:
+ “For module input and output ERL, the test fixture delay is defined as the propagation delay
+ between the test fixture’s coaxial connector and the mating point with a module or an HCB”.
+
+ Change other instances of “test connector” to “test fixture’s coaxial connector”.
+
+July 2025 IEEE P802.3dj Task Force 42
+
+ Page 43
+
+CR Test Fixture
+
+ Comments 658,289,594,601,513,512,600
+
+July 2025 IEEE P802.3dj Task Force 43
+
+ Page 44
+
+CR Test Fixture
+ Comments 658 CR Test Fixtures are meant to be used to measure and
+ assess cable assembly compliance, Clause 179.
+
+ Discussion points:
+ ●Is the text “Paddle / Wire Termination” in the Figure
+ clear, and useful?
+
+MCB connector pads (Top of Figure 179A–1)
+
+MDI receptacle interface
+
+Receptacle mating point
+(Cable / HCB pads / Gold Fingers)
+
+Ambiguous Test Point
+
+Paddlecard / DAC wire termination
+
+ July 2025 IEEE P802.3dj Task Force 44
+
+ Page 45
+
+CR Test Fixture
+ Comments 289, 594, 601, 513 CR Test Fixtures are meant to be used to measure and
+ assess cable assembly compliance, Clause 179.
+
+ Annex 179A is informative and Annex 179B is normative
+
+ The Figures to the left are in Annex 179A,
+ while the equations that derive 5.95dB and 3.8dB are in
+ Annex 179B
+
+ Discussion points:
+ ●It is critical that CR test fixtures are quantifiable and
+ have consistent quality across implementations. We
+MCB connector pads (Top of Figure 179A–1)
+ have introduced a new way of allocating budget in 3dj.
+MDI receptacle interface
+ Is this working?
+Receptacle mating point
+(Cable / HCB pads / Gold Fingers) ●Would Eq. 179B 2 be better suited for Annex 179A?
+
+Ambiguous Test Point
+
+Paddlecard / DAC wire termination
+
+ July 2025 IEEE P802.3dj Task Force 45
+
+ Page 46
+
+CR Test Fixture
+ Comments 513, 512, 600 CR Test Fixtures are meant to be used to measure and
+ assess cable assembly compliance, Clause 179.
+ (Bottom of Figure 179A–1)
+ Annex 179A is informative and Annex 179B is normative
+
+ The Figures to the left are in Annex 179A,
+ while the equations that derive 5.95dB and 3.8dB are in
+ Annex 179B
+
+MCB connector pads
+
+ MDI receptacle interface
+
+ Receptacle mating point
+ (Cable / HCB pads / Gold Fingers)
+
+ Ambiguous Test Point
+
+Discussion points:
+●Is a process that requires both an MCB and an HCB (MTF)
+ any better at providing a requirement for an MCB or HCB
+ independently?
+●How should we address nomenclature like “gold fingers”
+ and “fixture printed circuit board”
+
+ July 2025 IEEE P802.3dj Task Force 46
+
+ Page 47
+
+ILcd/ILdc
+
+ Comments 503, 516
+
+July 2025 IEEE P802.3dj Task Force 47
+
+ Page 48
+
+ILcd/ILdc
+ Comments 503
+
+July 2025 IEEE P802.3dj Task Force 48
+
+ Page 49
+
+ILcd/ILdc
+ Comments 516
+
+July 2025 IEEE P802.3dj Task Force 49
+
+ Page 50
+
+<topic 
+
+ <Comments 
+
+July 2025 IEEE P802.3dj Task Force 50
+
+ Page 51
+
+<TOPIC 
+ Comment 
+
+July 2025 IEEE P802.3dj Task Force 51

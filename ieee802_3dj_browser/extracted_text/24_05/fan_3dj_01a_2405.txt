@@ -1,0 +1,101 @@
+Fiber transmission experimental test of an 800G LR4 OSFP module
+
+ Page 1
+
+IEEE P802.3dj Interim, 13 16 May 2024
+
+Fiber transmission experimental test of
+ an 800G LR4 OSFP module
+ Qirui Fan(1), Xiang Liu(1), Tao Gui(2), Frank Chang(3), Mingqing Zuo(4)
+ (1)Huawei Hong Kong Research Center, China; (2)Huawei, China;
+ (3)Source Photonics, USA. (4)CMCC, China.
+
+ Page 2
+
+Introduction
+
+ In recent 802.3dj adhoc meetings, the management team called
+ for contributions to up to date experimental confirmation of the
+ CD tolerance based on real 800G pluggable modules
+ implementing 226G/Lane optics.
+
+ In this contribution, we report the experimentally measured CD
+ tolerance with FFE equalization using one commercial 800G LR4
+ OSFP module.
+
+ Page 3
+
+800G LR4 Transmission Test Setup
+
+ (VOA is not included in the picture) We scanned the input power to the receiver from
+ Receiver 5 dBm to 9 dBm to determine the receiver
+ sensitivity at a pre FEC of BER=4.85E 3.
+
+ One of two 10 km G.652
+ fibers, whose ZDWs are
+ 1301nm and 1324 nm.
+
+ DEMUX
+
+ OSFP 800G LR4 module
+
+ OSFP 800G LR4 module
+
+ Page 4
+
+800G LR4 OSFP Performance without CD
+
+ L1 L0
+ ER：4.458 ER：4.432
+ TECQ：1.82 TECQ：1.63
+
+ L2 L3
+ ER：4.579 ER：4.477
+ TECQ：1.58 TECQ：1.56
+
+ Page 5
+
+The Experiment Results with CD
+ rodes 3dj 01a 2403, attached in Liaison IEEE 802d3 to ITU 3dj 2403 , states the CD range limit of
+ 28 ps/nm with FFE by simulation, which is consistent with simulation results in
+ kuschnerov 3df 02 221012, showing 28 ps/nm CD range at 1.5dB sensitivity penalty.
+ Simulation: Experiment:
+ kuschnerov 3df 02 221012 113Gbaud (226Gb/s per channel) OSFP 800G LR4 Tx
+ and custom ROSA with FFE equalization only
+
+ 27.8 ps/nm
+
+ 28ps/nm
+
+ The new experimental results report the 28ps/nm CD range@1.5dB penalty, which is close to the
+ simulated ranges in kuschnerov 3df 02 221012 and rodes 3dj 01a 2403
+
+ Page 6
+
+The Experiment Results with CD cont'd
+
+ Wavelength 1295 nm 1300 nm 1305 nm 1309 nm
+
+ Dispersion(1) 31 5.1 25.8 1.6 21 2.4 15.5 6.4 (ps/nm)
+
+ Penalty(2) NA(3) 0.55 2.65 0.35 0.99 0.43 0.14 1.96 (dB)
+
+ (1) There two dispersion values for each wavelength channel are corresponding to two 10 km G.652 fibers
+ whose ZDWs are 1324 nm and 1301 nm, respectively.
+ (2) The sensitivity penalty is measured w.r.t. the case of CD=0.
+ (3) Dispersion of 31 ps/nm@1295nm leads to a raw BER that is above the pre FEC threshold of 4.85E 3.
+
+ Page 7
+
+Conclusion
+
+ Based on a commercial OSFP 800G LR4 module, we have conducted
+ experiments to measure its CD range limit with FFE equalization.
+
+ The measured CD tolerance of 28ps/nm is consistent with the
+ simulated ranges reported in kuschnerov 3df 02 221012 and
+ rodes 3dj 01a 2403.
+
+ This contribution is for information only.
+
+ Thankyou!

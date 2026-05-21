@@ -1,0 +1,461 @@
+Host channel model and parameters
+
+ Page 1
+
+Host channel model and
+ parameters
+ Adee Ran, Cisco
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 1
+
+ 
+
+ Page 2
+
+Introduction
+
+ • We have three host loss designations for CR ports (clause 179) with
+ adopted loss budgets
+ • The host channel loss for C2M (Annex 176E) is still in debate
+ • We do not have reference host channel models for any of these
+ • As a result, COM for cable assemblies is not defined
+ • Reference receiver parameters are moving targets
+ • Many of the PMD/AUI specifications depend on the reference host
+ channels
+ • As a result, we have many TBDs
+ • A host model is a key ingredient
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 2
+
+ 
+
+ Page 3
+
+Goals
+
+ • Suggest host channel model parameters (sets).
+ • Enable running COM for CR channels.
+ • Enable moving forward with host output parameters.
+ • Have the discussion start with some initial values.
+ • “All models are wrong, but some are useful” (George Box)
+ • TBDs do not constitute a very useful model.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 3
+
+ 
+
+ Page 4
+
+What do we have
+
+ From tracy 3dj 01a 2311, slide 12
+ “Move to adopt the host and cable assembly insertion loss budgets
+ proposed in the magenta box “proposed baseline content” in
+ tracy 3dj 01a 2311, slide 12”
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 4
+
+ 
+
+ Page 5
+
+What do we have
+
+ From lim 3dj 01 2401, slide 8
+
+ From lim 3dj 01a 2311
+ “Move to adopt the proposed Class A and Class B package
+ parameters in lim 3dj 01a 2311 slides 8 9 for 200G/lane
+ backplane and copper cable PHYs as a baseline proposal”
+
+ From benartsi 3dj 01 2401
+ “adopt the updated parameter values for Class B packages per
+ benartsi 3dj 01 2401 slide 7”
+
+ No model adopted for C2M host
+ (But we should assume similar device and package models)
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 5
+
+ 
+
+ Page 6
+
+Proposed MCB transmission line and MTF loss
+
+ From sekel 3dj elec 01a 240620 slide 4
+ (not adopted yet)
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 6
+
+ 
+
+ Page 7
+
+What’s in the host, what’s not
+ (Example, cartoon, not to scale)
+
+ TP2/
+ Already adopted! TP1a
+ Host Device
+ Connector Package
+ HCB
+ BGA Connector
+ transition transition
+ PCB trace
+ TP0d
+ TP1 Host
+ Connector
+
+ Coaxial Cable assembly
+ Connector
+ MCB
+
+ 2.7 dB
+ This part needs to be modeled! (proposed)
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 7
+
+ 
+
+ Page 8
+
+Host channel model used in previous CR clauses
+
+ Host channel model parameters in Annex 178A
+
+ The parameters in Table 162 21 are the most
+ recently used.
+ The transmission line parameter values can be re 
+ used in Clause 179 and Annex 176E.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 8
+
+ 
+
+ Page 9
+
+Host channel model for COM
+
+ • COM host channel model should include:
+ • Package (class A or B) with specific parameters (currently TBD)
+ • BGA ball (modeled as lumped capacitance, 0.04 pF adopted)
+ • BGA transition (currently modeled as lumped capacitance C0 TBD)
+ • Trace (currently TBD)
+ • No connector via (C1=0)
+ • Such that:
+ • With addition of MCB trace and via loss (assumed 2.7+0.8=3.5 dB)…
+ • We get the adopted host budgets from tracy 3dj 01a 2311
+ • Adding the MTF ILdd (assumed 9.25 dB), we get the TP0d TP2 ILdd
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 9
+
+ 
+
+ Page 10
+
+COM host channel ILdd
+
+ Host type X Y=X 2.7 dB Z=Y+9.4 dB
+ Max host channel ILdd COM Host model ILdd TP0d to TP2/TP1a
+ CR Host low 6.5 3.8 13.2
+ CR Host nominal 11.5 8.8 18.2
+ CR Host high 16.5 13.8 23.2
+ C2M host 27.3 24.6 34
+ C2M host ILdd has not been adopted; these are
+ placeholder values in preparation for a future proposal.
+
+ In C2M this host model is not used for COM, but it is This is not the die to die loss! the full channel
+ used for the host input test calibration. depends on module structure and its loss can
+ It will also be important for deriving Tx specifications. deviate from this value.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 10
+
+ 
+
+ Page 11
+
+How to achieve the target IL
+
+ • The next slides show a few options that achieve the adopted maximum host loss
+ (ILdd, not fitted).
+ • None of the options was correlated with any board design.
+ • These should be considered as a starting point for calculating COM and for transmitter
+ output specifications.
+ • Refinements may be applied using future comments.
+ • Whether there should be a via capacitance (C0) in addition to the BGA capacitance – is
+ debatable. Both options are considered.
+ • We can specify COM calculations with two test cases (as in previous projects)…
+ • e.g., one with maximum package loss and one with a lower one
+ • Taking this approach will require multiple invocations of COM with different host type on
+ each end!
+ • Alternatively, only calculate with one host model – to reduce the number of host
+ type combinations.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 11
+
+ 
+
+ Page 12
+
+How to achieve the target IL
+
+ • The four options on each slide are combinations of package trace and
+ C0 value.
+ • Package trace length cases were adopted for KR/C2C but need not be the
+ same for creating a host channel.
+ • Option 4 creates the shortest PCB trace. Option 1 creates the
+ longest.
+ • 4 is likely the most challenging in terms of discontinuities. It will likely create
+ the lowest COM for a given cable assembly channel.
+ • 1 or 2 will likely create the highest COM for a given cable assembly channel.
+ • Recommending option 2 (max package loss and C0=0), but the other
+ options are ok if there is consensus.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 12
+
+ 
+
+ Page 13
+
+Possible parameters for host high
+ (X=16.5 dB)
+ Using class B package with zp of either 30 or 45 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP2 IL Option [mm] [fF] [mm] [fF] [dB] [dB] [dB]
+ 1 30 0 101 0 13.85 16.55 23.25
+ 2 45 0 58.5 0 13.77 16.47 23.17
+ 3 30 29 91.5 0 13.81 16.51 23.21
+ 4 45 29 46.5 0 13.79 16.49 23.19
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 13
+
+ 
+
+ Page 14
+
+Possible parameters for host nominal
+ (X=11.5 dB)
+ Using class B package with zp of either 12 or 20 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP2 IL Option [mm] [fF] [mm] [fF] [dB] [dB] [dB]
+ 1 12 0 73 0 8.83 11.53 18.23
+ 2 20 0 50 0 8.84 11.54 18.24
+ 3 12 29 58.5 0 8.79 11.49 18.19
+ 4 20 29 38 0 8.77 11.47 18.17
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 14
+
+ 
+
+ Page 15
+
+Possible parameters for host low
+ (X=6.5 dB)
+ Using class A package with zp of either 0 or 8 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP2 IL Option [mm] [fF] [mm] [fF] [dB] [dB] [dB]
+ 1 0 0 38 0 3.84 6.54 13.24
+ 2 8 0 26.5 0 3.76 6.46 13.16
+ 3 0 29 29.5 0 3.84 6.54 13.24
+ 4 8 29 21.5 0 3.78 6.48 13.18
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 15
+
+ 
+
+ Page 16
+
+Possible parameters for C2M
+ (X=27.3 dB)
+ Using class B package with zp of either 30 or 45 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP1a IL Option [mm] [fF] [mm] [fF] [dB] [dB] [dB]
+ 1 30 0 258 0 24.58 27.28 33.98
+ 2 45 0 217 0 24.62 27.32 34.02
+ 3 30 29 249 0 24.62 27.32 34.02
+ 4 45 29 205 0 24.61 27.31 34.01
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 16
+
+ 
+
+ Page 17
+
+Summary
+
+ • Host channel model is key for creating CR and C2C host specifications.
+ • In addition to its obvious necessity for evaluating cable assemblies with COM.
+ • Several options presented for parameters of the host channel models
+ (package+PCB) that achieve adopted CR host loss values.
+ • Based on recommended limits in D1.0 (tracy 3dj 01a 2311) and MCB loss of 2.7 dB.
+ • The models use the PCB transmission line parameter values in Table 162 21.
+ • Model option 2 (long package trace, C0=C1=0) is recommended.
+ • Target host channel loss for C2M presented as 27.3 dB, creating 34 dB
+ TP0d TP1a.
+ • These are placeholder values in preparation for a future proposal.
+ • Adopting host channel models will enable progress in closing other TBDs.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 17
+
+ 
+
+ Page 18
+
+Updated slides
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 18
+
+ 
+
+ Page 19
+
+Proposed MCB transmission line and MTF loss
+
+ From sekel 3dj elec 01a 240620 slide 4
+ (not adopted yet)
+
+ Updated proposal: 9.25
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 19
+
+ 
+
+ Page 20
+
+What’s in the host, what’s not
+ (Example, cartoon, not to scale)
+
+ TP2/
+ adopted TP1a
+ Host Device
+ Connector Package
+ HCB
+ BGA Connector
+ transition transition
+ PCB trace
+ TP0d
+ TP1 Host
+ Connector
+ Cable assembly
+ MCB via MCB 0.8 dB
+ (adopted) Coaxial
+ Connector
+
+ This part needs to be modeled! 2.7 dB
+ (adopted)
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 20
+
+ 
+
+ Page 21
+
+Host channel model used in previous CR clauses
+
+ Host channel model parameters in Annex 178A
+
+ Modified PCB model parameter values creating 1.1 dB/inch
+
+ 2.61e 4
+ The parameters in Table 162 21 are the most 5.75e 5
+ recently used.
+ The transmission line parameter values can be re 
+ used in Clause 179 and Annex 176E.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 21
+
+ 
+
+ Page 22
+
+COM host channel ILdd Numbers modified due to via and MTF changes
+
+ Host type X Y=X 3.5 dB Z=Y+9.25 dB
+ Max host channel ILdd COM Host model Ildd TP0d to TP2/TP1a
+ CR Host low 6.5 3 12.75
+ CR Host nominal 11.5 8 17.75
+ CR Host high 16.5 13 22.75
+ C2M host 27.25 24.75 34
+ C2M host ILdd has not been adopted; these are
+ placeholder values in preparation for a future proposal.
+
+ In C2M this host model is not used for COM, but it is This is not the die to die loss! the full channel
+ used for the host input test calibration. depends on module structure and its loss can
+ It will also be important for deriving Tx specifications. deviate from this value.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 22
+
+ 
+
+ Page 23
+
+Possible parameters for host high
+ Numbers modified due to via and MTF changes (X=16.5 dB) and modified PCB model
+ Using class B package with zp of either 30 or 45 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP2 IL Option [mm] [fF] [mm] [fF] [dB] Goal=16.5 [dB] [dB]
+ 1 30 0 142 0 13.01 16.51 22.76
+ 2 45 0 77 0 13.03 16.53 22.78
+ 3 30 29 127 0 13.04 16.54 22.79
+ 4 45 29 55 0 13.04 16.54 22.79
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1. “Device termination” effect
+ other than adding a delay is insignificant.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 23
+
+ 
+
+ Page 24
+
+Possible parameters for host nominal
+ Numbers modified due to via and MTF changes (X=11.5 dB) and modified PCB model
+ Using class B package with zp of either 12 or 20 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP2 IL Option [mm] [fF] [mm] [fF] [dB] Goal=11.5 [dB] [dB]
+ 1 12 0 73 0 7.96 11.46 17.71
+ 2 20 0 60 0 8.00 11.50 17.75
+ 3 12 29 77 0 7.95 11.45 17.70
+ 4 20 29 39 0 7.93 11.43 17.68
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1. “Device termination” effect
+ other than adding a delay is insignificant.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 24
+
+ 
+
+ Page 25
+
+Possible parameters for host low
+ Numbers modified due to via and MTF changes (X=6.5 dB) and modified PCB model
+ Using class A package with zp of either 0 or 8 mm, with/without C0
+ pkg zp C0 PCB zp C1 COM channel IL Total host channel IL Tp0d TP2 IL Option [mm] [fF] [mm] [fF] [dB] Goal=6.5 [dB] [dB]
+ 1 0 0 41 0 2.94 6.44 12.69
+ 2 8 0 26 0 3.05 6.55 12.80
+ 3 0 29 28 0 3.02 6.52 12.77
+ 4 8 29 18 0 3.06 6.56 12.81
+
+ IL and pulse responses are for the “total host channel” and
+ include the path from Cb to C1. “Device termination” effect
+ other than adding a delay is insignificant.
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 25
+
+ 
+
+ Page 26
+
+That’s all
+ Questions?
+
+ July 2024 IEEE P802.3dj Task Force, July 2024 Plenary, Montreal 26

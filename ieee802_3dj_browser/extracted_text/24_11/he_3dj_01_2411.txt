@@ -1,0 +1,116 @@
+“Full deskew” issue for Clause 177
+
+ Page 1
+
+“Full deskew” issue for Clause 177
+ Comment 54, 371
+
+ Xiang He, Huawei Leon Bruckman, NVIDIA
+ Eugene Opsasnick, Broadcom Dave Ofelt, Juniper
+ Gary Nicholl, Cisco Tom Huber, Nokia
+ Mike Dudek, Marvell
+
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 2
+
+Supporters
+
+ 2
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 3
+
+Introduction
+
+ ● This is a follow up contribution of nicholl 3dj optx 01 241017, addressing
+ the issue when implementing “full deskew” for 800G/1.6T in Clause 177
+ (IMDD InnerFEC).
+
+ 3
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 4
+
+Background
+
+ ● A “deskew” function for Clause 177 was added to resolve comment 159 against D1.1,
+ but was left intentionally vague, with editor’s note calling for more complete proposal
+ (see next page).
+ ● nicholl 3dj optx 01 241017 explored ways to resolve the issue, and the first option
+ matched original baseline better.
+
+ ● This presentation is proposing a solution based on the first option above.
+
+ 4
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 5
+
+Functional Block Diagrams in D1.2
+
+ Per lane transmit functions
+
+ 5
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 6
+
+Proposed New Functional Block Diagrams for 177.4.1
+
+ Three different processing flows are shown:
+
+ • For 200GBASE R and 400GBASE R,
+ symbol quartet boundary needs to be
+ identified. However deskew and actual
+ demux are not needed.
+
+ • For 800GBASE R, alignment marker lock
+ and deskew are needed, plus a 10 bit
+ delay on odd lanes to remove the
+ checkerboard pattern produced by PCS.
+ • For 1.6TBASE R, alignment marker lock
+ and deskew are needed.
+
+ 6
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 7
+
+Proposed Changes – New Text for 177.4.1
+
+177.4.1 Alignment lock and deskew
+ PCSLs in an input stream, all inter lane Skew within the input stream is removed by the
+In order to maintain the full 12 RS FEC codeword interleaving depth for the PCS synchronization process as shown in Figure 172 5. The 800GBASE R deskew
+convolutional interleaver, alignment marker lock and deskew is provided. function shall support a maximum Skew of TBD ns, and a maximum Skew Variation of
+ TBD ns, between PCS lanes.
+Alignment marker lock is required to determine the RS FEC 4 symbol and codeword
+boundaries. In addition, 800GBASE R and 1.6TBASE R PHYs must also deskew PCS
+lanes within each input lane and recombine the PCSLs for proper operation of the For 1.6TBASE R PHYs, after alignment marker lock is achieved on each of the two
+convolutional interleaver. PCSLs in an input stream, all inter lane Skew is removed by the PCS synchronization
+ process as shown in Figure 175 8. The 1.6TBASE R deskew function shall support a
+177.4.1.1 Symbol demultiplexing maximum Skew of TBD ns, and a maximum Skew Variation of TBD ns, between PCS
+ lanes.
+The symbol demux function is performed as defined in 176.4.3.2
+ 177.4.1.4 Delay odd PCS lanes
+177.4.1.2 Alignment marker lock
+ This delay is performed only by the 800GBASE R PHYs. The odd PCSLs are delayed byThe alignment marker lock function is performed as defined in 176.4.3.3 one RS FEC symbol (10 bits) to remove the checkerboard pattern created by the
+ distribution of RS FEC symbols to PCS lanes. This is illustrated in Figure 176 4.For 200GBASE R and 400GBASE R, the result of the alignment marker lock function
+indicates the RS FEC symbol and codeword boundaries which are needed by the
+convolutional interleaver. The data stream is not altered. 177.4.1.5 Symbol multiplexing
+
+For 800GBASE R and 1.6TBASE R, in addition to indicating the RS FEC symbol and For 800GBASE R PHYs, after aligning the PCS lanes to the alignment markers andcodeword boundaries, the output of the alignment marker lock function separates an delaying the odd PCSLs, eight PCLS are re combined into a single data stream using theinput data stream into 8 or 2 PCSLs, respectively, to be deskewed and re combined by
+the symbol multiplexing process. symbol pair multiplexing function described in 176.4.2.5.1.
+
+177.4.1.3 Deskew For 1.6TBASE R PHYs, after aligning the PCS lanes to the alignment markers, two
+ PCSLs are re combined into a single data stream using the symbol quartet multiplexing
+For 800GBASE R PHYs, after alignment marker lock is achieved on each of the eight function described in 176.4.2.5.2
+ 7
+ IEEE 802.3dj Task Force, November 2024
+
+ Page 8
+
+Thank you!
+
+ 8
+ IEEE 802.3dj Task Force, November 2024

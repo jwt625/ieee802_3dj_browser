@@ -1,0 +1,40 @@
+Support for comment 351
+
+ Page 1
+
+Support for comment 351
+
+ Jeff Slavick Broadcom
+
+ 1
+
+ Page 2
+
+reset +
+ mr restart +
+ !adjacent intf rx ready
+
+ START
+
+ local rts <= false
+ USE TX CLOCK(local)
+
+ isl ready +
+ !mr training enable
+
+ CLOCK MODE
+
+ uses recovered clock
+ !uses recovered clock
+
+ SWITCH CLOCK
+
+USE TX CLOCK(recovered)
+start forward rts timer
+
+ forward rts timer done
+ FORWARD RTS
+
+ local rts <= true
+
+ 2 Figure 178B 9 – RTS update state diagram

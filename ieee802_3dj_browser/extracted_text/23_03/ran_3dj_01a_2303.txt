@@ -1,0 +1,624 @@
+Baseline proposal for PMAs with 200G per lane signaling
+
+ Page 1
+
+Baseline proposal for PMAs
+ with 200G per lane signaling
+ Adee Ran (Cisco), Daniel Koehler (Synopsys), Gary Nicholl (Cisco), Jeff
+ Slavick (Broadcom), Mark Gustlin (Cisco), David Ofelt (Juniper), Xiang He
+ (Huawei), Zvi Rechtman (NVIDIA), Shawn Nicholl (AMD), Matt Brown
+ (Huawei)
+
+March 2023 IEEE P802.3dj task force 1
+
+ Page 2
+
+Support
+
+• Eric Maniloff, Ciena • Ali Ghiasi, Ghiasi Quantum LLC
+• Ted Sprague, Infinera • Shimon Muller, Enfabrica
+• Leon Bruckman, Huawei • Henry Wong, Alphawave
+• Yan Zhuang, Huawei • David Cassan, Alphawave
+• Kent Lusted, Intel • Vasudevan Parthasarathy,
+ Broadcom• Rick Rabinovich, Keysight
+ Technologies • Eugene Opsasnick, Broadcom
+• Viet Tran, Keysight Technologies
+
+March 2023 IEEE P802.3dj task force 2
+
+ Page 3
+
+Background
+
+• PCS and PMAs for 800G at 100 Gb/s per lane have been defined by 802.3df
+ (clauses 172 and 173)
+• The 1.6TBASE R PCS in gustlin 3dj 01b 230206 has been adopted by
+ motion 10 in the P802.3dj January 2023 electronic meeting
+ • Supplement proposal for 1.6T PCS Lane Formation: opsasnick 3dj 01 2303
+• ran 3dj 01a 230206 presented the motivation, architecture concept, and
+ FEC performance results for symbol pair muxing PMA for 200G, 400G, and
+ 800G PHYs at 200 Gb/s per lane
+ • Additional earlier contributions are listed in that presentation
+• Straw poll 7 in the P802.3dj January 2023 electronic meeting indicated
+ support for the symbol pair multiplexing direction
+ • Y: 43 , N: 4 , NMI: 32
+
+March 2023 IEEE P802.3dj task force 3
+
+ Page 4
+
+This presentation
+
+• A full baseline proposal for multiple PMAs in 802.3dj: 200G, 400G,
+ 800G, 1.6T
+• Symbol muxing (in pairs or quartets) on all 200G per lane AUIs (and
+ possibly on some PMD interfaces)
+
+March 2023 IEEE P802.3dj task force 4
+
+ Page 5
+
+Adopted Logic Architecture for Reference
+
+ This proposal covers the
+ PMA definition for
+ PMAs surrounding the
+ 200G/lane AUI
+
+ March 2023 IEEE P802.3dj task force 5
+
+ Page 6
+
+New proposed clause structure
+
+1. Overview
+ • Scope, sublayer positioning, general concepts, delay constraints
+2. Nomenclature and conventions
+3. Service interface and interface below
+ • Including subclauses related to physical instantiations (CDR, clocking, signal drivers) – with references to AUI annexes
+ • Tolerance of skew variation
+4. PMA functions (detailed in subsequent slides)
+5. State diagrams and related variables, functions, etc.
+6. MDIO mapping
+7. PICS Green denotes subclauses not included in
+ full detail in this presentation. Editorial
+ license is assumed• Not included in this proposal:
+ • Informative annex: PHY and XS partitioning examples
+ • Normative annex(es): AUIs
+
+March 2023 IEEE P802.3dj task force 6
+
+ Page 7
+
+Nomenclature and conventions
+
+• Proposed definitions
+ • Use n and m as indexes of input and output lanes, with N and M as the total numbers, respectively; p as the
+ index of PCSLs on each lane, with P as the total
+ • Group “forward” PMAs into families using lane muxing ratios (R8F, R2F, R1)
+ • For example, R2f means that in the Tx direction, 2 PMA lanes at the input are muxed to 1 PMA lane at the output, and
+ therefore N=2M
+ • Denote the “backward” PMAs as R8B and R2B (the reversed versions of R8F and R2F respectively, e.g., for
+ PMAs attached to a PHY XS)
+ • “Backward PMAs” are practically the same physical devices as “Forward PMAs” but described differently in standard language!
+• There are 18 named PMAs
+ • 7 “Forward” PMAs
+ • R8F: 32:4, 16:2, 8:1 (800G, 400G, and 200G, respectively, attached to a PCS or DTE XS)
+ • R2F: 8:4, 4:2, 2:1 (800G, 400G, and 200G, respectively)
+ • 16:8 (1.6T) (ratio is 2, but unlike R2F, symbol muxing on both input and output)
+ • 7 “Backward” PMAs
+ • R8B, R2B: Same as R8F and R2F but in reversed direction
+ • 8:16 (1.6T) : Same as 16:8 but in reversed direction
+ • 4 R1: 8:8, 4:4, 2:2, 1:1 (retimers for 1.6T, 800G, 400G, and 200G, respectively)
+
+March 2023 IEEE P802.3dj task force 7
+
+ Page 8
+
+Nomenclature table
+PMA family Specific PMAs Sublayer/interface above Sublayer/Interface below
+ PMA(8:1) 200GBASE R PCS / DTE 200GXS 200GAUI 1 / PMD
+ PMA(16:2) 400GBASE R PCS / DTE 400GXS 400GAUI 2 / PMDR8F
+ PMA(32:4) 800GBASE R PCS / DTE 800GXS 800GAUI 4 / PMD
+ PMA(2:1) 200GAUI 2 200GAUI 1 / PMD
+ PMA(4:2) 400GAUI 4 400GAUI 2 / PMDR2F
+ PMA(8:4) 800GAUI 8 800GAUI 4 / PMD
+ PMA(1:1) 200GAUI 1 200GAUI 1 / PMD
+ PMA(2:2) 400GAUI 2 400GAUI 2 / PMD
+R1 PMA(4:4) 800GAUI 4 800GAUI 4 / PMD
+ PMA(8:8) 1.6TAUI 8 1.6TAUI 8 / PMD
+ PMA(16:8) 1.6TBASE R PCS / DTE 1.6TXS / 1.6TAUI 16 1.6TAUI 8 / PMD
+
+March 2023 IEEE P802.3dj task force 8
+
+ Page 9
+
+Nomenclature table – Backward PMAs
+ PMA family Specific PMAs Sublayer/interface above Sublayer/Interface below
+ PMA(1:8) 200GAUI 1 PHY 200GXS
+ PMA(2:16) 400GAUI 2 PHY 400GXS R8B
+ PMA(4:32) 800GAUI 4 PHY 800GXS
+ PMA(1:2) 200GAUI 1 200GAUI 2
+ PMA(2:4) 400GAUI 2 400GAUI 4 R2B
+ PMA(4:8) 800GAUI 4 800GAUI 8
+ PMA(8:16) 1.6TAUI 8 1.6TAUI 16 / PHY 1.6TXS
+
+ Backward PMAs are equivalent to their forward counterparts with transmit and receive directions swapped
+
+ Symbols Bit muxed Symbol muxed Symbol muxed
+Transmit Receive
+direction direction R8F R2F R1 R8B R2B
+
+ Symbol muxed Symbol muxed Symbols Bit muxed
+
+ March 2023 IEEE P802.3dj task force 9
+
+ Page 10
+
+PMA functions
+
+• Multiplexing methods
+ • Bit wise multiplexing and demultiplexing
+ • Symbol wise multiplexing and demultiplexing
+• Symbol pair and symbol quartet alignment
+ • Text, illustration, state diagram
+• PMA input processing
+ • Flow diagrams
+ • Subclause per PMA category (e.g., 8:1) or per direction (Tx/Rx)
+• PMA output processing
+ Green denotes subclauses not included in • Flow diagrams
+ • Subclause per PMA category (e.g., 8:1) or per direction (Tx/Rx) full detail in this presentation. Editorial
+ license is assumed• PAM4 encoding and decoding (based on existing PMAs)
+ • Precoding capability in all physically instantiated interfaces is “Tx:required, Rx:optional” (see 135.5.7.2)
+• Signal status (based on existing PMAs)
+• Loopback modes (based on existing PMAs)
+• Test patterns (based on existing PMAs)
+
+March 2023 IEEE P802.3dj task force 10
+
+ Page 11
+
+Multiplexing methods
+
+• Symbol pair multiplexing • Symbol pair de multiplexing
+ • R2F and R8F PMAs in the transmit • R2F and R8F PMAs in the receive
+ direction direction
+• Bitwise multiplexing • Bitwise de multiplexing
+ • R2F PMAs in the receive direction • R2F PMAs in the transmit direction
+• Symbol quartet multiplexing • Symbol quartet de multiplexing
+ • PMA(16:8) in the transmit • PMA(16:8) in the receive direction
+ direction
+ Backward PMAs are equivalent to their forward counterparts with transmit and receive directions swapped
+• PAM4 symbol relay from input to output
+ • R1 PMAs in both transmit and receive directions
+
+March 2023 IEEE P802.3dj task force 11
+
+ Page 12
+
+Symbol pair multiplexing illustration
+ PMA(32:4) – 800G PHYs
+ (1 out of 4 lanes illustrated)
+
+ i=1 i=0
+ S03 S02 S01 S00 Firstp=0 (B) (A) (B) (A)
+ S13 S12 S11 S10
+ (D) (C) (D) (C)
+ … S23 S22 S21 S20
+ (B) (A) (B) (A) i=1 i=0
+ S33 S32 S31 S30 Tx (D) (C) (D) (C) S73 S72 S63 S62 S53 S52 S43 S42 S33 S32 S23 S22 S13 S12 S03 S02 S71 S70 S61 S60 S51 S50 S41 S40 S31 S30 S21 S20 S11 S10 S01 S00
+ S43 S42 S41 S40 (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A)
+ (B) (A) (B) (A) Rx
+ S53 S52 S51 S50 Transmission order
+ (D) (C) (D) (C)
+ S63 S62 S61 S60
+ (B) (A) (B) (A) Spq denotes the 10 bit symbol with index q on the PCSL with index p within
+ S73 S72 S71 S70
+p=7 (D) (C) (D) (C) the set of 8 PCSLs, after alignment to 20 bit boundary relative to the AM and
+ shifting odd numbered PCSLs by 10 bits
+ Transmission order
+
+ March 2023 IEEE P802.3dj task force 12
+
+ Page 13
+
+Symbol pair multiplexing illustration
+ PMA(16:2), PMA(8:1) – 400G and 200G PHYs
+ (For PMA(16:2), 1 out of 2 lanes illustrated)
+
+ i=1 i=0
+ S03 S02 S01 S00 Firstp=0 (B) (A) (B) (A)
+ S13 S12 S11 S10
+ (B) (A) (B) (A)
+ … S23 S22 S21 S20
+ (B) (A) (B) (A) i=1 i=0
+ S33 S32 S31 S30 Tx (B) (A) (B) (A) S73 S72 S63 S62 S53 S52 S43 S42 S33 S32 S23 S22 S13 S12 S03 S02 S71 S70 S61 S60 S51 S50 S41 S40 S31 S30 S21 S20 S11 S10 S01 S00
+ S43 S42 S41 S40 (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A) (B) (A)
+ (B) (A) (B) (A) Rx
+ S53 S52 S51 S50 Transmission order
+ (B) (A) (B) (A)
+ S63 S62 S61 S60
+ (B) (A) (B) (A) Spq denotes the 10 bit symbol with index q on the PCSL with index p within
+ S73 S72 S71 S70
+p=7 (B) (A) (B) (A) the set of 8 PCSLs, after alignment to 20 bit boundary relative to the AM and
+ shifting odd numbered PCSLs by 10 bits
+ Transmission order
+
+ March 2023 IEEE P802.3dj task force 13
+
+ Page 14
+
+R8F/R8B and R2F/R2B symbol pair
+
+ Putting the diagrams into standard language…multiplexing rules
+
+R8F and R2F Transmit direction
+The following rule applies for multiplexing eight PCSLs into a PMA output lane in R8F and R2F PMAs.
+In R2F PMAs, the bit streams corresponding to PCSLs are obtained by bitwise de multiplexing of the input lanes. In R8F PMAs, the bit streams
+corresponding to PCSLs are obtained directly from the service interface. The bit streams are shifted as required to align to a 20 bit boundary relative to
+the AM on each PCSL. Odd numbered PCSLs are shifted by additional 10 bits relative to the AM. Restricted
+Denote the index of the PCSL within the eight PCSLs as p (p=0 to 7), where for 800GBASE R PMAs, even values of p are from PCS flow 0 (PCSLs 0 to 15)
+and odd values of p are from PCS flow 1 (PCSLs 16 to 31). Denote the index of the aligned input 20 bit block on PCSL p as i and the bit index within block
+i as j (j=0 to 19). The mapping between the bit sequences on the eight PCSLs and the output bit sequence is:
+
+ 𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜160𝑖𝑖+ 20𝑝𝑝+ 𝑗𝑗= 𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑃[𝑝𝑝, 20𝑖𝑖+ 𝑗𝑗]
+R8F and R2F Receive direction
+The following rule applies for de multiplexing a PMA input lane into eight PCSLs in R8F and R2F PMAs.
+The input bit stream is shifted as required to align to a 20 bit boundary relative to the AMs on all PCSLs. Denote the index of the PCSL within the eight
+PCSLs as p (p=0 to 7), the index of the aligned output 20 bit block on PCSL p as i, and the bit index within block i as j (j=0 to 19). The mapping between
+input bit sequence and the bit sequences on the eight PCSLs is:
+
+ 𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑝𝑝, 20𝑖𝑖+ 𝑗𝑗= 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖[160𝑖𝑖+ 20𝑝𝑝+ 𝑗𝑗]
+For R8B and R2B PMAs, the rules are the same as those for R8F and R2F PMAs, respectively, with the transmit and receive directions swapped.
+
+March 2023 IEEE P802.3dj task force 14
+
+ Page 15
+
+Symbol quartet multiplexing illustration
+ PMA(16:8) – 1.6T PHYs
+ (1 out of 8 lanes illustrated)
+
+ First
+ Transmission order
+
+ i=1 i=0
+ i=1 i=0 S07 S06 S05 S04 S03 S02 S01 S00p=0 (D) (C) (B) (A) (D) (C) (B) (A) Tx S17 S16 S15 S14 S07 S06 S05 S04 S13 S12 S11 S10 S03 S02 S01 S00
+ S17 S16 S15 S14 S13 S12 S11 S10 (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A) (D) (C) (B) (A)
+p=1 (D) (C) (B) (A) (D) (C) (B) (A) Rx
+
+ Transmission order
+
+ Spq denotes the 10 bit symbol with index q on the PCSL with index p within
+ the set of 2 PCSLs, after alignment to 40 bit boundary relative to the AM
+
+ March 2023 IEEE P802.3dj task force 15
+
+ Page 16
+
+PMA(16:8) and PMA(8:16) symbol quartet
+multiplexing rules
+
+PMA(16:8) Transmit direction
+The following rule applies for multiplexing two PCSLs into a PMA output lane in PMA(16:8).
+The bit streams corresponding to PCSLs are obtained directly from the service interface. The bit streams are shifted as required to
+align to a 40 bit boundary relative to the AM on each PCSL.
+Denote the PCSL index within a set of two PCSLs as p (p=0 to 1), the index of a 40 bit input block on PCSL p as i, and the bit index
+within block i as j (j=0 to 39). The mapping between the bit sequences on the two input PCSLs and the output bit sequence is:
+
+ 𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜80𝑖𝑖+ 40𝑝𝑝+ 𝑗𝑗= 𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑃[𝑝𝑝, 40𝑖𝑖+ 𝑗𝑗]
+PMA(16:8) Receive direction
+The following rule applies for de multiplexing a PMA input lane into two PCSLs in PMA(16:8).
+The input bit stream is shifted as required to align to a 40 bit boundary relative to the AMs on all PCSLs. Denote the index of the PCSL
+within the set of PCSLs from the same input lane as p (p=0 to 1), the index of the aligned output 40 bit block on PCSL p as i, and the
+bit index within block i as j (j=0 to 39). The mapping between the input bit sequence and the bit sequences on the two output PCSLs
+is:
+
+ 𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑝𝑝, 40𝑖𝑖+ 𝑗𝑗= 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖80𝑖𝑖+ 40𝑝𝑝+ 𝑗𝑗
+For PMA(8:16), the mappings are the same as for PMA(16:8) with the transmit and receive directions swapped.
+
+March 2023 IEEE P802.3dj task force 16
+
+ Page 17
+
+R2F and R2B bitwise multiplexing rules
+
+For R2F PMAs in the transmit direction, denote the lane index within a set of two input lanes as n (n=0 to 1),
+the PCSL index within the set of four input PCSLs on lane n as p (p=0 to 3), and the bit index within PCSL p as j.
+The mapping between the two input bit sequences and the bit sequences on the eight output PCSLs is:
+
+ 𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑃4𝑛𝑛+ 𝑝𝑝, 𝑗𝑗= 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖[𝑛𝑛, 4𝑗𝑗+ 𝑝𝑝]
+For R2F PMAs in the receive direction, denote the lane index within a set of two output lanes as m (m=0 to 1).
+Denote the PCSL index within the set of four PCSLs allocated to output lane m as p (p=0 to 3), where for
+800GBASE R, 𝒑𝒑∈{𝟎𝟎, 𝟏𝟏} are from PCS flow 0 (PCSLs 0 to 15) and 𝒑𝒑∈{𝟐𝟐, 𝟑𝟑} are from PCS flow 1 (PCSLs 16 to
+31). Denote the bit index within PCSL p as j. The mapping between the eight input PCSLs and the two output
+bit sequences is:
+Restricted 𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑜𝑚𝑚, 4𝑗𝑗+ 𝑝𝑝= 𝑃𝑃𝑃𝑃𝑃𝑃𝑃𝑃[4𝑚𝑚+ 𝑝𝑝, 𝑗𝑗]
+For R2B PMAs, the mappings are the same as for R2F PMAs with the transmit and receive directions swapped.
+
+March 2023 IEEE P802.3dj task force 17
+
+ Page 18
+
+Symbol pair alignment illustration
+ R2F PMA in the transmit direction A0 A := codeword e.g. A,B,C,D
+ 800G: 2 flows with 4 FEC symbols (A,B,C,D) 0..n := identify symbols from same PCSL, used for identifying
+ odd/even, not a specific lane number
+ 1:4 bit demux 1:4 bit demux
+ required only if Notes:
+ A C not co located An 800G implementation would have four instances BAB, CD A D B D A C D B with PCS or independent from each other.pairs B B D C A C C A DTE XSarbitrary A C D D B
+ It is not possible to guarantee a mix of even and odd Symbol Boundary Align (common marker)
+ lanes exist in every such 1:4 de muxed stream.
+ A B C D A D C Bcheckerboard A B B D A D C C The odd lane delay must occur always, even if all lanes(even/odd arbitrary) B A A C B C D D
+ D6 B7 happen to be odd lanes only.
+ Odd Lane detect (unique markers) C6 A7
+ B7 D6
+ A0 B1 C2 D3 A4 D5 C6 B7 A7 C6checkerboard B0 A1 D2 C3 B4 C5 D6 A7 D5 D5(even/odd identified) A0 B1 C2 D3 A4 D5 C6 B7 C5 C5
+ B4 B4 Odd Lane Delay A4 A4
+ 800G PMA must be able to identify and re order D3 D3
+ A0 C2 A4 C6 symbol pair C3 C3 incoming PCSLs to alternate between flows.
+ muxing B0 D2 B4 D6 B1 D3 D5 B7 D2 taking B1 Compliant input has both flows on every input lane. even lane A0 C2 A4 C6 A1 C3 C5 A7striped C2 A1
+symbol B1 D3 D5 B7 symbol pair as D2 B1 boundarypattern C2 A1 For 200G and 400G PMAs, any muxing order can be
+ B0 B0 used.
+ A0 A0
+
+ March 2023 IEEE P802.3dj task force 18
+
+ Page 19
+
+Symbol pair alignment
+
+• The following process is specified for R2F and R8F PMAs. It is applied to each group of physical
+ lanes that are multiplexed together into one lane. The R2B and R8B process is equivalent, with
+ input and output directions swapped.
+• In the transmit direction, on each input lane:
+ • In R2F PMAs only: De multiplex to obtain a group of 4 PCSLs
+ • Align the bit sequence on each PCSL to symbol pair (20 bit) boundary relative to the AM
+ • In odd numbered PCSLs, delay the bit sequence by one symbol (10 bits)
+ • This turns the “checkerboard” into a striped pattern
+ • Perform symbol pair multiplexing to the output lane
+ • In 800G, muxing is required to alternate symbol pairs between flow 0 and flow 1 Restricted
+ • In 200G/400G – any order.
+• In the receive direction, on each input lane:
+ • Find the symbol pair alignment by locking on AM for all 8 PCSLs
+ • Can be found using just the common part of the AMs.
+ • There are 20 possible offsets that need to be checked. Only one will match all PCSLs.
+ • Distribute symbol pairs to PCSLs based on the obtained alignment
+ • In R2F PMAs only: bitwise multiplex groups of 4 PCSLs.
+
+March 2023 IEEE P802.3dj task force 19
+
+ Page 20
+
+Align to symbol pair/quartet (AM Lock)
+
+ • State diagram instance per PMA
+ (physical) lane
+ • Specification is based on the
+ Clause 119 AM lock state
+ diagram
+ • Exception is that the conditions for
+ amp valid and amp match are
+ that AMs have been identified on
+ all PCSLs on the PMA lane
+ • Counters should be extended as
+ required.
+
+March 2023 IEEE P802.3dj task force 20
+
+ Page 21
+
+PMA input processing – Transmit direction
+ (obtaining the aligned PCSLs)
+
+From PCS/XS PMA:IS UNITDATA i.request From AUI PMA:IS UNITDATA i.request From PCS/XS/AUI PMA:IS UNITDATA i.request
+ 8 2 2
+
+ CDR CDR (if exposed) PAM4 decode PAM4 decode
+ 2
+
+ 2
+ Bitwise 4:1 de multiplex
+
+ 8
+
+ Align to symbol pair Align to symbol pair Align to symbol quartet (easy in co located) (easy in co located) (relative to AM) (relative to AM) (relative to AM)
+
+ 8 8
+
+ Identify PCSLs Delay odd PCSLs by 10 bits Delay odd PCSLs by 10 bits
+
+ 8 8 2
+
+ 8 PCSLs 8 PCSLs 2 PCSLs
+
+ R8F PMA (200G,1, 2, or400G,4 instancesor 800G) R2F PMA (200G,1, 2, or400G,4 instancesor 800G) PMA(16:8) 8 instances(1.6T)
+
+ March 2023 IEEE P802.3dj task force 21
+
+ Page 22
+
+PMA output processing – Transmit direction
+(creating the output lane sequences from the aligned PCSLs)
+
+ 8 PCSLs 2 PCSLs
+
+ 8 2
+
+ Symbol pair multiplex Symbol quartet multiplex (800G: restricted)
+
+ 1 1
+
+ PAM4 encode PAM4 encode
+
+ 1 1
+
+ inst:IS UNITDATA j.request inst:IS UNITDATA j.request
+
+ R8F and R2F PMAs 1, 2, or 4 instances PMA(16:8) 8 instances (200G, 400G, or 800G) (1.6T)
+
+March 2023 IEEE P802.3dj task force 22
+
+ Page 23
+
+PMA input processing – Receive direction
+(obtaining the aligned PCSLs)
+
+ 8 PCSLs 2 PCSLs
+
+ 8 2
+
+ AM lock (all PCSLs) AM lock (all PCSLs)
+
+ 8 2
+
+ Symbol pair de multiplex Symbol quartet de multiplex
+
+ 1 1
+
+ Shift sequence Shift sequence
+
+ 1 1
+
+ CDR CDR
+ PAM4 decode PAM4 decode
+
+ 1 1
+
+ inst:IS UNITDATA j.indication inst:IS UNITDATA j.indication
+
+ R8F and R2F PMAs 1, 2, or 4 instances PMA(16:8) 8 instances (200G, 400G, or 800G) (1.6T)
+
+March 2023 IEEE P802.3dj task force 23
+
+ Page 24
+
+PMA output processing – Receive direction
+ (creating the output lane sequences from the aligned PCSLs)
+
+To PCS/XS PMA:IS UNITDATA i.indication To AUI PMA:IS UNITDATA i.indication To PCS/XS/AUI PMA:IS UNITDATA i.indication
+
+ 2 2
+
+ PAM4 encode PAM4 encode (if exposed)
+
+ 8 2
+
+ Bitwise multiplex
+ (800G: restricted)
+ 2
+
+ 8
+
+ 8 PCSLs 8 PCSLs 2 PCSLs
+
+ R8F PMA (200G,1, 2, or400G,4 instancesor 800G) R2F PMA (200G,1, 2, or400G,4 instancesor 800G) PMA(16:8) 8 instances(1.6T)
+
+ March 2023 IEEE P802.3dj task force 24
+
+ Page 25
+
+PMA partitioning examples
+Informative annex can be based on these figures, with editorial license
+
+March 2023 IEEE P802.3dj task force 25
+
+ Page 26
+
+Sublayer stacks for 800GBASE R4 “Type 1”
+ New Host ASIC Legacy Host ASIC New Host ASIC +
+ Legacy Module Interface?
+ MAC MAC MAC MAC MAC
+
+ RS RS RS RS RS
+
+ PCS PCS PCS PCS PCS
+
+ 32:4 PMA (R8F) 32:4 PMA (R8F) 32:8 PMA 32:8 PMA 32:4 PMA (R8F)
+ AUI 4 AUI 8 AUI 4
+ AUI 4 4:4 PMA (R1) 8:4 PMA (R2F)AUI 8 AUI 8 4:8 PMA (R2B)
+ AUI 4 AUI 4 AUI 8
+
+ 4:4 PMA (R1) 4:4 PMA (R1) 4:4 PMA (R1) 8:4 PMA (R2F) 8:4 PMA (R2F)
+
+ PMD PMD PMD PMD PMD
+
+ Bit muxing PMA Symbol muxing PMA Bit muxing to Symbol muxing to Protocol agnostic (R1) PMA Optical
+ symbol muxing (R2F) bit muxing (R2B) Module
+ March 2023 IEEE P802.3dj task force 26
+
+ Page 27
+
+Sublayer stacks: 800GBASE R, “Type 2”
+ New Host ASIC Legacy Host ASIC New Host ASIC +
+ Legacy Module Interface?
+ MAC MAC MAC MAC MAC
+
+ RS RS RS RS RS
+
+ PCS PCS PCS PCS PCS
+
+ 32:4 PMA (R8F) 32:4 PMA (R8F) 32:8 PMA 32:8 PMA 32:4 PMA (R8F)
+ AUI 4 AUI 8 AUI 4
+ AUI 4 4:4 PMA (R1) 8:4 PMA (R2F)AUI 8 AUI 8 4:8 PMA (R2B)
+ AUI 4 AUI 4 AUI 8
+
+ 4:32 PMA (R8B) 4:32 PMA (R8B) 4:32 PMA (R8B) 8:32 PMA 8:32 PMA
+
+ … … … … …
+
+ PMD PMD PMD PMD PMD
+
+ Bit muxing PMA Symbol muxing PMA Bit muxing to Symbol muxing to Protocol agnostic (R1) PMA Optical
+ symbol muxing (R2F) bit muxing (R2B) Module
+ March 2023 IEEE P802.3dj task force 27
+
+ Page 28
+
+Sublayer stacks: 800GBASE R with 800GMII Extender
+ New Host ASIC Legacy Host ASIC New Host ASIC +
+ Legacy Module Interface?
+ MAC MAC MAC MAC MAC
+
+ RS RS RS RS RS
+
+ DTE 800GXS DTE 800GXS DTE 800GXS DTE 800GXS DTE 800GXS
+
+ 32:4 PMA (R8F) 32:4 PMA (R8F) 32:8 PMA 32:8 PMA 32:4 PMA (R8F)
+ AUI 4 AUI 8 AUI 4
+ AUI 4 4:4 PMA (R1) 8:4 PMA (R2F)AUI 8 AUI 8 4:8 PMA (R2B)
+ AUI 4 AUI 4 AUI 8
+
+ 4:32 PMA (R8B) 4:32 PMA (R8B) 4:32 PMA (R8B) 8:32 PMA 8:32 PMA
+
+ PHY 800GXS PHY 800GXS PHY 800GXS PHY 800GXS PHY 800GXS
+
+ … … … … …
+
+ Bit muxing PMA Symbol muxing PMA Bit muxing to Symbol muxing to Protocol agnostic (R1) PMA Optical
+ symbol muxing (R2F) bit muxing (R2B) Module
+ March 2023 IEEE P802.3dj task force 28
+
+ Page 29
+
+Sublayer stacks for 800GBASE 8 “Type 1”
+ New Host ASIC Legacy Host ASIC New Host ASIC +
+ Legacy Module Interface?
+ MAC MAC MAC MAC MAC
+
+ RS RS RS RS RS
+
+ PCS PCS PCS PCS PCS
+
+ 32:4 PMA (R8F) 32:4 PMA (R8F) 32:8 PMA 32:8 PMA 32:4 PMA (R8F)
+ AUI 4 AUI 8 AUI 4
+ AUI 4 4:4 PMA (R1) 8:4 PMA (R2F)AUI 8 AUI 8 4:8 PMA (R2B)
+ AUI 4 AUI 4 AUI 8
+
+ 4:8 PMA (R2B) 4:8 PMA (R2B) 4:8 PMA (R2B) 8:8 PMA 8:8 PMA
+
+ PMD PMD PMD PMD PMD
+
+ Bit muxing PMA Symbol muxing PMA Bit muxing to Symbol muxing to Protocol agnostic (R1) PMA Optical
+ symbol muxing (R2F) bit muxing (R2B) Module
+ March 2023 IEEE P802.3dj task force 29

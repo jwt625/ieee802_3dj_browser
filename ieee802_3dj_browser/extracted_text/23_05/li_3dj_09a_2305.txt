@@ -1,0 +1,135 @@
+A 224 Gbps PAM4 1 Meter DAC Long Reach Channel and its Characteristics: Design B
+
+ Page 1
+
+A 224 Gbps PAM4 1 Meter DAC Long Reach
+ Channel and Its Characteristics: Design B
+
+ Mike Li, Jenny Jiang, Yi Heng Khor, Hsinho Wu, Masashi Shimanouchi,
+ Ilia Radashkevich, Itamar Levin, Ariel Cohen (Intel)
+ Megha Shanbhag, Nathan Tracy (TE)
+
+ May 15, 2023
+
+P802.3dj May 2023 1
+
+ Page 2
+
+Background and Introduction (I)
+
+• An important use case of 224 Gbps PAM4 is the cable reach (CR) with a 1
+ Meter DAC.
+
+ 1M DAC
+
+ Host A Host B
+
+• The channel loss budget between the host bump to bump (or TP0d 
+ TP5d) is determined/bounded by the SERDES technology and capability,
+ which is trending <=40 dB, for 224 Gbps PAM4 signaling.
+
+ 2
+ P802.3dj May 2023 2
+
+ Page 3
+
+Background and Introduction (II)
+
+• We leveraged our established/validated CR channel design tool flow 
+ methodology (TFM) (e.g., oif2022.066.00) and the latest connector
+ and DAC technologies to create this CR ball to ball channel Design B to
+ support 1 Meter DAC with 224Gbps PAM4 signaling.
+
+ 3
+ P802.3dj May 2023 3
+
+ Page 4
+
+224 Gbps PAM4 CR Channel Structure
+
+ TP0 TP5
+
+ 1m Mated Cable PKG PKG Assembly
+
+ PCB via PCB Trace PCB via Cable connector PCB via PCB Trace PCB via
+
+ PCB via PCB Trace PCB via Cable connector PCB via PCB Trace PCB via
+
+ PCB via PCB Trace PCB via Cable connector PCB via PCB Trace PCB via
+
+ 28 dB CR/LR at PAM4 Nyquist (56 GHz)
+
+ TP0 TP5 Insertion Loss (dB) @
+ 56GHz Component
+ Design B
+
+ PCB via 1.7 dB
+
+ PCB Trace 7.5 inch (TX+RX, 1.3 dB/inch)
+
+ Mated Cable
+ 17.0 dB
+ Assembly
+
+ Total 28.3 dB
+
+P802.3dj May 2023 4
+
+ Page 5
+
+224 Gbps PAM4 CR Channel Characteristics (I)
+
+TP0 TP5 Characteristics (DC 56GHz)
+
+ IL: 28.3dB @ 56GHz
+ RL < 11dB (<56GHz)
+ FEXT < 45dB (<56GHz)
+ NEXT < 45dB (<56GHz)
+
+ 5
+ P802.3dj May 2023 5
+
+ Page 6
+
+224 Gbps PAM4 CR Channel Characteristics (II)
+
+ ILD
+ SBR
+
+ ICR
+
+ • ILD + 1 dB (<56GHz)
+ • ICR 21.9 dB (<56GHz) (2FEXT+1NEXT used)
+
+ 6
+ P802.3dj May 2023 6
+
+ Page 7
+
+224 Gbps PAM4 CR Channel Characteristics (III)
+
+ PCB
+
+ Cable Assembly Cable p p discontinuity 15.9 Ω
+ PCB p p discontinuity 11.5 Ω
+ PCB
+
+ [S] parameter BW DC 80GHz
+
+ 7
+ P802.3dj May 2023 7
+
+ Page 8
+
+Summary
+
+• We have created a CR channel Design B supporting 1 Meter DAC.
+• This CR channel includes PCB Vias, PCB traces, connectors, and 1
+ Meter DAC.
+• This CR channel has:
+ – An IL (TP0 TP5) of 28.3 dB at 56 GHz
+ – RL < 11 dB at <= 56 GHz
+ – FEXT < 45 dB, NEXT < 45 dB, at <= 56 GHz
+
+ 8
+P802.3dj May 2023 8

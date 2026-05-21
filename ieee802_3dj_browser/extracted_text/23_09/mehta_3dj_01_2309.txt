@@ -1,0 +1,442 @@
+Reference: Transmitter Training Proposal for 256GFC
+
+ Page 1
+
+For Reference: Transmitter Training Proposal for 256GFC
+
+Anil Mehta, Ramana Murty, John Johnson
+
+1
+
+ Page 2
+
+Supporters
+
+ Cathy Liu Broadcom
+ Jeff Slavick – Broadcom
+ Kent Lusted – Intel
+ Luz Osorio Ciena
+
+2
+
+ Page 3
+
+Purpose
+
+• Link Training is a topic in industry for 200 256G/lane rates
+• There has been interest in the transmitter training discussions occurring in INCITS
+ FC
+• This information is provided to the IEEE P802.3dj Task Force as potential reference
+ material for Ethernet
+
+ 3
+
+ Page 4
+
+Multimode Links
+
+  The benefit of link training for multimode links is extended reach.
+
+ Greater pre emphasis can be applied without excess overshoot/undershoot in the optical waveform
+ when it is determined that the fiber bandwidth falls below a set value. In practice, this can be implemented
+ by have two (ore more) presets for the pre emphasis setting that are cycled through at link bring up.
+
+  Example of a 128GFC link with two presets T11 2022 00090 v000.pdf
+
+  Transceiver test: Capture one waveform with each preset
+
+ Preset 1 Preset 2
+ OM4 100 m OM4 70 m
+ Filter Cascaded 28.05 and 18.6 GHz Filter Cascaded 28.05 and 26.6 GHz
+ TDECQ max 4.4 dB TDECQ max 4.4 dB
+
+ OM4 70 m OM4 2 m
+ Filter Cascaded 28.05 and 26.6 GHz Filter 28.05 GHz
+ Overshoot max 29% TECQ max 4.4 dB
+ Overshoot max 29%
+
+  If implemented, most links will use preset 2 based on fiber link length statistics T11 2023 00122 v000.pdf
+
+4
+
+ Page 5
+
+Singlemode Links
+
+• As the signal rate increases, operation over a wide dynamic range of link properties
+ becomes ever more challenging.
+• Link training can be a tool to adapt and optimize transceiver performance over a broad
+ range of expected singlemode optical link properties.
+• Potential applications of link training for singlemode optical PMDs
+ – Optical insertion loss dynamic range
+ – Adjust TX launch power to avoid RX overload or minimize TX power dissipation
+ – Example of APD RX damage prevention in BiDi access links, 3dk effenberger 2307 1
+ – Chromatic dispersion dynamic range
+ – Adjust TX chirp to best match actual CD. 200G EAM example, johnson 3df 01a 221011
+ – Adjust TX EQ for CD pre compensation and minimize noise enhancement from RX FFE
+ – Bypass of inner FEC to match actual CD and latency objective, ghiasi 3dj 01a 2307
+ – Four wave mixing mitigation
+ – Adjust TX wavelength to prevent FWM phase matching, kuschnerov 3dj 01a 230206
+ – Interoperability between vendors and technologies
+ – Adjust TX FIR to optimize signal for actual RX bandwidth, maximize BER margin
+ – Bypass of pre coding to match actual RX configuration, ghiasi 3dj 01a 2307
+
+5
+
+ Page 6
+
+Link training for Electrical/Optical Interfaces
+
+ LinkTrainComplete
+
+ Electrical Optical
+ Training Training
+
+ Host Host
+ Module Fiber Module
+ ASIC ASIC
+
+ ElectricalTrain
+ ElectricalTrainComplete
+ Module Electrical Host ASIC
+ OpticalTrainComplete Side Training State
+ State Machine Machine
+ LinkTrainComplete OpticalTrainDone
+
+ Module Optical OpticalTrain
+ Side State
+ LinkTrainComplete
+ machine
+
+6
+
+ Page 7
+
+Multiple Segment In Band(IB) Training
+ Optical Link
+
+ LinkTrainComplete
+
+ Host ASIC Re timer Module Module Host ASIC
+
+7
+
+ Page 8
+
+Re Timer/Module/ASIC State Machines
+
+ • Host End(HE) – Side closest to Host ASIC
+ • Optical End(OE)– Side closest to Optical Fibre
+ • Separate State Diagrams for HE and OE State Machines
+ • Rx TTS Status[15] from the Host ASIC used to go into flow through
+ mode on Re Timers and Modules in the path
+
+8
+
+ Page 9
+
+Currently Defined Training Frame Control Field with Proposed New Bits
+
+ 6:HostEnd Train
+ 5:OpticalEnd Train
+
+9
+
+ Page 10
+
+Currently Defined Training Frame Status Field with proposed New Bits
+
+ Change name to LinkTrainComplete(Used to Signal
+ Completion of Training on the entire Link)
+
+ HostEndTrainComplete
+
+ OpticalEndTrainComplete
+
+ Set to 101 for c( 3)
+
+10
+
+ Page 11
+
+Host ASIC State Machine
+
+ Reset
+
+ Train Init
+
+ Tx TrainComp<=False
+ Tx TrainCmd<=False
+
+ Reset
+ Train Enabled &&
+ Start Train
+
+ Train !Train Success Timeout
+ Tx
+ Train Error
+ Tx TrainCmd<=True
+
+ Train Success
+
+ Train
+ Tx Done Timeout
+ Tx TrainComp<=True
+ Tx TrainCmd<=False
+
+ Rx TrainComp &&
+ OE TrainComp
+
+ Local
+ Reset Train Done
+ Tx TrainComp<=True
+ Host TrainComp<=True
+
+ Tx TrainCmd = Tx TTS Control[5]
+ Tx TrainComp = Tx TTS Status[6]
+ OE Train comp= Rx TTS Status[6]
+ Rx TrainComp <= Rx TTS Status[13]
+ Host TrainComp = Tx TTS Status[15]
+ Host ASIC Training State Machine
+
+11
+
+ Page 12
+
+Module State Diagrams
+
+ Reset Reset
+
+ HE OE
+ Train Init Train Init
+ Tx OE Train Comp<=False OE Train Done<=False
+ Tx TrainComp<=False
+ Tx TrainCmd<=False Tx TrainComp<=False
+ Flow Thru<=False Tx TrainCmd<=False
+
+ Reset Reset
+ Train Enabled && Train Enabled &&
+ Start Train Start Train
+ Train Train !Train Success Timeout !Train Success Timeout
+ Host End Tx OE Tx Train Error Train Error
+ Tx TrainCmd<=True Tx TrainCmd<=True
+
+ Train Success Train Success
+
+ Train Host Train OE
+ EndTx Done Timeout Tx Done Timeout
+ Tx TrainComp<=True
+ Tx TrainComp<=True
+ Tx TrainCmd<=False
+
+ OE Train Done(From Optical End Training State
+ Machine) OE Rx TrainComp
+
+ HE OE
+ Train Done Timeout Train Done Timeout
+ Tx TrainComp<=True
+ Tx OE Train Comp<=True OE Train Done<=True
+
+ Host Train comp RT Flow Thru
+
+ Local Local
+ Reset Train Done Reset Train Done
+ Enter Flow through
+ Enter Flow through
+ RT Flow Thru<=True
+
+ Tx TrainCmd = Tx TTS Control[6]
+ Tx TrainComp = Tx TTS Status[13] Tx TrainComp = Tx TTS Status[6]
+ Tx OE Train comp= Tx TTS Status[6] Tx Train cmd= Tx TTS Control[5]
+ Host Train comp = Rx TTS Status[15] OE TrainComp = Rx TTS Status[6]
+ Host End Training State Machine Optical End Training State Machine
+12
+
+ Page 13
+
+Re timer State Diagrams
+ Reset Reset
+
+ HE OE
+ Train Init Train Init
+ Tx OE Train Comp<=False OE Train Done<=False
+ Tx TrainComp<=False
+ Tx TrainCmd<=False Tx TrainComp<=False
+ Flow Thru<=False Tx TrainCmd<=False
+
+ Reset Reset
+ Train Enabled && Train Enabled &&
+ Start Train Start Train
+ Train Train !Train Success Timeout !Train Success Timeout
+ Host End Tx OE Tx Train Error Train Error
+ Tx TrainCmd<=True Tx TrainCmd<=True
+
+ Train Success Train Success
+
+ Train Host Train OE
+ EndTx Done Timeout Tx Done Timeout
+ Tx TrainComp<=True
+ Tx TrainComp<=True
+ Tx TrainCmd<=False
+
+ OE Train Done(From Optical End Training State
+ HE Rx TrainComp &&
+ Machine)
+ OE TrainComp
+
+ HE OE
+ Train Done Timeout Train Done Timeout
+ Tx TrainComp<=True
+ Tx OE Train Comp<=True OE Train Done<=True
+
+ Host Train comp RT Flow Thru
+
+ Local Local
+ Reset Train Done Reset Train Done
+ Enter Flow through
+ Enter Flow through
+ RT Flow Thru<=True
+
+ Tx TrainCmd = Tx TTS Control[6] Tx TrainComp = Tx TTS Status[6]
+ Tx TrainComp = Tx TTS Status[13] HE Rx TrainComp= Rx TTS Status[13]
+ Tx OE Train comp= Tx TTS Status[6] Tx Train cmd= Tx TTS Control[5]
+ Host Train comp = Rx TTS Status[15] OE TrainComp = Rx TTS Status[6]
+ Host End Training State Machine Optical End Training State Machine
+
+13
+
+ Page 14
+
+Host ASIC Link Bring Up Flow with In Band TxFIR Training
+
+ RxRateSel
+ N/A LSN Start N/A
+
+ TxRateSel
+ N/A N/A
+
+ Linkup watchdog timer (25 seconds)
+ Switch to Negotiated Speed
+ RxSN bit
+ (RxStatus[14]) N/A
+
+ TxSN bit 32us min
+ (TxStatus[14]) N/A
+
+ Module switch to Flow Through
+ Tx UI 100ms
+ 28 56.1 56.1 (Gbd) Squelch
+ Receiver Fine Tuning
+
+ Reciever Frame Lock Bit Electrical Link Train Start N/A N/A TxStatus[9]
+
+ RxStatus[9] N/A N/A
+ Link Wait Time
+
+ ElectTrainComplete Bit Electrical Link Train Complete N/A N/A TxStatus[13]
+
+ RxStatus[13] N/A N/A
+
+ OpticalTrainComplete Bit
+ N/A N/A
+ RxStatus[6]
+
+ LinkTrainComplete Bit N/A N/A
+ TxStatus[15]
+
+ TxFIR Search Complete(TxStatus[15]==1 && RxStatus[15==1)
+
+ RxStatus[15]
+ N/A N/A 32 96us
+
+ Tx
+ NRZ PAM4 Squelch PAM4 Modulation
+
+14
+
+ Page 15
+
+OB Link Training Concept aka CMIS LT(oif2022.430.01)
+
+ VSR/C2M Application Diagram
+
+ RxMod
+ TxHost
+ uC/DSP SerDesRX/DSP
+ Adaptation
+ RxHost TxMod Module CDR/DSP SerDes IP Core
+ Host
+ SerDesRX/DSP
+ ASIC/Switch
+ DSP LT
+ uC/ Host LT Engine
+ Host Management Adaptation Engine
+ Criteria for link Bring up
+ Module Skip LT, Use presets,
+ CPU/MCU evoke LT on host mod or
+ Host CPU Subsystem mod host, Create new
+ CMIS
+ presets & store.
+
+ TWI
+
+15
+
+ Page 16
+
+OB vs IB Link training Comparison
+
+ IB Link training OB Link Training
+ Rx Serdes Tuning of FFE on Tx Serdes Yes Yes
+ Message Passing In Band (High Bandwidth) Out of Band Using Two
+ Wire Link e.g. I2C(Lower
+ Bandwidth)
+ Training of Electrical Link Yes Yes
+
+ Multiple Electrical Segment Links Yes Yes
+
+ Optical Links Yes No
+
+ System Management CPU Involvement No Yes
+
+ Incremental Training After Link Up No Yes(Non Disruptive?)
+
+ Scalable to High Port Count Switches Yes ?
+
+16
+
+ Page 17
+
+Further Study Areas
+
+ Is RX Adaptation good enough for the Host ASIC/Re timer Serdes after switching to a
+ recovered clock instead of an internally generated clock?
+ How to force this RX adaptation – Squelch or some other mechanism
+ What is one of the entities in the link segments does not support IB LT or is not currently
+ in a state to complete it successfully?
+ Time allotment
+ Every link segment
+ Overall Link Bring Up
+ New Common Frame formats for IEEE/FC that allow optimization of all link parameters
+
+17
+
+ Page 18
+
+Summary
+
+ Propose using IB Link training with TTS frames as the training mechanism for all Link Segments
+ Support for Single/Multiple Electrical Segment Links and Optical Links
+ Training State Machines already exist in several Serdes/DSP Architecture. Training frame
+ generators/checkers/convergence algorithms don’t need to be added in most cases
+ No need to move this already existing IB function to an OB Management CPU as
+ Management CPU Bandwidth is limited especially in large port count switches
+ Management CPU cannot handle OB Optical training
+
+18
+
+ Page 19
+
+Thanks
+
+19

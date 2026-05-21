@@ -1,0 +1,64 @@
+Editorial Team Comment Resolution Common Topics
+
+ Page 1
+
+802.3dj D2.3
+ Comment Resolution
+ Common Topics
+
+ Matt Brown (Qualcomm), 802.3dj Chief Editor
+ <others 
+
+January 2026 IEEE P802.3dj Task Force 1
+
+ Page 2
+
+Introduction
+
+ ● This slide package was assembled by the 802.3dj editorial team to provide
+ background and detailed resolutions to aid in comment resolution.
+ ● Specifically, these slides are for the various common topic comments.
+
+January 2026 IEEE P802.3dj Task Force 2
+
+ Page 3
+
+Mask table
+ Comment 103
+
+ The comment premise and proposal are incorrect. See next slide.
+
+ The proposed response is thus:
+
+ PROPOSED REJECT.
+
+ This comment does not apply to the substantive changes between IEEE P802.3dj D2.2 and D2.3
+ or the unsatisfied negative comments from previous drafts. Hence it is not within the scope of the
+ recirculation ballot.
+
+ The histogram mask (upper limit) H max(k) is defined in 174A.9.5 where the mask value for k =
+ 16 is defined (and calculated) as the probability of 16 test symbol errors; not greater than or equal
+ to 16 test symbol errors as the comment purports.
+
+ The draft is correct as written.
+
+January 2026 IEEE P802.3dj Task Force 3
+
+ Page 4
+
+Mask table
+ Comment 103
+
+The measurement method is defined in 174A.9.5.
+
+The mask H max(k) is calculated based on k being:
+“H max(k) is the probability of k error test symbols in a test block with given random bit errors
+with a BER equal to BER max.”
+
+The confusion may be that for the actual measured histograms defined in 174A.9.3:
+“H m(i)(16) is the probability of 16 or more test symbol errors in a test block for lane i.”
+
+Given that the table defines H max and not H m, Table 180 20 and other similar tables
+are correct as written.
+
+ January 2026 IEEE P802.3dj Task Force 4

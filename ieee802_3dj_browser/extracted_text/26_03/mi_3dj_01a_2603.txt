@@ -1,0 +1,84 @@
+Update MDIO register of local tp mode variable of CL 178B
+
+ Page 1
+
+Update MDIO register of local tp mode variable of CL 178B
+
+Guangcan Mi, Xuebo Wang, Yingzhao Hua, Kai Dui
+ Huawei
+
+ Page 2
+
+Introduction
+
+➢Local tp mode is a variable of ILT state diagram. An MDIO register is mapped to this variable.
+ However the mapping seems to be mismatching the meaning of the variable.
+➢A proposal of updating the MDIO mapping of the local tp mode is provided in this contribution.
+➢A similar case was found in 802.3ck.
+
+ 2 IEEE 802.3dj March Plenary 2026
+
+ Page 3
+
+Current mapping
+
+local tp mode <= received LP training pattern request
+local tp mode = local Training Frame status field
+
+ Relates to local device control, indicates the Control
+ field in the Training Frame sent from LD, the training
+ pattern request bit is meant for LP
+
+ Same chain of thought applies to local mc mode
+
+ 3 IEEE 802.3dj March Plenary 2026
+
+ Page 4
+
+Related mapping – local tp mode
+
+ local tp mode <= received LP training pattern request
+ local tp mode = local Training Frame status field
+
+Option A：
+1.1120, Control information received from Link
+Partner, i.e., received LP training pattern request,
+where local tp mode get its value from.
+
+Option B：
+1.1420, Status field of the training frame sent
+from local device, local tp mode determines the
+value of the status field bit.
+
+ Preferred by the authors
+
+ Same chain of thought applies to local mc mode
+
+ 4 IEEE 802.3dj March Plenary 2026
+
+ Page 5
+
+Proposed change to 802.3dj D3.0
+
+ 1.1420.11:10
+
+ 45.2.1.167
+
+ 1.1420.13:12
+
+ 5 IEEE 802.3dj March Plenary 2026
+
+ Page 6
+
+Similar issue in 802.3ck and CL136 of 802.3 base standard
+
+ • Defined in CL 136,
+ • not mapped to MDIO in CL 136.
+ • Assigned MDIO register in
+ CL162
+
+ 6 IEEE 802.3dj March Plenary 2026
+
+ Page 7
+
+THANK YOU
