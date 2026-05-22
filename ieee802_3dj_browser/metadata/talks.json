@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-21T18:35:22.689917+00:00",
+  "generated_at": "2026-05-22T03:25:04.030019+00:00",
   "source": "cached IEEE meeting index.html pages",
   "document_count": 986,
   "talks": [
@@ -2155,10 +2155,12 @@
       "presentation_date_iso": "2023-05-24",
       "presenters": [
         "Tao Gui",
-        "QianXiang",
+        "Qian Xiang",
         "Xiang Liu"
       ],
       "affiliations": [
+        "Huawei",
+        "Huawei",
         "Huawei"
       ],
       "presenter_affiliations": [
@@ -2167,12 +2169,12 @@
           "affiliation": "Huawei"
         },
         {
-          "presenter": "QianXiang",
-          "affiliation": ""
+          "presenter": "Qian Xiang",
+          "affiliation": "Huawei"
         },
         {
           "presenter": "Xiang Liu",
-          "affiliation": ""
+          "affiliation": "Huawei"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/23_05/index.html",
@@ -2841,15 +2843,26 @@
       "presenters": [
         "Mike Li",
         "Jenny Jiang",
+        "Yi Heng Khor",
         "Hsinho Wu",
         "Masashi Shimanouchi",
         "Ilia Radashkevich",
         "Itamar Levin",
-        "Ariel Cohen,",
-        "Ajay Balankutty"
+        "Ariel Cohen",
+        "Megha Shanbhag",
+        "Nathan Tracy"
       ],
       "affiliations": [
-        "Intel"
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "TE",
+        "TE"
       ],
       "presenter_affiliations": [
         {
@@ -2858,31 +2871,39 @@
         },
         {
           "presenter": "Jenny Jiang",
-          "affiliation": ""
+          "affiliation": "Intel"
+        },
+        {
+          "presenter": "Yi Heng Khor",
+          "affiliation": "Intel"
         },
         {
           "presenter": "Hsinho Wu",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
           "presenter": "Masashi Shimanouchi",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
           "presenter": "Ilia Radashkevich",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
           "presenter": "Itamar Levin",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
-          "presenter": "Ariel Cohen,",
-          "affiliation": ""
+          "presenter": "Ariel Cohen",
+          "affiliation": "Intel"
         },
         {
-          "presenter": "Ajay Balankutty",
-          "affiliation": ""
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE"
+        },
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/23_05/index.html",
@@ -2901,9 +2922,9 @@
       "meeting": "23_05",
       "filename": "li_3dj_10a_2305.pdf",
       "stem": "li_3dj_10a_2305",
-      "title": "224 Gbps-PAM4 Long Reach Link Simulation and Analysis with a 1 Meter DAC Channel: Design B",
-      "website_title": "224 Gbps-PAM4 Long Reach Link Simulation and Analysis with a 1 Meter DAC Channel: Design B",
-      "title_cell_text": "224 Gbps-PAM4 Long Reach Link Simulation and Analysis with a 1 Meter DAC Channel: Design B Reference: A 224 Gbps-PAM4 1 Meter DAC Long Reach Channel and its Characteristics: Design B",
+      "title": "224 Gbps-PAM4 CR Link Simulation and Analysis with a 1 Meter DAC Channel: Design B",
+      "website_title": "224 Gbps-PAM4 CR Link Simulation and Analysis with a 1 Meter DAC Channel: Design B",
+      "title_cell_text": "224 Gbps-PAM4 CR Link Simulation and Analysis with a 1 Meter DAC Channel: Design B",
       "presentation_code": "14",
       "file_code": "",
       "presentation_date": "15-May-2023",
@@ -2911,15 +2932,28 @@
       "presenters": [
         "Mike Li",
         "Jenny Jiang",
+        "Yi Heng Khor",
         "Hsinho Wu",
         "Masashi Shimanouchi",
         "Ilia Radashkevich",
         "Itamar Levin",
-        "Ariel Cohen,",
-        "Ajay Balankutty"
+        "Ariel Cohen",
+        "Ajay Balankutty",
+        "Megha Shanbhag",
+        "Nathan Tracy"
       ],
       "affiliations": [
-        "Intel"
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "Intel",
+        "TE",
+        "TE"
       ],
       "presenter_affiliations": [
         {
@@ -2928,31 +2962,43 @@
         },
         {
           "presenter": "Jenny Jiang",
-          "affiliation": ""
+          "affiliation": "Intel"
+        },
+        {
+          "presenter": "Yi Heng Khor",
+          "affiliation": "Intel"
         },
         {
           "presenter": "Hsinho Wu",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
           "presenter": "Masashi Shimanouchi",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
           "presenter": "Ilia Radashkevich",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
           "presenter": "Itamar Levin",
-          "affiliation": ""
+          "affiliation": "Intel"
         },
         {
-          "presenter": "Ariel Cohen,",
-          "affiliation": ""
+          "presenter": "Ariel Cohen",
+          "affiliation": "Intel"
         },
         {
           "presenter": "Ajay Balankutty",
-          "affiliation": ""
+          "affiliation": "Intel"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE"
+        },
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/23_05/index.html",
@@ -4771,9 +4817,9 @@
       "meeting": "23_07",
       "filename": "he_3dj_03b_2307.pdf",
       "stem": "he_3dj_03b_2307",
-      "title": "Update - Inner Codeword Self-sync Proposal",
-      "website_title": "Update - Inner Codeword Self-sync Proposal",
-      "title_cell_text": "Inner Codeword Self-sync Proposal Update - Inner Codeword Self-sync Proposal",
+      "title": "Inner Codeword Self-sync Proposal",
+      "website_title": "Inner Codeword Self-sync Proposal",
+      "title_cell_text": "Inner Codeword Self-sync Proposal",
       "presentation_code": "13",
       "file_code": "",
       "presentation_date": "17-Jul-2023 17-Jul-2023",
@@ -5640,9 +5686,30 @@
       "file_code": "",
       "presentation_date": "",
       "presentation_date_iso": "",
-      "presenters": [],
-      "affiliations": [],
-      "presenter_affiliations": [],
+      "presenters": [
+        "Richard Mellitz",
+        "Kent Lusted",
+        "Matt Brown"
+      ],
+      "affiliations": [
+        "Samtec",
+        "Intel",
+        "Alphawave Semi"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Richard Mellitz",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Intel"
+        },
+        {
+          "presenter": "Matt Brown",
+          "affiliation": "Alphawave Semi"
+        }
+      ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/23_07/index.html",
       "source_parent_path": "ieee802_3dj_cache/23_07/index.html",
       "presentation_url": "https://www.ieee802.org/3/dj/public/23_07/mellitz_3dj_01a_2307.pdf",
@@ -7767,9 +7834,24 @@
       "file_code": "",
       "presentation_date": "",
       "presentation_date_iso": "",
-      "presenters": [],
-      "affiliations": [],
-      "presenter_affiliations": [],
+      "presenters": [
+        "Kent Lusted",
+        "Matt Brown"
+      ],
+      "affiliations": [
+        "Intel Corporation",
+        "Alphawave Semi"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Intel Corporation"
+        },
+        {
+          "presenter": "Matt Brown",
+          "affiliation": "Alphawave Semi"
+        }
+      ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/23_09/index.html",
       "source_parent_path": "ieee802_3dj_cache/23_09/index.html",
       "presentation_url": "https://www.ieee802.org/3/dj/public/23_09/lusted_3dj_05_2309.pdf",
@@ -12487,7 +12569,7 @@
       "presenters": [
         "Xiang Liu",
         "Qirui Fan",
-        "Robert Rodes",
+        "Roberto Rodes",
         "Maxim Kuschnerov",
         "Rang-Chen (Ryan) Yu",
         "Ernest Muhigana",
@@ -12522,7 +12604,7 @@
           "affiliation": "Huawei"
         },
         {
-          "presenter": "Robert Rodes",
+          "presenter": "Roberto Rodes",
           "affiliation": "Coherent"
         },
         {
@@ -13492,7 +13574,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -13514,7 +13596,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -13545,7 +13627,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -13567,7 +13649,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -13944,7 +14026,7 @@
       ],
       "affiliations": [
         "Ghiasi Quantum / Marvell",
-        "Broadchom",
+        "Broadcom",
         "Coherent",
         "Quintessent",
         "Marvell",
@@ -13957,7 +14039,7 @@
         },
         {
           "presenter": "Vasu Parthasarathy",
-          "affiliation": "Broadchom"
+          "affiliation": "Broadcom"
         },
         {
           "presenter": "Roberto Rodes",
@@ -15525,7 +15607,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -15547,7 +15629,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -18280,9 +18362,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01a_2406.pdf",
       "stem": "brown_3dj_01a_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18333,9 +18415,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01b_2406.pdf",
       "stem": "brown_3dj_01b_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18386,9 +18468,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01c_2406.pdf",
       "stem": "brown_3dj_01c_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18439,9 +18521,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01d_2406.pdf",
       "stem": "brown_3dj_01d_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18492,9 +18574,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01e_2406.pdf",
       "stem": "brown_3dj_01e_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18545,9 +18627,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01f_2406.pdf",
       "stem": "brown_3dj_01f_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18598,9 +18680,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01g_2406.pdf",
       "stem": "brown_3dj_01g_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18651,9 +18733,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01h_2406.pdf",
       "stem": "brown_3dj_01h_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18704,9 +18786,9 @@
       "meeting": "24_06",
       "filename": "brown_3dj_01j_2406.pdf",
       "stem": "brown_3dj_01j_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Comment Resolution Agenda Update - Start of 04 Jun Update - End of 04 Jun Update - End of 05 Jun Update - End of 06 Jun Update - Start of 10 Jun Update - End of 10 Jun Update - End of 11 Jun Update - Start of 13 Jun Update - End of 13 Jun",
+      "title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-June-2024",
@@ -18757,28 +18839,23 @@
       "meeting": "24_06",
       "filename": "brown_3dj_02_2406.pdf",
       "stem": "brown_3dj_02_2406",
-      "title": "Common Topics",
-      "website_title": "Common Topics",
-      "title_cell_text": "Common Topics (as of 03 Jun 2024) Update @ 03 Jun 2024 TF Meeting Update Start of 12 Jun",
+      "title": "802.3dj D1.0 Comment Resolution Common Topics",
+      "website_title": "802.3dj D1.0 Comment Resolution Common Topics",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Common Topics",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-Jun-2024",
       "presentation_date_iso": "2024-06-03",
       "presenters": [
-        "brown_02",
-        "brown_02a"
+        "Matt Brown"
       ],
       "affiliations": [
-        "Matt Brown"
+        "Alphawave Semi"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "brown_02",
-          "affiliation": "Matt Brown"
-        },
-        {
-          "presenter": "brown_02a",
-          "affiliation": ""
+          "presenter": "Matt Brown",
+          "affiliation": "Alphawave Semi"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_06/index.html",
@@ -18797,28 +18874,29 @@
       "meeting": "24_06",
       "filename": "brown_3dj_02a_2406.pdf",
       "stem": "brown_3dj_02a_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Common Topics (as of 03 Jun 2024) Update @ 03 Jun 2024 TF Meeting Update Start of 12 Jun",
+      "title": "802.3dj D1.0 Comment Resolution Common Topics",
+      "website_title": "802.3dj D1.0 Comment Resolution Common Topics",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Common Topics",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-Jun-2024",
       "presentation_date_iso": "2024-06-03",
       "presenters": [
-        "brown_02",
-        "brown_02a"
+        "Matt Brown",
+        "Leon Bruckman"
       ],
       "affiliations": [
-        "Matt Brown"
+        "Alphawave Semi",
+        "Huawei"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "brown_02",
-          "affiliation": "Matt Brown"
+          "presenter": "Matt Brown",
+          "affiliation": "Alphawave Semi"
         },
         {
-          "presenter": "brown_02a",
-          "affiliation": ""
+          "presenter": "Leon Bruckman",
+          "affiliation": "Huawei"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_06/index.html",
@@ -18837,28 +18915,41 @@
       "meeting": "24_06",
       "filename": "brown_3dj_02b_2406.pdf",
       "stem": "brown_3dj_02b_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Common Topics (as of 03 Jun 2024) Update @ 03 Jun 2024 TF Meeting Update Start of 12 Jun",
+      "title": "802.3dj D1.0 Comment Resolution Common Topics",
+      "website_title": "802.3dj D1.0 Comment Resolution Common Topics",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Common Topics",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "03-Jun-2024",
       "presentation_date_iso": "2024-06-03",
       "presenters": [
-        "brown_02",
-        "brown_02a"
+        "Matt Brown",
+        "Leon Bruckman",
+        "Gary Nicholl",
+        "Adee Ran"
       ],
       "affiliations": [
-        "Matt Brown"
+        "Alphawave Semi",
+        "Huawei",
+        "Cisco",
+        "Cisco"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "brown_02",
-          "affiliation": "Matt Brown"
+          "presenter": "Matt Brown",
+          "affiliation": "Alphawave Semi"
         },
         {
-          "presenter": "brown_02a",
-          "affiliation": ""
+          "presenter": "Leon Bruckman",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Gary Nicholl",
+          "affiliation": "Cisco"
+        },
+        {
+          "presenter": "Adee Ran",
+          "affiliation": "Cisco"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_06/index.html",
@@ -18955,23 +19046,33 @@
       "presentation_date": "04-Jun-2024 29-May-2024",
       "presentation_date_iso": "2024-06-04",
       "presenters": [
-        "loewenthal_01",
-        "loewenthal_02"
-      ],
-      "affiliations": [
         "Arnon Loewenthal",
         "Omri Levy",
         "Zvi Rechtman",
         "Amir Rubin"
       ],
+      "affiliations": [
+        "Alphawave Semi",
+        "Alphawave Semi",
+        "NVIDIA",
+        "NVIDIA"
+      ],
       "presenter_affiliations": [
         {
-          "presenter": "loewenthal_01",
-          "affiliation": "Arnon Loewenthal"
+          "presenter": "Arnon Loewenthal",
+          "affiliation": "Alphawave Semi"
         },
         {
-          "presenter": "loewenthal_02",
-          "affiliation": "Omri Levy"
+          "presenter": "Omri Levy",
+          "affiliation": "Alphawave Semi"
+        },
+        {
+          "presenter": "Zvi Rechtman",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "presenter": "Amir Rubin",
+          "affiliation": "NVIDIA"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_06/index.html",
@@ -19196,9 +19297,9 @@
       "meeting": "24_06",
       "filename": "nicholl_3dj_01a_2406.pdf",
       "stem": "nicholl_3dj_01a_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Logic Track (as of 03 Jun 2024) Update - Start of 10 June Update - End of 10 June",
+      "title": "802.3dj D1.0 Comment Resolution Logic Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Logic Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Logic Track",
       "presentation_code": "",
       "file_code": "nicholl_01",
       "presentation_date": "03-June-2024",
@@ -19231,9 +19332,9 @@
       "meeting": "24_06",
       "filename": "nicholl_3dj_01b_2406.pdf",
       "stem": "nicholl_3dj_01b_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Logic Track (as of 03 Jun 2024) Update - Start of 10 June Update - End of 10 June",
+      "title": "802.3dj D1.0 Comment Resolution Logic Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Logic Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Logic Track",
       "presentation_code": "",
       "file_code": "nicholl_01",
       "presentation_date": "03-June-2024",
@@ -19301,9 +19402,9 @@
       "meeting": "24_06",
       "filename": "ran_3dj_01a_2406.pdf",
       "stem": "ran_3dj_01a_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Electrical Track (as of 03 Jun 2024) Update (as of end of 04 Jun) Update (as of end of 05 Jun) Update (as of end of 10 Jun) Update (as of end of 11 Jun) Update (as of end of 12 Jun) Update (as of end of 13 Jun)",
+      "title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "03-June-2024",
@@ -19336,9 +19437,9 @@
       "meeting": "24_06",
       "filename": "ran_3dj_01b_2406.pdf",
       "stem": "ran_3dj_01b_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Electrical Track (as of 03 Jun 2024) Update (as of end of 04 Jun) Update (as of end of 05 Jun) Update (as of end of 10 Jun) Update (as of end of 11 Jun) Update (as of end of 12 Jun) Update (as of end of 13 Jun)",
+      "title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "03-June-2024",
@@ -19371,9 +19472,9 @@
       "meeting": "24_06",
       "filename": "ran_3dj_01c_2406.pdf",
       "stem": "ran_3dj_01c_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Electrical Track (as of 03 Jun 2024) Update (as of end of 04 Jun) Update (as of end of 05 Jun) Update (as of end of 10 Jun) Update (as of end of 11 Jun) Update (as of end of 12 Jun) Update (as of end of 13 Jun)",
+      "title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "03-June-2024",
@@ -19406,9 +19507,9 @@
       "meeting": "24_06",
       "filename": "ran_3dj_01d_2406.pdf",
       "stem": "ran_3dj_01d_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Electrical Track (as of 03 Jun 2024) Update (as of end of 04 Jun) Update (as of end of 05 Jun) Update (as of end of 10 Jun) Update (as of end of 11 Jun) Update (as of end of 12 Jun) Update (as of end of 13 Jun)",
+      "title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "03-June-2024",
@@ -19441,9 +19542,9 @@
       "meeting": "24_06",
       "filename": "ran_3dj_01e_2406.pdf",
       "stem": "ran_3dj_01e_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Electrical Track (as of 03 Jun 2024) Update (as of end of 04 Jun) Update (as of end of 05 Jun) Update (as of end of 10 Jun) Update (as of end of 11 Jun) Update (as of end of 12 Jun) Update (as of end of 13 Jun)",
+      "title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "03-June-2024",
@@ -19476,9 +19577,9 @@
       "meeting": "24_06",
       "filename": "ran_3dj_01f_2406.pdf",
       "stem": "ran_3dj_01f_2406",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Electrical Track (as of 03 Jun 2024) Update (as of end of 04 Jun) Update (as of end of 05 Jun) Update (as of end of 10 Jun) Update (as of end of 11 Jun) Update (as of end of 12 Jun) Update (as of end of 13 Jun)",
+      "title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "03-June-2024",
@@ -19658,7 +19759,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -19680,7 +19781,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -21563,16 +21664,31 @@
       "meeting": "24_07",
       "filename": "Vince Ferretti and Kazuhide Nakajima.pdf",
       "stem": "Vince Ferretti and Kazuhide Nakajima",
-      "title": "ITU-T / IEEE Joint Workshop - A Review of ITU-T SG15 Q5 July 2024 Liasison Response on Single Mode Fiber Properties and revised Appendix for ITU-T G.652",
-      "website_title": "ITU-T / IEEE Joint Workshop - A Review of ITU-T SG15 Q5 July 2024 Liasison Response on Single Mode Fiber Properties and revised Appendix for ITU-T G.652",
-      "title_cell_text": "ITU-T SG15 to IEEE 802.3: LS on revision of Recommendation G.652 Attachment1 (Password protected) Attachment2 (Password protected) ITU-T / IEEE Joint Workshop - A Review of ITU-T SG15 Q5 July 2024 Liasison Response on Single Mode Fiber Properties and revised Appendix for ITU-T G.652",
+      "title": "ITU-T / IEEE Joint Workshop - A Review of ITU-T SG15 Q5 July 2024 Liaison Response on Single Mode Fiber Properties and revised Appendix for ITU-T G.652",
+      "website_title": "ITU-T / IEEE Joint Workshop - A Review of ITU-T SG15 Q5 July 2024 Liaison Response on Single Mode Fiber Properties and revised Appendix for ITU-T G.652",
+      "title_cell_text": "ITU-T / IEEE Joint Workshop - A Review of ITU-T SG15 Q5 July 2024 Liaison Response on Single Mode Fiber Properties and revised Appendix for ITU-T G.652",
       "presentation_code": "",
       "file_code": "",
       "presentation_date": "",
       "presentation_date_iso": "",
-      "presenters": [],
-      "affiliations": [],
-      "presenter_affiliations": [],
+      "presenters": [
+        "Vince Ferretti",
+        "Kazuhide Nakajima"
+      ],
+      "affiliations": [
+        "Corning / Associate Rapporteur ITU-T SG15 Q5",
+        "NTT / Rapporteur ITU-T SG15 Q5"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Vince Ferretti",
+          "affiliation": "Corning / Associate Rapporteur ITU-T SG15 Q5"
+        },
+        {
+          "presenter": "Kazuhide Nakajima",
+          "affiliation": "NTT / Rapporteur ITU-T SG15 Q5"
+        }
+      ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_07/index.html",
       "source_parent_path": "ieee802_3dj_cache/24_07/index.html",
       "presentation_url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2024/0713/Documents/Vince%20Ferretti%20and%20Kazuhide%20Nakajima.pdf",
@@ -21844,7 +21960,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -21866,7 +21982,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -21897,7 +22013,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -21919,7 +22035,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -21939,9 +22055,9 @@
       "meeting": "24_09",
       "filename": "brown_3dj_02a_2409.pdf",
       "stem": "brown_3dj_02a_2409",
-      "title": "Update (as of 12-Sep-2024)",
-      "website_title": "Update (as of 12-Sep-2024)",
-      "title_cell_text": "Sept 2024 Comment Resolution Agenda Update (as of 12-Sep-2024) Update (as of 18-Sep-2024) Update (as of 19-Sep-2024)",
+      "title": "P802.3dj D1.1 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.1 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.1 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "19-Sep-2024",
@@ -21950,7 +22066,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -21972,7 +22088,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -21992,9 +22108,9 @@
       "meeting": "24_09",
       "filename": "brown_3dj_02b_2409.pdf",
       "stem": "brown_3dj_02b_2409",
-      "title": "Update (as of 18-Sep-2024)",
-      "website_title": "Update (as of 18-Sep-2024)",
-      "title_cell_text": "Sept 2024 Comment Resolution Agenda Update (as of 12-Sep-2024) Update (as of 18-Sep-2024) Update (as of 19-Sep-2024)",
+      "title": "P802.3dj D1.1 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.1 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.1 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "19-Sep-2024",
@@ -22003,7 +22119,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -22025,7 +22141,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -22045,9 +22161,9 @@
       "meeting": "24_09",
       "filename": "brown_3dj_02c_2409.pdf",
       "stem": "brown_3dj_02c_2409",
-      "title": "Update (as of 19-Sep-2024)",
-      "website_title": "Update (as of 19-Sep-2024)",
-      "title_cell_text": "Sept 2024 Comment Resolution Agenda Update (as of 12-Sep-2024) Update (as of 18-Sep-2024) Update (as of 19-Sep-2024)",
+      "title": "P802.3dj D1.1 Comment Resolution Agenda",
+      "website_title": "P802.3dj D1.1 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D1.1 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "19-Sep-2024",
@@ -22056,7 +22172,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -22078,7 +22194,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -23888,9 +24004,18 @@
       "file_code": "",
       "presentation_date": "",
       "presentation_date_iso": "",
-      "presenters": [],
-      "affiliations": [],
-      "presenter_affiliations": [],
+      "presenters": [
+        "Guangcan Mi"
+      ],
+      "affiliations": [
+        "Huawei Technologies Co., Ltd"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Guangcan Mi",
+          "affiliation": "Huawei Technologies Co., Ltd"
+        }
+      ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_09/index.html",
       "source_parent_path": "ieee802_3dj_cache/24_09/index.html",
       "presentation_url": "https://www.ieee802.org/3/dj/public/24_09/mi_3dj_02a_2409.pdf",
@@ -24048,9 +24173,9 @@
       "meeting": "24_09",
       "filename": "nicholl_3dj_01a_2409.pdf",
       "stem": "nicholl_3dj_01a_2409",
-      "title": "Update (As of 16 Sept)",
-      "website_title": "Update (As of 16 Sept)",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Logic Topics Update (As of 16 Sept) Update (As of 17 Sept)",
+      "title": "802.3dj D1.1 Comment Resolution Logic Topics",
+      "website_title": "802.3dj D1.1 Comment Resolution Logic Topics",
+      "title_cell_text": "802.3dj D1.1 Comment Resolution Logic Topics",
       "presentation_code": "",
       "file_code": "nicholl_01",
       "presentation_date": "17-Sep-2024",
@@ -24466,7 +24591,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -24488,7 +24613,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -24519,7 +24644,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -24541,7 +24666,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -25426,9 +25551,9 @@
       "meeting": "24_11",
       "filename": "issenhuth_3dj_01a_2411.pdf",
       "stem": "issenhuth_3dj_01a_2411",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Optics Track Update (As of 13 Nov)",
+      "title": "802.3dj D1.2 Comment Resolution Optical Track",
+      "website_title": "802.3dj D1.2 Comment Resolution Optical Track",
+      "title_cell_text": "802.3dj D1.2 Comment Resolution Optical Track",
       "presentation_code": "",
       "file_code": "issenhuth_01",
       "presentation_date": "07-Nov-2024",
@@ -25760,9 +25885,36 @@
       "file_code": "",
       "presentation_date": "",
       "presentation_date_iso": "",
-      "presenters": [],
-      "affiliations": [],
-      "presenter_affiliations": [],
+      "presenters": [
+        "Eric Maniloff",
+        "Riyaz Jamal",
+        "Xiang Liu",
+        "Qirui Fan"
+      ],
+      "affiliations": [
+        "Ciena",
+        "Ciena",
+        "Huawei",
+        "Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Eric Maniloff",
+          "affiliation": "Ciena"
+        },
+        {
+          "presenter": "Riyaz Jamal",
+          "affiliation": "Ciena"
+        },
+        {
+          "presenter": "Xiang Liu",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Qirui Fan",
+          "affiliation": "Huawei"
+        }
+      ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/24_11/index.html",
       "source_parent_path": "ieee802_3dj_cache/24_11/index.html",
       "presentation_url": "https://www.ieee802.org/3/dj/public/24_11/maniloff_3dj_01a_2411.pdf",
@@ -26112,9 +26264,9 @@
       "meeting": "24_11",
       "filename": "ran_3dj_01a_2411.pdf",
       "stem": "ran_3dj_01a_2411",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (As of 13 Nov)",
+      "title": "802.3dj D1.2 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D1.2 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D1.2 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "09-Nov-2024",
@@ -26473,7 +26625,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -26495,7 +26647,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -26526,7 +26678,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -26548,7 +26700,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -26579,7 +26731,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -26601,7 +26753,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -26674,9 +26826,9 @@
       "meeting": "25_01",
       "filename": "brown_3dj_03a_2501.pdf",
       "stem": "brown_3dj_03a_2501",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - \"Common\" Topics Update (as of 21 Jan 2025) Update (as of 23 Jan 2025)",
+      "title": "802.3dj D1.3 Comment Resolution Common Track",
+      "website_title": "802.3dj D1.3 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D1.3 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "23-Jan-2025",
@@ -26727,9 +26879,9 @@
       "meeting": "25_01",
       "filename": "brown_3dj_03b_2501.pdf",
       "stem": "brown_3dj_03b_2501",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - \"Common\" Topics Update (as of 21 Jan 2025) Update (as of 23 Jan 2025)",
+      "title": "802.3dj D1.3 Comment Resolution Common Track",
+      "website_title": "802.3dj D1.3 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D1.3 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "23-Jan-2025",
@@ -27447,9 +27599,9 @@
       "meeting": "25_01",
       "filename": "issenhuth_3dj_01a_2501.pdf",
       "stem": "issenhuth_3dj_01a_2501",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Optical Topics Update (As of 21 Jan 2025)",
+      "title": "802.3dj D1.3 Comment Resolution Optical Track",
+      "website_title": "802.3dj D1.3 Comment Resolution Optical Track",
+      "title_cell_text": "802.3dj D1.3 Comment Resolution Optical Track",
       "presentation_code": "",
       "file_code": "issenhuth_01",
       "presentation_date": "18-Jan-2025",
@@ -28549,7 +28701,7 @@
         "Matt Brown",
         "Gary Nicholl",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -28571,7 +28723,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -28603,7 +28755,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -28630,7 +28782,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -28697,9 +28849,9 @@
       "meeting": "25_03",
       "filename": "brown_3dj_03a_2503.pdf",
       "stem": "brown_3dj_03a_2503",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - \"Common\" Topics Update",
+      "title": "802.3dj D1.4 Comment Resolution Common Track",
+      "website_title": "802.3dj D1.4 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D1.4 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "13-Mar-2025",
@@ -29346,9 +29498,9 @@
       "meeting": "25_03",
       "filename": "nicholl_3dj_01a_2503.pdf",
       "stem": "nicholl_3dj_01a_2503",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Logic Topics Update",
+      "title": "802.3dj D1.4 Comment Resolution Logic Track",
+      "website_title": "802.3dj D1.4 Comment Resolution Logic Track",
+      "title_cell_text": "802.3dj D1.4 Comment Resolution Logic Track",
       "presentation_code": "",
       "file_code": "nicholl_01",
       "presentation_date": "12-Mar-2025",
@@ -31203,9 +31355,9 @@
       "meeting": "25_07",
       "filename": "brown_3dj_03a_2507.pdf",
       "stem": "brown_3dj_03a_2507",
-      "title": "Update - 10 Jul",
-      "website_title": "Update - 10 Jul",
-      "title_cell_text": "Editorial Team Comment Resolution - Common Track Update - 10 Jul Update - 21 Jul Update - 28 Jul",
+      "title": "802.3dj D2.0 Comment Resolution Common Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "08-Jul-2023",
@@ -31244,9 +31396,9 @@
       "meeting": "25_07",
       "filename": "brown_3dj_03b_2507.pdf",
       "stem": "brown_3dj_03b_2507",
-      "title": "Update - 21 Jul",
-      "website_title": "Update - 21 Jul",
-      "title_cell_text": "Editorial Team Comment Resolution - Common Track Update - 10 Jul Update - 21 Jul Update - 28 Jul",
+      "title": "802.3dj D2.0 Comment Resolution Common Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "08-Jul-2023",
@@ -31285,9 +31437,9 @@
       "meeting": "25_07",
       "filename": "brown_3dj_03c_2507.pdf",
       "stem": "brown_3dj_03c_2507",
-      "title": "Update - 28 Jul",
-      "website_title": "Update - 28 Jul",
-      "title_cell_text": "Editorial Team Comment Resolution - Common Track Update - 10 Jul Update - 21 Jul Update - 28 Jul",
+      "title": "802.3dj D2.0 Comment Resolution Common Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "08-Jul-2023",
@@ -31734,9 +31886,9 @@
       "meeting": "25_07",
       "filename": "cole_3dj_01e_2507.pdf",
       "stem": "cole_3dj_01e_2507",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Transmitter Functional Symbol Error Mask Test Proposal (Update to cole_3dj_01b_2507) Comments #392 Update Per Task Force Discussion",
+      "title": "Transmitter Functional Symbol Error Mask Test Proposal",
+      "website_title": "Transmitter Functional Symbol Error Mask Test Proposal",
+      "title_cell_text": "Transmitter Functional Symbol Error Mask Test Proposal",
       "presentation_code": "L2",
       "file_code": "cole_01",
       "presentation_date": "31-Jul-2025",
@@ -32200,15 +32352,33 @@
       "presentation_date": "16-Jul-2025",
       "presentation_date_iso": "2025-07-16",
       "presenters": [
-        "he_m_01"
+        "Michael He",
+        "Penny Xu",
+        "Xiangwei Zhang",
+        "Rang-Chen (Ryan) Yu"
       ],
       "affiliations": [
-        "Michael He"
+        "TeraHop Pte. Ltd.",
+        "TeraHop Pte. Ltd.",
+        "TeraHop Pte. Ltd.",
+        "TeraHop Pte. Ltd."
       ],
       "presenter_affiliations": [
         {
-          "presenter": "he_m_01",
-          "affiliation": "Michael He"
+          "presenter": "Michael He",
+          "affiliation": "TeraHop Pte. Ltd."
+        },
+        {
+          "presenter": "Penny Xu",
+          "affiliation": "TeraHop Pte. Ltd."
+        },
+        {
+          "presenter": "Xiangwei Zhang",
+          "affiliation": "TeraHop Pte. Ltd."
+        },
+        {
+          "presenter": "Rang-Chen (Ryan) Yu",
+          "affiliation": "TeraHop Pte. Ltd."
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/25_07/index.html",
@@ -32235,21 +32405,21 @@
       "presentation_date": "21-Jul-2025",
       "presentation_date_iso": "2025-07-21",
       "presenters": [
-        "he_x_01",
-        "he_x_02"
-      ],
-      "affiliations": [
         "Xiang He",
         "Xuebo Wang"
       ],
+      "affiliations": [
+        "Huawei",
+        "Huawei"
+      ],
       "presenter_affiliations": [
         {
-          "presenter": "he_x_01",
-          "affiliation": "Xiang He"
+          "presenter": "Xiang He",
+          "affiliation": "Huawei"
         },
         {
-          "presenter": "he_x_02",
-          "affiliation": "Xuebo Wang"
+          "presenter": "Xuebo Wang",
+          "affiliation": "Huawei"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/25_07/index.html",
@@ -32915,9 +33085,9 @@
       "meeting": "25_07",
       "filename": "ran_3dj_01_2507.pdf",
       "stem": "ran_3dj_01_2507",
-      "title": "Editorial Team Comment Resolution Background -Electric Track",
-      "website_title": "Editorial Team Comment Resolution Background -Electric Track",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (15 Jul 20205) Update (29 Jul 2025) Update (30 Jul 2025)",
+      "title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "08-Jul-2023",
@@ -32926,7 +33096,7 @@
         "Adee Ran",
         "Adam Healey",
         "Howard Heck",
-        "Sam Kocsi",
+        "Sam Kocsis",
         "Matt Brown"
       ],
       "affiliations": [
@@ -32950,7 +33120,7 @@
           "affiliation": "TE Connectivity"
         },
         {
-          "presenter": "Sam Kocsi",
+          "presenter": "Sam Kocsis",
           "affiliation": "Amphenol"
         },
         {
@@ -32974,9 +33144,9 @@
       "meeting": "25_07",
       "filename": "ran_3dj_01a_2507.pdf",
       "stem": "ran_3dj_01a_2507",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (15 Jul 20205) Update (29 Jul 2025) Update (30 Jul 2025)",
+      "title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "08-Jul-2023",
@@ -32985,7 +33155,7 @@
         "Adee Ran",
         "Adam Healey",
         "Howard Heck",
-        "Sam Kocsi",
+        "Sam Kocsis",
         "Matt Brown"
       ],
       "affiliations": [
@@ -33009,7 +33179,7 @@
           "affiliation": "TE Connectivity"
         },
         {
-          "presenter": "Sam Kocsi",
+          "presenter": "Sam Kocsis",
           "affiliation": "Amphenol"
         },
         {
@@ -33033,9 +33203,9 @@
       "meeting": "25_07",
       "filename": "ran_3dj_01b_2507.pdf",
       "stem": "ran_3dj_01b_2507",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (15 Jul 20205) Update (29 Jul 2025) Update (30 Jul 2025)",
+      "title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "08-Jul-2023",
@@ -33044,7 +33214,7 @@
         "Adee Ran",
         "Adam Healey",
         "Howard Heck",
-        "Sam Kocsi",
+        "Sam Kocsis",
         "Matt Brown"
       ],
       "affiliations": [
@@ -33068,7 +33238,7 @@
           "affiliation": "TE Connectivity"
         },
         {
-          "presenter": "Sam Kocsi",
+          "presenter": "Sam Kocsis",
           "affiliation": "Amphenol"
         },
         {
@@ -33092,9 +33262,9 @@
       "meeting": "25_07",
       "filename": "ran_3dj_01c_2507.pdf",
       "stem": "ran_3dj_01c_2507",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (15 Jul 20205) Update (29 Jul 2025) Update (30 Jul 2025)",
+      "title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.0 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.0 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "08-Jul-2023",
@@ -33103,7 +33273,7 @@
         "Adee Ran",
         "Adam Healey",
         "Howard Heck",
-        "Sam Kocsi",
+        "Sam Kocsis",
         "Matt Brown"
       ],
       "affiliations": [
@@ -33127,7 +33297,7 @@
           "affiliation": "TE Connectivity"
         },
         {
-          "presenter": "Sam Kocsi",
+          "presenter": "Sam Kocsis",
           "affiliation": "Amphenol"
         },
         {
@@ -33568,7 +33738,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -33595,7 +33765,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -33894,7 +34064,7 @@
         "Roberto Rodes",
         "Fred Tang",
         "Pengyue Wen",
-        "Rang-Chn Yu",
+        "Rang-Chen Yu",
         "Xiang Zhou"
       ],
       "affiliations": [
@@ -33978,7 +34148,7 @@
           "affiliation": "Meta"
         },
         {
-          "presenter": "Rang-Chn Yu",
+          "presenter": "Rang-Chen Yu",
           "affiliation": "Terahop"
         },
         {
@@ -34630,9 +34800,9 @@
       "meeting": "25_09",
       "filename": "issenhuth_3dj_01a_2509.pdf",
       "stem": "issenhuth_3dj_01a_2509",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Optical Topics Update - 16 Sept",
+      "title": "802.3dj D2.1 Comment Resolution Optical Track",
+      "website_title": "802.3dj D2.1 Comment Resolution Optical Track",
+      "title_cell_text": "802.3dj D2.1 Comment Resolution Optical Track",
       "presentation_code": "",
       "file_code": "issenhuth_01",
       "presentation_date": "16-Sep-2025",
@@ -35066,9 +35236,9 @@
       "meeting": "25_09",
       "filename": "nicholl_3dj_01a_2509.pdf",
       "stem": "nicholl_3dj_01a_2509",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Logic Topics Update - 17 Sept",
+      "title": "802.3dj D2.1 Comment Resolution Logic Track",
+      "website_title": "802.3dj D2.1 Comment Resolution Logic Track",
+      "title_cell_text": "802.3dj D2.1 Comment Resolution Logic Track",
       "presentation_code": "",
       "file_code": "nicholl_01",
       "presentation_date": "11-Sep-2025",
@@ -35213,9 +35383,9 @@
       "meeting": "25_09",
       "filename": "ran_3dj_01a_2509.pdf",
       "stem": "ran_3dj_01a_2509",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update - 15 Sep 2025 Update - 16 Sep 2025",
+      "title": "802.3dj D2.1 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.1 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.1 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "15-Sep-2025",
@@ -35260,9 +35430,9 @@
       "meeting": "25_09",
       "filename": "ran_3dj_01b_2509.pdf",
       "stem": "ran_3dj_01b_2509",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update - 15 Sep 2025 Update - 16 Sep 2025",
+      "title": "802.3dj D2.1 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.1 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.1 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "15-Sep-2025",
@@ -35603,9 +35773,9 @@
       "meeting": "25_09",
       "filename": "temprana_3dj_01_2509.pdf",
       "stem": "temprana_3dj_01_2509",
-      "title": "Supporting presentation",
-      "website_title": "Supporting presentation",
-      "title_cell_text": "Supporting presentation Comments #337, 338",
+      "title": "Supporting presentation for comments 337 & 338",
+      "website_title": "Supporting presentation for comments 337 & 338",
+      "title_cell_text": "Supporting presentation for comments 337 & 338",
       "presentation_code": "L1",
       "file_code": "temprana_01",
       "presentation_date": "11-Sep-2025",
@@ -35718,9 +35888,9 @@
       "meeting": "25_11",
       "filename": "brown_3dj_02a_2511.pdf",
       "stem": "brown_3dj_02a_2511",
-      "title": "Nov 2025 Comment Resolution Agenda",
-      "website_title": "Update",
-      "title_cell_text": "Nov 2025 Comment Resolution Agenda Update (12 Nov) Update (13 Nov)",
+      "title": "P802.3dj D2.2 Comment Resolution Agenda",
+      "website_title": "P802.3dj D2.2 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D2.2 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "11-Nov-2025",
@@ -35730,7 +35900,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -35757,7 +35927,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -35777,9 +35947,9 @@
       "meeting": "25_11",
       "filename": "brown_3dj_02b_2511.pdf",
       "stem": "brown_3dj_02b_2511",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Nov 2025 Comment Resolution Agenda Update (12 Nov) Update (13 Nov)",
+      "title": "P802.3dj D2.2 Comment Resolution Agenda",
+      "website_title": "P802.3dj D2.2 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D2.2 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "11-Nov-2025",
@@ -35789,7 +35959,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Alphawave Semi",
@@ -35816,7 +35986,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -35877,9 +36047,9 @@
       "meeting": "25_11",
       "filename": "brown_3dj_03a_2511.pdf",
       "stem": "brown_3dj_03a_2511",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution - Common Track Update (12 Nov) Update (13 Nov)",
+      "title": "802.3dj D2.2 Comment Resolution Common Track",
+      "website_title": "802.3dj D2.2 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D2.2 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "05-Nov-2025",
@@ -35918,9 +36088,9 @@
       "meeting": "25_11",
       "filename": "brown_3dj_03b_2511.pdf",
       "stem": "brown_3dj_03b_2511",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution - Common Track Update (12 Nov) Update (13 Nov)",
+      "title": "802.3dj D2.2 Comment Resolution Common Track",
+      "website_title": "802.3dj D2.2 Comment Resolution Common Track",
+      "title_cell_text": "802.3dj D2.2 Comment Resolution Common Track",
       "presentation_code": "",
       "file_code": "brown_03",
       "presentation_date": "05-Nov-2025",
@@ -36755,9 +36925,9 @@
       "meeting": "25_11",
       "filename": "issenhuth_3dj_01a_2511.pdf",
       "stem": "issenhuth_3dj_01a_2511",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Optical Topics Update (13 Nov)",
+      "title": "802.3dj D2.2 Comment Resolution Optical Track",
+      "website_title": "802.3dj D2.2 Comment Resolution Optical Track",
+      "title_cell_text": "802.3dj D2.2 Comment Resolution Optical Track",
       "presentation_code": "",
       "file_code": "issenhuth_01",
       "presentation_date": "10-Nov-2025",
@@ -37059,9 +37229,9 @@
       "meeting": "25_11",
       "filename": "opsasnick_3dj_01a_2511.pdf",
       "stem": "opsasnick_3dj_01a_2511",
-      "title": "Update (12 Nov)",
-      "website_title": "Update (12 Nov)",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Logic Topics Update (12 Nov)",
+      "title": "802.3dj D2.2 Comment Resolution Logic Track",
+      "website_title": "802.3dj D2.2 Comment Resolution Logic Track",
+      "title_cell_text": "802.3dj D2.2 Comment Resolution Logic Track",
       "presentation_code": "",
       "file_code": "opsasnick_01",
       "presentation_date": "05-Nov-2025",
@@ -37153,9 +37323,9 @@
       "meeting": "25_11",
       "filename": "ran_3dj_01a_2511.pdf",
       "stem": "ran_3dj_01a_2511",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (12 Nov) Update (13 Nov)",
+      "title": "802.3dj D2.2 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.2 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.2 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "10-Nov-2025",
@@ -37200,9 +37370,9 @@
       "meeting": "25_11",
       "filename": "ran_3dj_01b_2511.pdf",
       "stem": "ran_3dj_01b_2511",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electric Track Update (12 Nov) Update (13 Nov)",
+      "title": "802.3dj D2.2 Comment Resolution Electrical Track",
+      "website_title": "802.3dj D2.2 Comment Resolution Electrical Track",
+      "title_cell_text": "802.3dj D2.2 Comment Resolution Electrical Track",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "10-Nov-2025",
@@ -37756,8 +37926,8 @@
       "presentation_date": "19-Jan-2026",
       "presentation_date_iso": "2026-01-19",
       "presenters": [
-        "Laureent Alloin",
-        "Eric Manioff",
+        "Laurent Alloin",
+        "Eric Maniloff",
         "Amitkumar Mahadevan"
       ],
       "affiliations": [
@@ -37765,11 +37935,11 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "Laureent Alloin",
+          "presenter": "Laurent Alloin",
           "affiliation": "Ciena"
         },
         {
-          "presenter": "Eric Manioff",
+          "presenter": "Eric Maniloff",
           "affiliation": ""
         },
         {
@@ -37840,7 +38010,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Qualcomm",
@@ -37867,7 +38037,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -37887,9 +38057,9 @@
       "meeting": "26_01",
       "filename": "brown_3dj_02a_2601.pdf",
       "stem": "brown_3dj_02a_2601",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Jan 2026 Comment Resolution Agenda Update (19 Jan 2pm CT) Update (20 Jan 11am CT)",
+      "title": "P802.3dj D2.3 Comment Resolution Agenda",
+      "website_title": "P802.3dj D2.3 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D2.3 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "14-Jan-2026",
@@ -37899,7 +38069,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Qualcomm",
@@ -37926,7 +38096,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -37946,9 +38116,9 @@
       "meeting": "26_01",
       "filename": "brown_3dj_02b_2601.pdf",
       "stem": "brown_3dj_02b_2601",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Jan 2026 Comment Resolution Agenda Update (19 Jan 2pm CT) Update (20 Jan 11am CT)",
+      "title": "P802.3dj D2.3 Comment Resolution Agenda",
+      "website_title": "P802.3dj D2.3 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D2.3 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "14-Jan-2026",
@@ -37958,7 +38128,7 @@
         "Gary Nicholl",
         "Eugene Opsasnick",
         "Adee Ran",
-        "Tom Issenhtuh"
+        "Tom Issenhuth"
       ],
       "affiliations": [
         "Qualcomm",
@@ -37985,7 +38155,7 @@
           "affiliation": "Cisco"
         },
         {
-          "presenter": "Tom Issenhtuh",
+          "presenter": "Tom Issenhuth",
           "affiliation": "Huawei"
         }
       ],
@@ -38093,7 +38263,7 @@
         "Fabio Bottoni",
         "Chris Cole",
         "Mike Dudek",
-        "Ali Ghaisi",
+        "Ali Ghiasi",
         "Arash Farhoodfar",
         "Michael He",
         "Tom Issenhuth",
@@ -38104,7 +38274,7 @@
         "Guangcan Mi",
         "Karl Muth",
         "Vasu Parthasarathy",
-        "Robert Rodes",
+        "Roberto Rodes",
         "Fred Tang",
         "Pengyue Wen",
         "Rang-Chen Yu",
@@ -38147,7 +38317,7 @@
           "affiliation": "Marvell"
         },
         {
-          "presenter": "Ali Ghaisi",
+          "presenter": "Ali Ghiasi",
           "affiliation": "Ghiasi Quantum"
         },
         {
@@ -38191,7 +38361,7 @@
           "affiliation": "Broadcom"
         },
         {
-          "presenter": "Robert Rodes",
+          "presenter": "Roberto Rodes",
           "affiliation": "Coherent"
         },
         {
@@ -38783,9 +38953,9 @@
       "meeting": "26_01",
       "filename": "opsasnick_3dj_01b_2601.pdf",
       "stem": "opsasnick_3dj_01b_2601",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background - Logic Topics Update (21 Jan 9:50 am CT)",
+      "title": "802.3dj D2.3 Comment Resolution Logic Topics",
+      "website_title": "802.3dj D2.3 Comment Resolution Logic Topics",
+      "title_cell_text": "802.3dj D2.3 Comment Resolution Logic Topics",
       "presentation_code": "",
       "file_code": "opsasnick_01",
       "presentation_date": "20-Jan-2026",
@@ -38877,9 +39047,9 @@
       "meeting": "26_01",
       "filename": "ran_3dj_01b_2601.pdf",
       "stem": "ran_3dj_01b_2601",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution Background -Electrical Topics Update (21 Jan 8:45am CT)",
+      "title": "802.3dj D2.3 Comment Resolution Electrical Topics",
+      "website_title": "802.3dj D2.3 Comment Resolution Electrical Topics",
+      "title_cell_text": "802.3dj D2.3 Comment Resolution Electrical Topics",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "18-Jan-2026",
@@ -39154,23 +39324,23 @@
       "stem": "alloin_3dj_01a_2603",
       "title": "OMAouter measurement with SSPRQ",
       "website_title": "OMAouter measurement with SSPRQ",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> OMAouter measurement with SSPRQ",
+      "title_cell_text": "OMAouter measurement with SSPRQ",
       "presentation_code": "O1",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Laurent Alloin",
+        "Laurent Alloin",
         "Eric Maniloff",
         "Amitkumar Mahadevan"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ciena"
+        "Ciena"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Laurent Alloin",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ciena"
+          "presenter": "Laurent Alloin",
+          "affiliation": "Ciena"
         },
         {
           "presenter": "Eric Maniloff",
@@ -39199,23 +39369,23 @@
       "stem": "alloin_3dj_02a_2603",
       "title": "DFE normalization in TDECQ penalty computation",
       "website_title": "DFE normalization in TDECQ penalty computation",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> DFE normalization in TDECQ penalty computation",
+      "title_cell_text": "DFE normalization in TDECQ penalty computation",
       "presentation_code": "O7",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Laurent Alloin",
+        "Laurent Alloin",
         "Eric Maniloff",
         "Amitkumar Mahadevan"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ciena"
+        "Ciena"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Laurent Alloin",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ciena"
+          "presenter": "Laurent Alloin",
+          "affiliation": "Ciena"
         },
         {
           "presenter": "Eric Maniloff",
@@ -39291,20 +39461,20 @@
       "stem": "bruckman_3dj_01_2603",
       "title": "APSU restart",
       "website_title": "APSU restart",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> APSU restart",
+      "title_cell_text": "APSU restart",
       "presentation_code": "C6",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Leon Bruckman"
+        "Leon Bruckman"
       ],
       "affiliations": [
         "Nvidia"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Leon Bruckman",
+          "presenter": "Leon Bruckman",
           "affiliation": "Nvidia"
         }
       ],
@@ -39326,20 +39496,20 @@
       "stem": "bruckman_3dj_02a_2603",
       "title": "APSU fail action",
       "website_title": "APSU fail action",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> APSU fail action",
+      "title_cell_text": "APSU fail action",
       "presentation_code": "C7",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Leon Bruckman"
+        "Leon Bruckman"
       ],
       "affiliations": [
         "Nvidia"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Leon Bruckman",
+          "presenter": "Leon Bruckman",
           "affiliation": "Nvidia"
         }
       ],
@@ -39361,13 +39531,13 @@
       "stem": "cole_3dj_01_2603",
       "title": "RxS Specification Proposal",
       "website_title": "RxS Specification Proposal",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> RxS Specification Proposal",
+      "title_cell_text": "RxS Specification Proposal",
       "presentation_code": "O3",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Fabio Bottoni",
+        "Fabio Bottoni",
         "Chris Cole",
         "Mike Dudek",
         "Ali Ghiasi",
@@ -39380,7 +39550,7 @@
         "Guangcan Mi",
         "Karl Muth",
         "Vasudevan Parthasarathy",
-        "Robert Rodes",
+        "Roberto Rodes",
         "Fred Tang",
         "Pengyue Wen",
         "Rang-Chen Yu",
@@ -39388,7 +39558,7 @@
         "Yuxin Zhou"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Cisco",
+        "Cisco",
         "Coherent",
         "Marvell",
         "Ghiasi Quantum",
@@ -39410,8 +39580,8 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Fabio Bottoni",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Cisco"
+          "presenter": "Fabio Bottoni",
+          "affiliation": "Cisco"
         },
         {
           "presenter": "Chris Cole",
@@ -39462,7 +39632,7 @@
           "affiliation": "Broadcom"
         },
         {
-          "presenter": "Robert Rodes",
+          "presenter": "Roberto Rodes",
           "affiliation": "Coherent"
         },
         {
@@ -39539,21 +39709,21 @@
       "stem": "dekoos_3dj_01_2603",
       "title": "176.10 Path data delay for time synchronization",
       "website_title": "176.10 Path data delay for time synchronization",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> 176.10 Path data delay for time synchronization",
+      "title_cell_text": "176.10 Path data delay for time synchronization",
       "presentation_code": "L2",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Andras de Koos"
+        "Andras de Koos"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Microchip Technology"
+        "Microchip Technology"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Andras de Koos",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Microchip Technology"
+          "presenter": "Andras de Koos",
+          "affiliation": "Microchip Technology"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -39574,20 +39744,20 @@
       "stem": "dudek_3dj_01_2603",
       "title": "Functional specs for AUI's reference PMD labeled registers labeled registers",
       "website_title": "Functional specs for AUI's reference PMD labeled registers labeled registers",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Functional specs for AUI's reference PMD labeled registers labeled registers",
+      "title_cell_text": "Functional specs for AUI's reference PMD labeled registers labeled registers",
       "presentation_code": "C12",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Mike Dudek"
+        "Mike Dudek"
       ],
       "affiliations": [
         "Marvell"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Mike Dudek",
+          "presenter": "Mike Dudek",
           "affiliation": "Marvell"
         }
       ],
@@ -39609,22 +39779,22 @@
       "stem": "fan_3dj_01a_2603",
       "title": "Consideration on Tx/Rx OMAouter for FR4 and FR4-500",
       "website_title": "Consideration on Tx/Rx OMAouter for FR4 and FR4-500",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Consideration on Tx/Rx OMAouter for FR4 and FR4-500",
+      "title_cell_text": "Consideration on Tx/Rx OMAouter for FR4 and FR4-500",
       "presentation_code": "O9",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Xiaojie Fan",
+        "Xiaojie Fan",
         "Eric Bernier"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Huawei"
+        "Huawei"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Xiaojie Fan",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Huawei"
+          "presenter": "Xiaojie Fan",
+          "affiliation": "Huawei"
         },
         {
           "presenter": "Eric Bernier",
@@ -39649,21 +39819,21 @@
       "stem": "ghiasi_3dj_01a_2603",
       "title": "Transmitter Overshoot Penalty",
       "website_title": "Transmitter Overshoot Penalty",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Transmitter Overshoot Penalty",
+      "title_cell_text": "Transmitter Overshoot Penalty",
       "presentation_code": "O2",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ali Ghiasi"
+        "Ali Ghiasi"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ghiasi Quantum/Marvell"
+        "Ghiasi Quantum/Marvell"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ali Ghiasi",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ghiasi Quantum/Marvell"
+          "presenter": "Ali Ghiasi",
+          "affiliation": "Ghiasi Quantum/Marvell"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -39684,21 +39854,21 @@
       "stem": "ghiasi_3dj_02a_2603",
       "title": "Capturing Jitter Penalty During TDECQ and FRx Tests",
       "website_title": "Capturing Jitter Penalty During TDECQ and FRx Tests",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Capturing Jitter Penalty During TDECQ and FRx Tests",
+      "title_cell_text": "Capturing Jitter Penalty During TDECQ and FRx Tests",
       "presentation_code": "O10",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ali Ghiasi"
+        "Ali Ghiasi"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ghiasi Quantum/Marvell"
+        "Ghiasi Quantum/Marvell"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ali Ghiasi",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ghiasi Quantum/Marvell"
+          "presenter": "Ali Ghiasi",
+          "affiliation": "Ghiasi Quantum/Marvell"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -39719,24 +39889,24 @@
       "stem": "he_3dj_01_2603",
       "title": "Refine the Rx Sensitivity/Tx OMA for DR/FR4-500/FR4",
       "website_title": "Refine the Rx Sensitivity/Tx OMA for DR/FR4-500/FR4",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Refine the Rx Sensitivity/Tx OMA for DR/FR4-500/FR4",
+      "title_cell_text": "Refine the Rx Sensitivity/Tx OMA for DR/FR4-500/FR4",
       "presentation_code": "O4",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Michael He",
+        "Michael He",
         "Penny Xu",
         "Tom Liu",
         "Rang-Chen (Ryan) Yu"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> TeraHop"
+        "TeraHop"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Michael He",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> TeraHop"
+          "presenter": "Michael He",
+          "affiliation": "TeraHop"
         },
         {
           "presenter": "Penny Xu",
@@ -39863,7 +40033,7 @@
       "stem": "kocsis_3dj_01a_2603",
       "title": "Considerations for Removal of Editor’s Notes related to SFP224 and SFP-DD224",
       "website_title": "Considerations for Removal of Editor’s Notes related to SFP224 and SFP-DD224",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Considerations for Removal of Editor’s Notes related to SFP224 and SFP-DD224",
+      "title_cell_text": "Considerations for Removal of Editor’s Notes related to SFP224 and SFP-DD224",
       "presentation_code": "C9",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
@@ -39904,21 +40074,21 @@
       "stem": "lusted_3dj_01_2603",
       "title": "Module Receiver Interference Tolerance Test Revisited",
       "website_title": "Module Receiver Interference Tolerance Test Revisited",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Module Receiver Interference Tolerance Test Revisited",
+      "title_cell_text": "Module Receiver Interference Tolerance Test Revisited",
       "presentation_code": "E2",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Kent Lusted"
+        "Kent Lusted"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Synopsys"
+        "Synopsys"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Kent Lusted",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Synopsys"
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -39939,21 +40109,21 @@
       "stem": "lusted_3dj_02a_2603",
       "title": "MTF ILdd revisited",
       "website_title": "MTF ILdd revisited",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> MTF ILdd revisited",
+      "title_cell_text": "MTF ILdd revisited",
       "presentation_code": "E4",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Kent Lusted"
+        "Kent Lusted"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Synopsys"
+        "Synopsys"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Kent Lusted",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Synopsys"
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -39974,21 +40144,21 @@
       "stem": "maniloff_3dj_01a_2603",
       "title": "Clause 175 1.6TBASE-R hi_ser Timing and Codeword Count",
       "website_title": "Clause 175 1.6TBASE-R hi_ser Timing and Codeword Count",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Clause 175 1.6TBASE-R hi_ser Timing and Codeword Count",
+      "title_cell_text": "Clause 175 1.6TBASE-R hi_ser Timing and Codeword Count",
       "presentation_code": "L1",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Eric Maniloff"
+        "Eric Maniloff"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ciena"
+        "Ciena"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Eric Maniloff",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Ciena"
+          "presenter": "Eric Maniloff",
+          "affiliation": "Ciena"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -40009,13 +40179,13 @@
       "stem": "mascitto_3dj_01a_2603",
       "title": "Enabling coherent PMDs to participate in 802.3dj APSU",
       "website_title": "Enabling coherent PMDs to participate in 802.3dj APSU",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Enabling coherent PMDs to participate in 802.3dj APSU",
+      "title_cell_text": "Enabling coherent PMDs to participate in 802.3dj APSU",
       "presentation_code": "C8",
       "file_code": "",
       "presentation_date": "10-Mar-2026",
       "presentation_date_iso": "2026-03-10",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Gary Nicholl",
+        "Gary Nicholl",
         "Matt Brown",
         "Jeff Slavick",
         "Luz Osorio",
@@ -40044,7 +40214,7 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Gary Nicholl",
+          "presenter": "Gary Nicholl",
           "affiliation": "Cisco"
         },
         {
@@ -40110,24 +40280,24 @@
       "stem": "mellitz_3dj_01b_2603",
       "title": "IEEE802.3dj Modal ERL Proposal",
       "website_title": "IEEE802.3dj Modal ERL Proposal",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> IEEE802.3dj Modal ERL Proposal Supporting Document",
+      "title_cell_text": "IEEE802.3dj Modal ERL Proposal Supporting Document",
       "presentation_code": "E3",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Richard Mellitz",
+        "Richard Mellitz",
         "Adam Gregory",
         "Brandon Gore",
         "Timothy Wig"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Samtec"
+        "Samtec"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Richard Mellitz",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Samtec"
+          "presenter": "Richard Mellitz",
+          "affiliation": "Samtec"
         },
         {
           "presenter": "Adam Gregory",
@@ -40158,26 +40328,26 @@
       "meeting": "26_03",
       "filename": "mellitz_3dj_02_2603.pdf",
       "stem": "mellitz_3dj_02_2603",
-      "title": "Supporting Document",
-      "website_title": "Supporting Document",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> IEEE802.3dj Modal ERL Proposal Supporting Document",
+      "title": "Document: IEEE802.3dj Modal ERL Proposal",
+      "website_title": "Document: IEEE802.3dj Modal ERL Proposal",
+      "title_cell_text": "Document: IEEE802.3dj Modal ERL Proposal",
       "presentation_code": "E3",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Richard Mellitz",
+        "Richard Mellitz",
         "Adam Gregory",
         "Brandon Gore",
         "Timothy Wig"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Samtec"
+        "Samtec"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Richard Mellitz",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Samtec"
+          "presenter": "Richard Mellitz",
+          "affiliation": "Samtec"
         },
         {
           "presenter": "Adam Gregory",
@@ -40257,13 +40427,13 @@
       "stem": "mi_3dj_01a_2603",
       "title": "Update MDIO register of local_tp_mode variable of CL 178B",
       "website_title": "Update MDIO register of local_tp_mode variable of CL 178B",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Update MDIO register of local_tp_mode variable of CL 178B",
+      "title_cell_text": "Update MDIO register of local_tp_mode variable of CL 178B",
       "presentation_code": "C13",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Guangcan Mi",
+        "Guangcan Mi",
         "Xuebo Wang",
         "Yingzhao Hua",
         "Kai Dui"
@@ -40273,7 +40443,7 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Guangcan Mi",
+          "presenter": "Guangcan Mi",
           "affiliation": "Huawei"
         },
         {
@@ -40401,20 +40571,20 @@
       "stem": "ran_3dj_01a_2603",
       "title": "Link failure and recovery with APSU",
       "website_title": "Link failure and recovery with APSU",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Link failure and recovery with APSU",
+      "title_cell_text": "Link failure and recovery with APSU",
       "presentation_code": "C5",
       "file_code": "",
       "presentation_date": "10-Mar-2026",
       "presentation_date_iso": "2026-03-10",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Adee Ran"
+        "Adee Ran"
       ],
       "affiliations": [
         "Cisco"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Adee Ran",
+          "presenter": "Adee Ran",
           "affiliation": "Cisco"
         }
       ],
@@ -40436,7 +40606,7 @@
       "stem": "ran_3dj_02a_2603",
       "title": "Copper MDI connector guidance",
       "website_title": "Copper MDI connector guidance",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Copper MDI connector guidance",
+      "title_cell_text": "Copper MDI connector guidance",
       "presentation_code": "C10",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
@@ -40489,21 +40659,21 @@
       "stem": "ran_3dj_03a_2603",
       "title": "Host, module, and test fixture illustrations for Annex 176D",
       "website_title": "Host, module, and test fixture illustrations for Annex 176D",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Host, module, and test fixture illustrations for Annex 176D",
+      "title_cell_text": "Host, module, and test fixture illustrations for Annex 176D",
       "presentation_code": "E1",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Adee Ran"
+        "Adee Ran"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Cisco"
+        "Cisco"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Adee Ran",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Cisco"
+          "presenter": "Adee Ran",
+          "affiliation": "Cisco"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -40524,13 +40694,13 @@
       "stem": "ran_3dj_04a_2603",
       "title": "Proposed Changes to Annex 180A and MDIs for DR Optics",
       "website_title": "Proposed Changes to Annex 180A and MDIs for DR Optics",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Proposed Changes to Annex 180A and MDIs for DR Optics",
+      "title_cell_text": "Proposed Changes to Annex 180A and MDIs for DR Optics",
       "presentation_code": "C11",
       "file_code": "",
       "presentation_date": "10-Mar-2026",
       "presentation_date_iso": "2026-03-10",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Adee Ran",
+        "Adee Ran",
         "Angela Lambert",
         "Michael Ransford",
         "Tiger Ninomiya",
@@ -40547,7 +40717,7 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Adee Ran",
+          "presenter": "Adee Ran",
           "affiliation": "Cisco"
         },
         {
@@ -40589,13 +40759,13 @@
       "stem": "slavick_3dj_01_2603",
       "title": "rts_forward_timer duration concern",
       "website_title": "rts_forward_timer duration concern",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> rts_forward_timer duration concern",
+      "title_cell_text": "rts_forward_timer duration concern",
       "presentation_code": "C2",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Jeff Slavick",
+        "Jeff Slavick",
         "Xuebo Wang"
       ],
       "affiliations": [
@@ -40604,7 +40774,7 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Jeff Slavick",
+          "presenter": "Jeff Slavick",
           "affiliation": "Broadcom"
         },
         {
@@ -40630,13 +40800,13 @@
       "stem": "slavick_3dj_02_2603",
       "title": "APSU Data from end of LinkTrain to Link Up",
       "website_title": "APSU Data from end of LinkTrain to Link Up",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> APSU Data from end of LinkTrain to Link Up",
+      "title_cell_text": "APSU Data from end of LinkTrain to Link Up",
       "presentation_code": "C3",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Jeff Slavick",
+        "Jeff Slavick",
         "Jose Galan",
         "Adee Ran",
         "Mike Dudek",
@@ -40651,7 +40821,7 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Jeff Slavick",
+          "presenter": "Jeff Slavick",
           "affiliation": "Broadcom"
         },
         {
@@ -40689,20 +40859,20 @@
       "stem": "slavick_3dj_03_2603",
       "title": "Figure 178B-9 optimization",
       "website_title": "Figure 178B-9 optimization",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Figure 178B-9 optimization",
+      "title_cell_text": "Figure 178B-9 optimization",
       "presentation_code": "C4",
       "file_code": "",
       "presentation_date": "05-Mar-2026",
       "presentation_date_iso": "2026-03-05",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Jeff Slavick"
+        "Jeff Slavick"
       ],
       "affiliations": [
         "Broadcom"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Jeff Slavick",
+          "presenter": "Jeff Slavick",
           "affiliation": "Broadcom"
         }
       ],
@@ -40724,21 +40894,21 @@
       "stem": "swenson_3dj_01a_2603",
       "title": "TDECQ Considerations Revisited",
       "website_title": "TDECQ Considerations Revisited",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> TDECQ Considerations Revisited",
+      "title_cell_text": "TDECQ Considerations Revisited",
       "presentation_code": "O5",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Norman Swenson"
+        "Norman Swenson"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Nokia and Point2"
+        "Nokia and Point2"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Norman Swenson",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Nokia and Point2"
+          "presenter": "Norman Swenson",
+          "affiliation": "Nokia and Point2"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -40759,21 +40929,21 @@
       "stem": "swenson_3dj_02a_2603",
       "title": "DFE differences between Annex 178A and Clause 180",
       "website_title": "DFE differences between Annex 178A and Clause 180",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> DFE differences between Annex 178A and Clause 180",
+      "title_cell_text": "DFE differences between Annex 178A and Clause 180",
       "presentation_code": "O6",
       "file_code": "",
       "presentation_date": "11-Mar-2026",
       "presentation_date_iso": "2026-03-11",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Norman Swenson"
+        "Norman Swenson"
       ],
       "affiliations": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Nokia and Point2"
+        "Nokia and Point2"
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Norman Swenson",
-          "affiliation": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Nokia and Point2"
+          "presenter": "Norman Swenson",
+          "affiliation": "Nokia and Point2"
         }
       ],
       "source_parent_url": "https://www.ieee802.org/3/dj/public/26_03/index.html",
@@ -40794,13 +40964,13 @@
       "stem": "wang_3dj_01a_2603",
       "title": "Consideration of BLER method using PMA measurements",
       "website_title": "Consideration of BLER method using PMA measurements",
-      "title_cell_text": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Consideration of BLER method using PMA measurements",
+      "title_cell_text": "Consideration of BLER method using PMA measurements",
       "presentation_code": "C1",
       "file_code": "",
       "presentation_date": "12-Mar-2026",
       "presentation_date_iso": "2026-03-12",
       "presenters": [
-        "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Xuebo Wang",
+        "Xuebo Wang",
         "Guangcan Mi",
         "Haojie Wang"
       ],
@@ -40811,7 +40981,7 @@
       ],
       "presenter_affiliations": [
         {
-          "presenter": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Xuebo Wang",
+          "presenter": "Xuebo Wang",
           "affiliation": "Huawei"
         },
         {
@@ -41103,9 +41273,9 @@
       "meeting": "26_05",
       "filename": "brown_3dj_02a_2605.pdf",
       "stem": "brown_3dj_02a_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May)",
+      "title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D3.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "05-May-2026",
@@ -41162,9 +41332,9 @@
       "meeting": "26_05",
       "filename": "brown_3dj_02b_2605.pdf",
       "stem": "brown_3dj_02b_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May)",
+      "title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D3.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "05-May-2026",
@@ -41221,9 +41391,9 @@
       "meeting": "26_05",
       "filename": "brown_3dj_02c_2605.pdf",
       "stem": "brown_3dj_02c_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May)",
+      "title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D3.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "05-May-2026",
@@ -41280,9 +41450,9 @@
       "meeting": "26_05",
       "filename": "brown_3dj_02d_2605.pdf",
       "stem": "brown_3dj_02d_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May)",
+      "title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D3.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "05-May-2026",
@@ -41339,9 +41509,9 @@
       "meeting": "26_05",
       "filename": "brown_3dj_02e_2605.pdf",
       "stem": "brown_3dj_02e_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May)",
+      "title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "website_title": "P802.3dj D3.0 Comment Resolution Agenda",
+      "title_cell_text": "P802.3dj D3.0 Comment Resolution Agenda",
       "presentation_code": "",
       "file_code": "brown_02",
       "presentation_date": "05-May-2026",
@@ -41611,7 +41781,7 @@
         "Guangcan Mi",
         "Karl Muth",
         "Vasudevan Parthasarathy",
-        "Robert Rodes",
+        "Roberto Rodes",
         "Fred Tang",
         "Pengyue Wen",
         "Rang-Chen Yu",
@@ -41693,7 +41863,7 @@
           "affiliation": "Broadcom"
         },
         {
-          "presenter": "Robert Rodes",
+          "presenter": "Roberto Rodes",
           "affiliation": "Coherent"
         },
         {
@@ -42173,9 +42343,9 @@
       "meeting": "26_05",
       "filename": "issenhuth_3dj_01a_2605.pdf",
       "stem": "issenhuth_3dj_01a_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution - Optical Topics Update (15 May)",
+      "title": "802.3dj D3.0 Comment Resolution Optical Topics",
+      "website_title": "802.3dj D3.0 Comment Resolution Optical Topics",
+      "title_cell_text": "802.3dj D3.0 Comment Resolution Optical Topics",
       "presentation_code": "",
       "file_code": "issenhuth_01",
       "presentation_date": "12-May-2026",
@@ -42908,9 +43078,9 @@
       "meeting": "26_05",
       "filename": "ran_3dj_01a_2605.pdf",
       "stem": "ran_3dj_01a_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution - Electrical Topics Update 06 May (Start) Update 12 May (Start) Update 12 May (End)",
+      "title": "802.3dj D3.0 Comment Resolution Electrical Topics",
+      "website_title": "802.3dj D3.0 Comment Resolution Electrical Topics",
+      "title_cell_text": "802.3dj D3.0 Comment Resolution Electrical Topics",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "06-May-2026",
@@ -42955,9 +43125,9 @@
       "meeting": "26_05",
       "filename": "ran_3dj_01b_2605.pdf",
       "stem": "ran_3dj_01b_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution - Electrical Topics Update 06 May (Start) Update 12 May (Start) Update 12 May (End)",
+      "title": "802.3dj D3.0 Comment Resolution Electrical Topics",
+      "website_title": "802.3dj D3.0 Comment Resolution Electrical Topics",
+      "title_cell_text": "802.3dj D3.0 Comment Resolution Electrical Topics",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "06-May-2026",
@@ -43002,9 +43172,9 @@
       "meeting": "26_05",
       "filename": "ran_3dj_01c_2605.pdf",
       "stem": "ran_3dj_01c_2605",
-      "title": "Update",
-      "website_title": "Update",
-      "title_cell_text": "Editorial Team Comment Resolution - Electrical Topics Update 06 May (Start) Update 12 May (Start) Update 12 May (End)",
+      "title": "802.3dj D3.0 Comment Resolution Electrical Topics",
+      "website_title": "802.3dj D3.0 Comment Resolution Electrical Topics",
+      "title_cell_text": "802.3dj D3.0 Comment Resolution Electrical Topics",
       "presentation_code": "",
       "file_code": "ran_01",
       "presentation_date": "06-May-2026",
