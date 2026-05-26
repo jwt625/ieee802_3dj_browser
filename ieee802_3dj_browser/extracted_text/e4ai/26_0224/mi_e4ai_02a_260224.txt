@@ -1,0 +1,201 @@
+Using MCF and HCF for 1.6TE transmission over single pair fiber
+
+ Page 1
+
+Using MCF and HCF for 1.6TE
+transmission over single pair fiber
+
+Guangcan Mi, Haiyun Xin, Youxi Lin
+Huawei Technologies Co., Ltd
+
+ Page 2
+
+Introduction
+
+➢Standardization of 400G signaling has been the recent focus in the Ethernet industry, which
+ starts with the fundamental building blocks, i.e. 400G electrical signaling and 400G optical
+ signaling.
+➢Need and use case of single pair fiber link was reviewed, pointing its key market driver to be,
+ again, the AI driven data center.
+➢We present preliminary study on optical interconnect over hollow core fiber (HCF) link using
+ 400G signaling, to show that new fiber technologies adds a new dimension to the solution space
+ of optical interconnect.
+
+ IEEE 802.3 Fiber for AI Workshop 2
+
+ Page 3
+
+Single pair IMDD link: where and why
+
+ MPO vs LC
+ Telecom Data Centers in China AI Infra New Scenario
+ Fiber bundle
+ ▪ Transition from 5G to 6G is ▪ Multi floor DC buildings ▪ Hidden cost in Structured Cabling and Fiber cable
+ expecting another wave of ▪ Server to TOR with DAC bundles
+ network upgrade ▪ TOR to leaf with SR optics ▪ Relatively large volume: cost sensitive
+ ▪ Carrier backhaul network with ▪ Leaf to spine with FR optics. ▪ Full capacity/port deployment of switch box: power
+ limited fiber resources. ▪ Multiple connectors in sensitive
+ FR/LR/ER optics for p2p between ▪ Typically new Infra with new cabling system: new
+ transmission of x00G Ehternet ▪ Multiple ethernet generations technology welcomed.
+ ▪ Multiple ethernet generations
+
+ Later upgrade and adoption of new rates with mature PHY
+ Drives tech. innovation and first deployment of new rates
+ components, and enjoys the benefit of lower cost.
+
+ Core value unchanged: Cost effective, power efficient, and Capex/Opex
+
+ IEEE 802.3 Fiber for AI Workshop 3
+
+ Page 4
+
+Deeper into the requirement of AI infra
+
+Multi Giga Watt Data Center projected in all relevant market
+• Large number of ASICs, and huge pressure on power supply
+• Translates to bigger landscape/domain of the intra data data
+ center network
+Interconnect outside of the rack and row
+• Minimum 2km reach is needed fulfilling the required landscape
+ • Fiber resource and cabling is contributing importantly to
+ Capex and networking design.
+ • End user perspective that was shared in
+ mi e4ai 01 260219 indicated clear need for 2km single
+ pair link, as well as the willing ness to use new fiber tech.
+ https://www.ieee802.org/3/ad hoc/E4AI/public/25 1023/huff e4ai 01a 251023.pdf
+• Multiple connectors via ODF to go outside of the room, the floor
+ and the building →LC style provides advantages in terms of
+ cost, dimension/layout and serviceability compared to MPO style.
+As a result
+• x00GBASE FR4 optics has been extensively used in AI driven
+ data centers for interconnect beyond the row, and are expected
+ to continue its role in 400G signaling generation.
+
+ IEEE 802.3 Fiber for AI Workshop 4
+
+ Page 5
+
+Challenge in keeping up with the 2x rate growth
+
+ Investigation of WDM optics for 2km reach has been shared in kuschnerov e4ai 01 251023 and johnson e4ai 01a 250227,
+ both pointed out technical challenges in closing the link, with current estimation of component performance and fiber link
+ characteristic .
+ Potential solution space
+ ➢ Wavelength grid
+ ➢ Component innovation: chirp tuning, more complex DSP algorithm, strong FEC
+ ➢ SMF fiber characteristic
+
+ The core market driver, AI Infra, uses new installment of cabling system
+ provides the freedom of engineering the fiber link with new technologies.
+
+ New Fiber technologies: MCF and HCF
+ ➢Benefits of MCF has been discussed in yu e4ai 01 250327 , suggested 3km transmission feasibility at 400Gbps.
+ ➢HCF, opens up the design space of characteristics such as CD/PMD by engineering the fiber modal structure.
+
+ How much longer reach could engineering (fiber) help achieve?
+
+ IEEE 802.3 Fiber for AI Workshop 5
+
+ Page 6
+
+Link Budget Breakdown of various fiber link
+
+ Power Budget = IL CD Penalty MPI Penalty DGD Penalty New Attributes
+
+ Connector/
+ Fiber loss ZDW+Slope Connector and return loss Splice
+
+ SMF Mitigation possible Updated in 802.3dj Updated in 802.3dj Updated in 802.3dj
+
+ MCF similar + Need investigation Similar Xtalk Similar
+
+ HCF + Engineered Need investigation Engineered
+
+ IEEE 802.3 Fiber for AI Workshop 6
+
+ Page 7
+
+The painful CD effect
+
+ (dB)
+ 4 CWDM
+ SMF CD coeff. to
+ CD due 4 10nm grid
+ 4 LWDM
+ Penalty
+ wavelength ZDW
+ Sensitivity
+ Accumulated CD (ps/nm)
+ wavelength
+ Assuming 4.85e 3 pre FEC BER under AWGN
+
+ • CD penalty varies with wavelength, with a bath tub shape.
+ • Modulator chirp essentially adds/compensates the effective CD, therefore adding uniform chirp to all
+ channels is only re allocating the burden.
+
+ IEEE 802.3 Fiber for AI Workshop 7
+
+ Page 8
+
+HCF provides engineered CD characteristic
+
+ 4
+ (dB)
+ 3 coeff. SMF
+ CD
+ CD by 2 Exemplary CD of 2km HCF
+ HCF
+
+ 1 caused
+ ZDW wavelength
+ 0 chirp=0 Penalty chirp= 0.4
+ 1
+ 10 8 6 4 2 0 2 4 6 8 10
+ Accumulated CD (ps/nm)
+
+ ➢ In HCF, CD is independent with easy to predict and compensate.
+ ➢ Dispersion compensation module is a mature deployed product in Telecom industry. Integration of CD
+ compensation component into a SiPh chip is also possible.
+ ➢ Chirp of a Mach Zehnder modulator is tunable with appropriate design.
+ ➢ HCF + CD compensation can potentially push IMDD single pair fiber link to even longer reach than 2km by
+ eliminating the CD effect.
+
+ IEEE 802.3 Fiber for AI Workshop 8
+
+ Page 9
+
+Experimental demo of using HCF + CD compensation for longer reach of IMDD link
+
+ ➢ Key hollow core fiber parameters:
+
+ • 2km case: bandwidth limitation is mainly caused by CD • 8×225GBaud PAM4 in Cband
+ • 10km case: CD is fully compensated, the degradation of PSD was • 2dB end to end loss
+ mainly caused by PMD • Chromatic dispersion: 2.4 ps/(nm·km)
+ • No beating noise indicates no FWM • PMD: <0.5 ps/ 𝑘𝑚
+
+ IEEE 802.3 Fiber for AI Workshop 9
+
+ Page 10
+
+Summary
+
+ ➢Optical link over single pair of fibers serves an important role in intra DC networks for AI
+ infrastructures. x00GBASE FR4 type of optical interface has been the preferred solution so far,
+ which implies the need of IMDD optics over single pair of fiber will come along as the
+ transition to 400G signaling based network, i.e. 1.6TE FR4 types.
+
+ ➢New fiber technologies provide freedom of engineering the optical channel characteristics,
+ thus relaxing the power budget and extending the reach of WDM IMDD optics at 400Gb/s era.
+
+ ➢Our preliminary study showed that HCF could effectively mitigate a key impairment of fiber
+ link, i.e. chromatic dispersion, opening up the possibility of reaching beyond 2km using 400G 
+ signaling optics.
+
+ ➢A new paradigm of Ethernet optical PMD is down the path as we starts to consider fiber link
+ beyond current SMF, further study on the fiber link model is required and on going.
+
+ IEEE 802.3 Fiber for AI Workshop 10
+
+ Page 11
+
+THANK YOU

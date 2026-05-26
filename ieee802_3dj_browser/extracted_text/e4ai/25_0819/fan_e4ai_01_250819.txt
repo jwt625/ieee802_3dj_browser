@@ -1,0 +1,145 @@
+400 Gb/s + per lane optical parameter discussion
+
+ Page 1
+
+400 Gb/s+ per lane optical
+ parameter discussion
+
+ Xiaojie Fan, Martí Sales Llopis
+ Huawei Technologies
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 1/8
+
+ Page 2
+
+Contributors
+
+• Ping Liao
+• Huijian Zhang
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 2/8
+
+ Page 3
+
+Introduction
+
+• With the rise of AI, there is an increasing demand for higher bandwidth and more robust interconnects to support
+
+ datacenter workloads. The technology of 400G/lane is currently a hot topic in industry.
+
+ For optical 400G/lane technology, the modulation format and the transmission distance are still evolving.
+
+• Chromatic dispersion and attenuation constitute the primary limiting factors for transmission distance.
+
+• Various factors affect chromatic dispersion, such as operating wavelength, device chirp, the fiber’s
+
+ dispersion slope and so on.
+
+• Hence, this work primarily explores how these factors affect the chromatic dispersion and the link
+
+ performance of the optical transmission system.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 3/8
+
+ Page 4
+
+Simulation setup
+
+ PAM M coder
+ RX
+ PRBS
+ Equalizer
+ PAM4 Mapping
+ Thermal
+ DAC EML Fiber VOA PD TIA ADC Noise
+ Transmitter Receiver
+
+ Transmitter para Value Receiver para Value
+ Number of symbols 2^20 PD Responsivity: 0.6
+ Thermal Noise 14 pA/sqrt(Hz) Samples per symbol 16
+ 4th order Bessel PRBS15 ADC baudrate 0.5 PAM M coder
+ No Jitter Equalizer 45tap FFE
+ Noise: 3.5mV
+ DAC 4th order Bessel Firstly, based on the existing
+ baudrate 0.5 200G/lane of test data, we have
+ Linewidth= 3MHz calibrated our simulation
+ EML RIN= 148 dB/sqrt(Hz) platform.
+ Chirp=variable Then we expanded the overall
+ bandwidth of the system for Fiber Value
+ 400G/lane simulation.
+ Dispersion variable
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 4/8
+
+ Page 5
+
+The penalty of chromatic dispersion with different device chirp
+
+ The highlighted section indicates the
+ dispersion penalty for a wavelength
+ range of 1304.5 1317.5nm.
+
+ Clearly, due to the interaction between
+ device chirp and fiber dispersion, the
+ dispersion penalty have benefits when
+ CD<0.
+
+ For 113GBd PAM4，the dispersion
+ penalty at chirp max =1 is
+ 0.1dB@500m; 0.55dB@2km;
+ 1.2dB@4km.
+
+ For 226GBd PAM4，the dispersion
+ penalty at chirp max =1 is
+ 0.6dB@500m; 8dB@2km; NaN@4km. If
+ the dispersion penalty within 2 km is to
+ be less than 1 dB, the device chirp
+ needs to be controlled below 0.4.
+
+ the 400G/lane technology experiences
+ a significant increase in dispersion
+ penalty. Therefore, when designing
+ transmission distances, it is necessary
+ to consider the impact of device chirp.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 5/8
+
+ Page 6
+
+Compare the dispersion slope for different baudrate
+
+ According to the simulation results, it can be observed that the three curves with slope=0, 0.88, and 0.92 ps/(nm2 km) are
+ roughly overlapping in highlighted section, indicating that the dispersion penalty introduced by the slope in a wavelength
+ range of 1304.5 1317.5nm is small.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 6/8
+
+ Page 7
+
+Summary & Next Step
+
+As the rate increases, the impact of device chirp on transmission distance cannot be ignored. For the 400G/lane
+
+ DR4 scenario, it is necessary to constrain the range of device chirp/fiber specifications according to different
+
+ transmission distances (500m/2km), as mentioned in johnson E4AI 01a 250227.
+
+Dispersion slope has a negligible impact within 2km fiber transmission distance in a wavelength range of 1304.5 
+
+ 1317.5nm。
+
+Next step, we will continue to explore the impact of factors on 400Gbps/lane technology such as ：
+
+ • Link impairment：MPI，DGD，FWM
+
+ • algorithms
+
+ • Reference receiver
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 7/8
+
+ Page 8
+
+Thanks！
+
+IEEE 802.3 NEA “Ethernet for AI” Assessment 8/8

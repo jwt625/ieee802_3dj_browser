@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-05-26T05:30:06.564101+00:00",
+  "source_home_url": "https://ieee802.org/3/ad_hoc/E4AI/public/index.html",
+  "cache_root": "ieee802_e4ai_cache",
+  "page_count": 14,
+  "pages": [
+    {
+      "slug": "25_01",
+      "title": "Jan 2025 interim meeting",
+      "url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_01/index.html",
+      "download_count": 3
+    },
+    {
+      "slug": "25_0227",
+      "title": "27 Feb 2025 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_0227/index.html",
+      "download_count": 5
+    },
+    {
+      "slug": "25_0327",
+      "title": "27 Mar 2025 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "download_count": 6
+    },
+    {
+      "slug": "25_0430",
+      "title": "30 Apr 2025 Electonic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "download_count": 9
+    },
+    {
+      "slug": "25_0529",
+      "title": "29 May 2025 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "download_count": 7
+    },
+    {
+      "slug": "25_0624",
+      "title": "24 Jun 2025 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "download_count": 6
+    },
+    {
+      "slug": "25_0819",
+      "title": "19 Aug 2025 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "download_count": 6
+    },
+    {
+      "slug": "25_1023",
+      "title": "23 Oct 2025 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "download_count": 8
+    },
+    {
+      "slug": "26_01",
+      "title": "Jan 2026 Interim Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/26_01/index.html",
+      "download_count": 3
+    },
+    {
+      "slug": "26_0219",
+      "title": "19 Feb 2026 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/26_0219/index.html",
+      "download_count": 4
+    },
+    {
+      "slug": "26_0224",
+      "title": "24 Feb 2026 Electronic Meeting",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "download_count": 9
+    },
+    {
+      "slug": "channel",
+      "title": "\"E4AI\" Channel Data",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "kind": "meeting",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "download_count": 23
+    },
+    {
+      "slug": "public_index",
+      "title": "E4AI public index",
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/index.html",
+      "kind": "index",
+      "source_parent_path": "ieee802_e4ai_cache/public_index/index.html",
+      "download_count": 1
+    },
+    {
+      "slug": "workshop-agenda-2026-04-23",
+      "title": "23 Apr 2026 Electronic Meeting",
+      "url": "https://1.ieee802.org/workshop-agenda-2026-04-23/",
+      "kind": "workshop",
+      "source_parent_path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/index.html",
+      "download_count": 4
+    }
+  ]
+}

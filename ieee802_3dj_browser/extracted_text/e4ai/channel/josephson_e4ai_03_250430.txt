@@ -1,0 +1,17 @@
+ISI Loss Channel Emulator Measurements
+
+ Archive Contents
+
+ File Size Compressed 
+ : : 
+ chan em cable 0152mm pcb 040mm cable 0152mm.s4p 3926757 1771956 
+ chan em cable 0152mm pcb 060mm cable 0152mm.s4p 3927541 1771055 
+ chan em cable 0152mm pcb 080mm cable 0152mm.s4p 3926969 1768719 
+ chan em cable 0152mm pcb 100mm cable 0152mm.s4p 3926461 1767527 
+ chan em cable 0152mm pcb 120mm cable 0152mm.s4p 3926222 1767448 
+ chan em cable 0152mm pcb 160mm cable 0152mm.s4p 3926943 1769118 
+ chan em cable 0152mm pcb 200mm cable 0152mm.s4p 3926765 1768762 
+ chan em cable 0152mm pcb 240mm cable 0152mm.s4p 3925907 1770639 
+ chan em cable 0152mm pcb 280mm cable 0152mm.s4p 3925530 1770963 
+ chan em cable 0152mm pcb 360mm cable 0152mm.s4p 3925859 1771102 
+ chan em cable 0152mm pcb 442mm cable 0152mm.s4p 3926568 1772962

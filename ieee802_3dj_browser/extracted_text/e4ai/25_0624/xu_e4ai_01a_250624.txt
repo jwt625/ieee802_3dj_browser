@@ -1,0 +1,375 @@
+400 Gb/s+ Per Lane Transmission with PAM4, 6, 8
+
+ Page 1
+
+400 Gb/s+ per Lane Transmission with PAM4, 6, 8
+
+ Yu Xu, Fangyi Tang, Ping Liao
+ Huawei Technologies
+
+ Page 2
+
+Contributors
+
+• Xin Chen, Huawei
+• Xinyuan Wang, Huawei
+• Tongtong Wang, Huawei
+
+ 2/22
+
+ Page 3
+
+Abstract:
+
+ Experimental and simulation data of 400 Gb/s plus
+ per lane with PAM4, 6, 8 optical transmission and
+ scheme of C2C/C2M with optical PHY.
+
+ Most of this contribution has been presented in
+ “oif2025.237.01”.
+
+ 3/22
+
+ Page 4
+
+Background
+
+Modulation is one of key factor for 448 Gb/s per lane in IEEE 802.3 E4AI.
+
+ 448G/Lane Modulation & FEC
+
+ A Modulation method to improve link margin at 448G
+
+PAM 4, 6 and 8, related BER, error probability and bandwidth efficiency etc. are
+ under discussion in industry focusing on AI interconnection application.
+
+ TEF 2024: Ethernet in the Age of AI
+
+ OIF 448Gbps Signaling for AI Workshop
+
+ 4/22
+
+ Page 5
+
+General Scheme of 448G C2C/C2M with Optical PHY
+
+448G related C2M, C2C AUI as IEEE 802.3, etc. will influence
+ optical PHY solution, such as how to do E/O/E translation, required
+ BER for each E/O/E segment as share End 2 End FEC capability.
+
+ 1X448G AUI 1X448G Optical 1X448G AUI
+
+ AUI Optical AUI FEC Optical Optical FEC
+ encode Module Module decode PAM 4/6/8 PAM 4/6/8 PAM 4/6/8
+
+ 2X224G AUI 1X448G AUI 1X448G Optical 1X448G AUI 2X224G AUI
+
+ AUI AUI Optical AUI AUI FEC Optical Optical FEC MuX DeMUX encode Module Module decode PAM PAM 4/6/8 PAM PAM4 PAM4
+ 4/6/8 4/6/8
+
+ 5/22
+
+ Page 6
+
+Demonstration of PAM4,6,8 based Optical Transmission
+
+ The diagram shows the test set up for the 400 Gb/s+ per lane over B2B and 30km
+ SMF.
+ The modulation formats include PAM4, 6, 8.
+
+ EA ADC DAC Driver PDFA
+ 30km SMF
+
+ Bias T InP EML PIN
+
+  More detailed information is available in:
+
+  X. Chen, P. Liao, F. Tang, Z. Liu, H. Wang, R. Cronin, Y. Zhao, H. Zhang, J. Moss, S. Rihani, J.
+ Griffiths, D. Drysdale, L. Regemorter, X. Liu, D. Childs, and P. Aivaliotis, "540Gbps IMDD
+ Transmission over 30km SMF using 110GHz Bandwidth InP EML," in Optical Fiber
+ Communication Conference (OFC) Post deadline Papers 2025, Post deadline Paper Digest
+ (Optica Publishing Group, 2025), paper Th4B.2.
+
+ 6/22
+
+ Page 7
+
+Eye diagrams of 400 Gb/s+ per Lane Related Optical PHY
+
+  In the BTB scenarios, PAM4 measurement exhibits clear eye opening with ER of 3.9dB. With
+ pre emphasis, PAM6 and PAM8 measurements achieve higher ER of 4.1dB and 4.6dB.
+
+ 200GB PAM4 190GB PAM6 180GB PAM8
+
+  After 30km SMF transmission, the Q factor penalties are about 0.65dB, 0.49dB and 0.53dB for
+ PAM4/6/8.
+
+ 200GB PAM4 190GB PAM6 180GB PAM8
+  More detailed information is available:
+  "540Gbps IMDD Transmission over 30km SMF using 110GHz Bandwidth InP EML," in Optical Fiber Communication Conference (OFC) Post deadline
+ Papers 2025, Post deadline Paper Digest (Optica Publishing Group, 2025), paper Th4B.2. 7/22
+
+ Page 8
+
+Simulation of penalty for different modulation formats
+
+ Compared with PAM4, the high order modulation format has more impact
+ on SNR and MPI.
+
+ MPI: Compared with PAM4, the tolerance SNR: For AWG channels, under the same SNR
+ for MPI degrades 3.5 dB@PAM6 and 7 requirements, the BER will be significantly
+ dB@PAM8. reduced by 1E 5@PAM6 and 1E 3@PAM8.
+
+ 8/22
+
+ Page 9
+
+Required Signaling Rate of PAM4, PAM6, PAM8
+
+ PAM4 PAM6 PAM8
+ Modulation Direct 5B2S 18B7S Direct DSQ32
+ FEC Assume RS(544,514,15,10)
+ Data Rate (Gb/s) 425
+ Rate Overhead 6.25%
+ Bits/PAM Symbol 2 2.5 ≈2.57 3 2.5
+ Signaling Rate 212.5 170 165.28 141.67 170 (GBaud)
+ Nyquist Frequency 106.25 85 82.64 70.83 85 (GHz)
+
+  PAM6 with 5B2S, 18B7S and PAM8 with DSQ32 require encoding to map multi bits into multi 
+ PAM6/8 symbols comparing to direct mapping of PAM4, 8 from 2/3 bits sequence.
+ PAM6 with 18B7S working with RS(560,514,23,10) at same 85 GHz Nyquist frequency can
+ improve post FEC BER several orders of magnitude.
+
+ 9/22
+
+ Page 10
+
+Enumerate Coding Scheme of PAM6
+ 6 ≈2.5849625 bits(B, binary).Each PAM6 symbol (S, senary) presents log2
+
+ of Binary Bit Binary Patterns of Senary Symbol Senary Patterns Capacity Efficiency
+
+ 5B2S 5 32 2 36 5.169925002 96.71320180%
+ 6B3S 6 64 3 216 7.754887503 77.37056144%
+ 7B3S 7 128 3 216 7.754887503 90.26565501%
+ 8B4S 8 256 4 1296 10.33985 77.37056144%
+ 9B4S 9 512 4 1296 10.33985 87.04188162%
+ 10B4S 10 1024 4 1296 10.33985 96.71320180%
+ 11B5S 11 2048 5 7776 12.92481251 85.10761758%
+ 12B5S 12 4096 5 7776 12.92481251 92.84467373%
+ 13B6S 13 8192 6 46656 15.50977501 83.81810823%
+ 14B6S 14 16384 6 46656 15.50977501 90.26565501%
+ 15B6S 15 32768 6 46656 15.50977501 96.71320180% 𝑜𝑓𝐵𝑖𝑛𝑎𝑟𝑦𝐵𝑖𝑡
+ = 16B7S 16 65536 7 279936 18.09473751 88.42349879% Efficiency 𝑜𝑓𝑆𝑒𝑛𝑎𝑟𝑦𝑆𝑦𝑚𝑏𝑜𝑙∗(log2 6)
+ 17B7S 17 131072 7 279936 18.09473751 93.94996746%
+ 18B7S 18 262144 7 279936 18.09473751 99.47643614%
+ 19B8S 19 524288 8 1679616 20.67970001 91.87754171%
+ 20B8S 20 1048576 8 1679616 20.67970001 96.71320180%
+ 21B9S 21 2097152 9 10077696 23.26466251 90.26565501%
+ 22B9S 22 4194304 9 10077696 23.26466251 94.56401954%
+ 23B10S 23 8388608 10 60466176 25.84962501 88.97614565%
+ 24B10S 24 16777216 10 60466176 25.84962501 92.84467373%
+ 25B10S 25 33554432 10 60466176 25.84962501 96.71320180%
+ 26B11S 26 67108864 11 362797056 28.43458751 91.43793625%
+ 27B11S 27 134217728 11 362797056 28.43458751 94.95477995%
+ 28B12S 28 268435456 12 2176782336 31.01955001 90.26565501%
+ 29B12S 29 536870912 12 2176782336 31.01955001 93.48942840%
+ 30B12S 30 1073741824 12 2176782336 31.01955001 96.71320180%
+ 31B12S 31 2147483648 12 2176782336 31.01955001 99.93697519% 10/22
+
+ Page 11
+
+PAM8 with DSQ32
+
+ DSQ32 has been presented as one of option for PAM8 symbols in IEEE
+ 802.3 bm
+
+ Ghiasi 01a 1112 optx: Investigation of PAM 4/6/8 Signaling and FEC for
+ 100 Gb/s Serial Transmission
+
+ In Slides 17 of bhatt 01 0113 optx: PAM8 Baseline Proposal.
+
+ 11/22
+
+ Page 12
+
+Summary
+
+ Using an optimized Modulator with over 110GHz 3dB bandwidth,
+ demonstrated 200GBaud PAM4, 190GBaud PAM6 and 180GBaud
+ PAM8 modulations, which corresponding to 400Gbps, 475Gbps and
+ 540Gbps bitrate, respectively.
+ Different modulation in E/O will ask additional solution to translate.
+PAM 4,6,8 related capability should consider both of electrical and
+ optical link working together to guarantee feasibility.
+
+ 12/22
+
+ Page 13
+
+Thanks!
+
+ 13/22
+
+ Page 14
+
+Coding Scheme of PAM6
+
+ In general, mapping binary sequence into senary sequence:
+ Translate particular binary sequence (base 2) to decimal (base 10), then translate into
+ heximal (base 6), get the encoded senary sequence.
+ For example, “110010100111” B = “3239” D = “22555” S.
+ The drawback of above scheme is complexity for circuit, such as large
+ look up table, no Gray coding to lower bit error ratio for 448 Gb/s
+ interconnection application.
+ For higher efficiency coding with simple implementation is necessary.
+ 5B2S, aka 2D PAM6, is popular in industry, such as cross 32 etc..
+ 18B7S, aka 7D PAM6, can provide higher efficiency comparing to 5B2S from 96.7% to
+ 99.5%.
+ 31B12S get further sight efficiency improvement with more complexity.
+
+ 14/22
+
+ Page 15
+
+PAM6 with 5B2S
+
+ Constellations of two 5B2S scheme, Gray code based:
+
+ Framed cross 32 Cross 32
+
+ 15/22
+
+ Page 16
+
+18B7S Encode Procedure: Partition into 4 Groups, 3 branches
+
+  18B7S: B[17:0] for binary sequence, S[6:0] for senary sequence.
+
+  1st, 2nd and 3rd grouped 5B2S coding of B[17:3], with depend on leftover 3 bits sequence of 4th group
+ B[2:0] to select branch A, B or C to encode.
+
+  The redundant constellation points in each 5B2S group as special identifier to mark each branch.
+
+ Ⓒ
+
+ Ⓑ
+ Ⓐ
+
+ 16/22
+
+ Page 17
+
+18B7S Encode: Branch A
+
+Fourth group B[2:0] = 3B“000,001,011,010,110,111”
+ 3B1S encode: bit sequence “000,001,011,010,110,111” map into one of signal level of PAM6
+ symbol S[0] of the last senary of 7 senary sequence S[6:0].
+
+1st, 2nd and 3rd group do 5B2S encode and map 2 PAM6 symbols S[1:0]
+ of each group 5B2S into 6 senary sequence S[6:1], such as S[6:5], S[4:3]
+ and S[2:1] one to one correspondence.
+ Any one of 5B2S scheme, such as Cross 32, Framed cross 32 etc., can be reuse.
+This encode branch maps 32 × 32 × 32 × 6 = 196608 bit patterns into
+ portion of 7 senary patterns with no any redundant constellation points
+ used.
+ 17/22
+
+ Page 18
+
+18B7S Encode: Branch B
+
+ Fourth group B[2:0]= 3B“100” for branch B.
+ 1st, 2nd and 3rd group do 5B2S encode and reshuffle 2 PAM6 symbols S[1:0] of
+ each group 5B2S(0), 5B2S(1) into 6 senary sequence S[6:1].
+ Assign encoded S0 of third group 5B2S(2) to S[0] of the last senary of 7 senary
+ sequence,
+ Using special identifier {+3,+3} and { 3, 3} of Framed cross 32 at S[6:5], S[4:3]
+ or S[2:1] to represent S1 of 5B2S[2] and B[2:0]= 3B“100” for branch B.
+
+ This encode branch maps 32 × 32 × 32 × 1 = 32768 bit patterns into portion of 7
+ senary patterns, {+3,+3} and { 3, 3} of redundant constellation points used.
+
+ 18/22
+
+ Page 19
+
+18B7S Encode: Branch C
+
+Fourth group B[2:0]= 3B“101” for branch C.
+1st, 2nd and 3rd group do 5B2S encode and reshuffle 2 PAM6 symbols S[1:0] of
+ each group 5B2S(0), 5B2S(1) into 6 senary sequence S[6:1].
+Assign encoded S0 of third group 5B2S(2) to S[0] of the last senary of 7 senary
+ sequence,
+Using special identifier {+3, 3} and { 3,+3} of Framed cross 32 at S[6:5], S[4:3]
+ or S[2:1] to represent S1 of 5B2S[2] and B[2:0]= 3B“100” for branch C.
+
+ This encode branch maps 32 × 32 × 32 × 1 = 32768 bit patterns into portion of 7
+ senary patterns, {+3, 3} and { 3,+3} of redundant constellation points used.
+
+ 19/22
+
+ Page 20
+
+18B7S Encode Table
+ B[17:13] B[12:8] B[7:3] B[2:0]
+ 1st Group 2nd Group 3rd Group 4th Group
+ 5B2S(0) 5B2S(1) 5B2S(2) 3B1S
+ S[6:5] S[4:3] S[2:1] S[0]
+ Branch A: 3B1S = “000,001,011,010,110,111”, No Special Identifier
+ 5B2S(0) 5B2S(1) 5B2S(2) 3B1S
+ Branch B: 3B1S=“100” , Special Identifier = {+3,+3}
+ 5B2S(2) 5B2S(0) 5B2S(1) 5B2S(2)
+ B[7:3]/S1={+5} B[17:13] B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(2) 5B2S(1) 5B2S(2)
+ B[17:13] B[7:3]/S1={+3} B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(1) 5B2S(2) 5B2S(2)
+ B[17:13] B[12:8] B[7:3]/S1={+1} B[7:3]/S0
+ Branch B: 3B1S=“100” , Special Identifier = { 3, 3}
+ 5B2S(2) 5B2S(0) 5B2S(1) 5B2S(2)
+ B[7:3]/S1={ 1} B[17:13] B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(2) 5B2S(1) 5B2S(2)
+ B[17:13] B[7:3]/S1={ 3} B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(1) 5B2S(2) 5B2S(2)
+ B[17:13] B[12:8] B[7:3]/S1={ 5} B[7:3]/S0
+ Branch C: 3B1S=“101” , Special Identifier = {+3, 3}
+ 5B2S(2) 5B2S(0) 5B2S(1) 5B2S(2)
+ B[7:3]/S1={+5} B[17:13] B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(2) 5B2S(1) 5B2S(2)
+ B[17:13] B[7:3]/S1={+3} B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(1) 5B2S(2) 5B2S(2)
+ B[17:13] B[12:8] B[7:3]/S1={+1} B[7:3]/S0
+ Branch C: 3B1S=“101” , Special Identifier = { 3,+3}
+ 5B2S(2) 5B2S(0) 5B2S(1) 5B2S(2)
+ B[7:3]/S1={ 1} B[17:13] B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(2) 5B2S(1) 5B2S(2)
+ B[17:13] B[7:3]/S1={ 3} B[12:8] B[7:3]/S0
+ 5B2S(0) 5B2S(1) 5B2S(2) 5B2S(2)
+ B[17:13] B[12:8] B[7:3]/S1={ 5} B[7:3]/S0 20/22
+
+ Page 21
+
+18B7S Decode Procedure: Detect Special Identifier for 3 Branches
+
+Ⓑ
+
+Ⓒ
+
+ Ⓐ
+
+ 21/22
+
+ Page 22
+
+18B7S Decode: Detect Special Identifier then Select One of Branch
+
+ 18B7S decode 7 senary sequence into 18 bit sequence with 218 = 262144
+ patterns.
+ At first, traverse S[6:5], S[4:3] and S[2:1] field to identify if one of these field
+ include either special identifier {+3,+3}, { 3, 3}, {+3, 3} or { 3,+3}. If any
+ mentioned special identifier is detected, do decode according to 3B1S with
+ 3B“100” or “101” encode branch B or C,
+ Otherwise decode according to 3B1S with 3B“000,001,011,010,110,111”
+ encode branch A.
+
+ 22/22

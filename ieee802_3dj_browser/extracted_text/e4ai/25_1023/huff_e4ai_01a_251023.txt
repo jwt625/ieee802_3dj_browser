@@ -1,0 +1,495 @@
+Market Update on AI Networks
+
+ Page 1
+
+Optical Components Market
+Update
+
+Lisa Huff
+Chief Analyst, Optical Components
+dctechanalysis@gmail.com Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 2
+
+Optical Components Market Update October 2025
+
+OC Market Trends
+
+PagePage 22 CopyrightCopyright ©© 20252025 OmdiaOmdia byby InformaInforma TechTarget,TechTarget, Inc.Inc. oror itsits subsidiaries.subsidiaries. AllAll rightsrights reserved.reserved.
+
+ Page 3
+
+Optical Components Market Update October 2025
+Cloud SP spending driving Optical Components and Networks markets
+
+• AI infrastructure race fueled a Capex surge in 2024 to approximately $200bn
+• 2025 Capex Projection to near $350bn and 2030 Capex projection to near $545bn
+• Capex funding facilities expansion, xPU acquisition
+• Expectations of continued growth through 2030 with generative AI adoption both at the consumer and enterprise levels.
+• AI growth is affecting every part of the network
+
+ AI Infrastructure Cloud Expansion Subsea Cables
+
+Page 3 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 4
+
+AI Driven Data Center Growth Expectations – Power Capacity Needs
+ Europe & MEA Asia Pacific (Excluding China) North America
+
+ • FLAP, Ireland • Singapore Johor, Tokyo, Sydney – NoVa, Atlanta, Dallas, Phoenix, N West
+
+ • Nordics, Portugal, Genoa, • Indonesia, India, Philippines, ASEAN 5 – Kansas City, Nashville, Minneapolis,
+ Barcelona, Poland, Emirates Wisconsin, Iowa, Ohio, Queretaro
+ • Geopolitics driving rise of new regions
+ • Data sovereignty – HQ country for US cloud SPs
+ • Modernization driving growth
+ • Sustainability
+ 3 Years
+ 90 GW
+
+ 3 Years
+ 3 Years 55 GW Today’s
+ 47 GW Capacity
+ 60 GW 35 GW
+ 29 GW
+
+ Data Center Building and Investment Intelligence Service Omdia
+ Data Center Building Tracker – 2H24 Omdia
+ AI is catalyzing another data center build cycle
+
+ Page 4
+ Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 5
+
+Optical Components Market Update October 2025
+Optical Network and Datacom TAM Annualized
+ +B0C1/M!,80N2FG! !./0/123!7898:;8<!5::;/MCH8I • Datacom AI boost has already
+ !" )%& started
+ !" (%&
+ –The AI architectures require optical
+ !" '%& components for XPU scale up and
+ scale out architectures !" $%&
+ • Optical Network just emerging !" &%&
+ from slowdown !")%&
+ !"(%& –Intuitively, AI will start to impact the
+ optical core in a meaningful way !"'%& +,! !./0/123!456 7898:;8<!=" ?.!@:A –Just hasn’t shown up in the Optical !"$%&
+ network numbers yet !" 
+ –Expect to see networking numbers
+ improve with new distributed AI
+ architectures ./0/123!=+B0C1<!C:<CI8!0J8!I/0/!18:08FA +B0C1/M!,80N2FG<
+
+ Datacom AI boost began in late 2023
+
+ Source: Omdia: OC – 2Q25 Market Share Report and ON – 2Q25 Market Share Report
+ Page 5 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 6
+
+Optical Components Market Update October 2025
+ Datacom Transceiver Roadmap
+
+ 3.2T
+ 1.6T 2028?
+ 800G 2026
+ 2024 400G 3.2T QSFP DD/OSFP or CPO?
+
+ 2018 100G 1.6T QSFP DD/OSFP or CPO
+ 10G 2014
+ 800G QSFP DD/OSFP
+ 2010
+
+ 400G QSFP DD/OSFP
+
+ 100G QSFP28
+
+ 10G QSFP+
+
+ OOK PAM4 PAM4 PAM4 PAM4 PAM4/6/8?
+ 212G 400G? 10 G 28 G 56G 112G
+DSP/SerDes Evolution Today Future Source: Omdia
+
+ Page 6 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 7
+
+Optical Components Market Update October 2025
+Scale up and scale out AI networks growth have limiting factors
+
+ Data center AI networks need new supporting infrastructure that may delay their adoption
+
+• Power: To the server rack and to the building: New server nodes are pushing the AI server power envelope to new heights. With xPU rack density
+ skyrocketing, the power envelope per rack is increasing beyond 200kW. Place rows of these racks in a data center, and the AI section of the data
+ center may eat the power budget of the entire delivered power to the data center. Power is already a limiting factor for AI server deployment, and the
+ new technologies that are denser will only make it worse.
+• Cooling in the rack: All data centers implementing AI have resigned themselves to the fact that when using the new versions of XPUs, they will have
+ to use liquid cooling. While many cloud service providers (cloud SPs) have designs for this, it is a new technology that must be delivered to the AI
+ sections of their data centers. Either it must be retrofit into existing data centers, or entirely new data centers must be built to support it. This will
+ also be a limiting factor for AI server deployment.
+• AEC/direct attach copper cables (DACs), AOCs, and optical transceiver capacity: While there is already a high demand for AECs/DACs, AOCs,
+ and optical transceivers to support new AI deployments, it will accelerate even more this year and beyond. Whether suppliers can keep up with it
+ remains to be seen.
+• Mounting community and political pressure: Communities do not want to see their electric bills increase and when data centers are built within
+ them, electric bills rise and the availability of electric decreases. Cloud SPs have several tactics to counter this resistance:
+ – Their green initiatives
+
+ – Alternatives to connecting to existing power grids.
+ – Constellation Energy to restart the Unit 1 reactor on Three Mile Island in Pennsylvania to support AI data center expansion.
+ – Adding their own “portable” nuclear energy sources to their new data center cites.
+ – New “scale across” architectures to split AI workloads between two adjacent power grids.
+
+Page 7 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 8
+
+Optical Components Market Update October 2025
+Technologies to Watch
+
+• High speed coherent transmission evolution
+ – 1.2 Tbps/1.6 Tbps, delivery will be paramount
+ – 800G ZR/ZR+ roadmaps solidified, ecosystems developing
+ – Liquid cooling in communications & now in pluggables
+ – Distributed AI infrastructures for optimization of power delivery constraints
+• Datacom
+ – Ramping now
+ – Omdia doubled our AI DC SU and SO forecast in 2025
+ – CPO will become a viable solution for some parts of AI networks within the next few years
+ – Optical circuit switching for inside the data center
+
+Page 8 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 9
+
+Optical Components Market Update October 2025
+
+OC Market Status 2Q25
+
+PagePage 99 CopyrightCopyright ©© 20252025 OmdiaOmdia byby InformaInforma TechTarget,TechTarget, Inc.Inc. oror itsits subsidiaries.subsidiaries. AllAll rightsrights reserved.reserved.
+
+ Page 10
+
+Optical Components Market Update October 2025
+Optical Components Market History and Forecast
+
+ Optical Components Merchant Market
+
+ $35,000
+
+ $30,000
+
+ $25,000
+
+ $20,000
+ ($m)
+ $15,000
+
+ $10,000 Revenues
+
+ $5,000
+
+ $0
+ 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030
+
+ Actual Forecast Source: Omdia Total OC Forecast Report 2024
+ © 2025 Omdia
+
+Page 10 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 11
+
+Optical Components Market Update October 2025
+2Q25 Global Optical Components Market
+
+ 3Q24–2Q25: $21.8bn OC market Dashboard (by application)
+
+ 7,000
+ Access
+ 7% 6,000
+ Telecom 5,000
+ ($m) 28% 4,000
+ Revenue3,000
+
+ 2,000
+
+ 1,000
+
+ 0
+ Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 Q1 Q2
+
+ 2023 2024 2025
+ Datacom
+ 65%
+ Telecom Datacom Access
+
+ Source: Omdia © 2025 Omdia Source: Omdia © 2025 Omdia
+
+Page 11 Source: Omdia: OC – 2Q25 Market Share Report Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 12
+
+Optical Components Market Update October 2025
+2Q25 Global Optical Components Market
+
+ 6,500 24,000
+
+ 6,000 22,000
+
+ 5,500
+ 20,000
+
+ 5,000 ($m) 18,000 ($m)
+ 4,500
+ 16,000
+ 4,000 revenue 14,000 3,500 revenue
+
+ 12,000
+ 3,000
+
+ 2,500 10,000 Quarterly 2,000 8,000 Annualized
+ 2Q23 3Q23 4Q23 1Q24 2Q24 3Q24 4Q24 1Q25 2Q25
+ Revenues $3,033 $2,924 $3,528 $3,598 $4,073 $4,753 $5,343 $5,397 $6,273
+ Annualized $12,645 $12,230 $12,421 $13,083 $14,123 $15,953 $17,768 $19,567 $21,767
+
+Source: Omdia © 2025 Omdia
+
+Page 12 Source: Omdia: OC – 2Q25 Market Share Report Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 13
+
+Optical Components Market Update October 2025
+2Q25 Global Optical Components Market Datacom
+
+ Datacom
+
+ 5,000 16,000
+
+ 4,500 14,000
+ 4,000
+ 12,000 ($m) ($m) 3,500
+ 10,000 3,000
+
+ 2,500 8,000 revenue revenue 2,000 6,000
+ 1,500
+ 4,000
+ 1,000
+ 2,000 Quarterly 500 Annualized
+ 0 0
+ 2Q23 3Q23 4Q23 1Q24 2Q24 3Q24 4Q24 1Q25 2Q25
+ Revenues $1,453 $1,567 $1,943 $2,181 $2,555 $3,048 $3,311 $3,488 $4,398
+ Annualized $5,906 $5,904 $6,284 $7,143 $8,245 $9,726 $11,094 $12,401 $14,245
+
+ © 2025 Omdia
+ Source: Omdia
+
+Page 13 Source: Omdia: OC – 2Q25 Market Share Report Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 14
+
+Optical Components Market Update October 2025
+2Q25 Global Optical Components Market – Telecom
+
+ Telecom
+
+ 1,700 7,000
+
+ 1,600 6,500
+
+ 1,500 ($m) 6,000 ($m)
+ 1,400
+ 5,500
+ 1,300
+ 5,000 revenue 1,200 revenue
+ 4,500
+ 1,100
+ 4,000
+ 1,000 Quarterly 900 3,500 Annualized
+ 800 3,000
+ 2Q23 3Q23 4Q23 1Q24 2Q24 3Q24 4Q24 1Q25 2Q25
+ Revenues $1,202 $1,002 $1,132 $1,115 $1,182 $1,342 $1,641 $1,524 $1,507
+ Annualized $5,065 $4,727 $4,535 $4,451 $4,431 $4,771 $5,280 $5,689 $6,014
+
+Source: Omdia © 2025 Omdia
+
+Page 14 Source: Omdia: OC – 2Q25 Market Share Report Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 15
+
+Optical Components Market Update October 2025
+2Q25 Global Optical Components Market – Transceivers
+
+ Transceivers
+
+ 5,200 17,300
+
+ 4,700
+ 15,300
+ 4,200 ($m) ($m)
+ 13,300
+ 3,700
+ 3,200 11,300 revenue revenue
+ 2,700
+ 9,300
+
+ 2,200
+
+ 7,300 Quarterly 1,700 Annualized
+
+ 1,200 5,300
+ 2Q23 3Q23 4Q23 1Q24 2Q24 3Q24 4Q24 1Q25 2Q25
+ Revenues $2,059 $2,107 $2,487 $2,545 $3,035 $3,666 $4,066 $4,081 $4,879
+ Annualized $8,568 $8,355 $8,600 $9,198 $10,174 $11,733 $13,313 $14,849 $16,693 © 2025 Omdia
+ Source: Omdia
+
+Page 15 Source: Omdia: OC – 2Q25 Market Share Report Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 16
+
+Optical Components Market Update October 2025
+
+OC Market Forecasts
+
+PagePage 1616 CopyrightCopyright ©© 20252025 OmdiaOmdia byby InformaInforma TechTarget,TechTarget, Inc.Inc. oror itsits subsidiaries.subsidiaries. AllAll rightsrights reserved.reserved.
+
+ Page 17
+
+Optical Components Market Update October 2025
+Inside the Data Center: Scale up and Scale out AI Backend Network Detail
+
+ Scale out Network
+
+ Scale up
+ Network
+
+ Source: Omdia
+Page 17 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 18
+
+Optical Components Market Update October 2025
+Global AI Networks (both scale up and scale out) Optical Modules Forecast
+
+• Six year CAGR (2024 to 2030) of 36% (44% for 800G) Total optical modules in scale up and scale out AI Networks by data rate
+• Cloud SP’s AI scale up and scale out networks are rapidly
+ changing 50
+ – Server ports, while mainly still copper currently and for the 45
+ next few years, will eventually transition to optics via 40
+ pluggable modules, AOCs and in some cases co packaged 35
+ optics (CPO). This connection started to transition from (m) 30
+ 100G and 200G to 400G and 800G in late 2023. 25 Volume
+ – The first switch connection out from the server (ToR to leaf 20
+ or MoR to aggregation) already primarily uses optics for its 15
+ uplinks – either AOCs or optical modules. This connection is 10
+ rapidly transitioning to 800G. 5
+ – Omdia expects to see some deployment of 1.6T devices in 0
+ 2024 2025 2026 2027 2028 2029 2030 2025 and 2026 with acceleration of adoption starting in
+ 2027. 200G QSFP56/QSFP DD 400G QSFP DD/OSFP 800G QSFP DD/OSFP
+ – Estimated need for 3.2T starting in 2028 and accelerating in 1.6T OSFP 3.2T
+ 2030 Source: Omdia © 2025 Omdia
+
+Page 18 Source: Omdia: Scale up and Scale out Forecast Report 2025 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 19
+
+Optical Components Market Update October 2025
+Estimated Ports for 3.2T Projections for 3.2T ports in AI Networks
+in AI Networks
+
+ 4.0
+• Very early to be projecting 3.2T port Millions
+ forecast so speculative 3.5
+• Includes Total 3.2T ports in AI Networks
+ 3.0
+ – Some will be AOCs, some will be (m)
+ pluggables and some will be CPO 2.5
+ devices
+ Volume 2.0
+
+ 1.5
+
+ 1.0
+
+ 0.5
+
+ 0.0
+ 2025 2026 2027 2028 2029 2030
+
+ Source: Omdia © 2025 Omdia
+
+Page 19 Source: Omdia: Draft Scale up and Scale out Forecast Report 4Q UpdateCopyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 20
+
+Optical Components Market Update October 2025
+Scaling AI Data Centers
+Geographically – Scale Across
+
+• To distribute power delivery so as not to
+ overwhelm one power grid, a new type
+ of DCI is emerging:
+ • Geographically distributed AI
+ training centers
+ • C and L bands line system
+ • Hundreds of fiber pairs
+ • 64x800G per fiber pair
+ • 800G ZR and ZR+
+
+ Source: Omdia
+
+Page 20 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 21
+
+Optical Components Market Update October 2025
+Global Coherent Optics Forecast
+
+• Five year (2024 to 2029) CAGR of 21% (44% for 800G)
+• 100G will see a resurgence in the Access network to replace legacy Coherent Ports by Maximum Data Rate
+ 10G connections
+ 3,500• 400G solutions still growing until 2026
+ – Embedded fading in the western world in favor of 800G and above 3,000
+ embedded solutions
+ 2,500 – ZR and ZR+ continue to grow for DCI applications
+• 800G will be driven by two submarkets 2,000
+ – High performance embedded started in 2020 1,500 – ZR and ZR+ pluggables starting in 2025 for DCI applications Thousands
+ 1,000
+ – Expect two form factors – QSFP DD and CFP2
+ 500
+• 1.2T/1.6T solutions
+ – High performance embedded 1.2T solutions started shipping in 2023 0.0
+ in modest volumes and momentum is clearly building CY24 CY25 CY26 CY27 CY28 CY29
+ – 1.6T trials on carrier networks are continuing in 2025 for high ROADM Historical Forecast
+ pass through, subsea backhaul and trans Atlantic transmission.
+ 100G 200G 400G 600G 800G 1.2T/1.6T Early deployments are now starting.
+
+ Source: Omdia © 2025 Omdia
+
+Page 21 Source: Omdia: Coherent database 2H25 Update Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 22
+
+Conclusions Optical Components Market Update October 2025
+
+ • AI has re energized bandwidth growth
+ – Largest revenue opportunity is currently with the cloud SPs AI networks inside their data centers
+ – Leading enterprises are actively deploying AI solutions with the leading Cloud & AI providers.
+ – The AI providers will have very limited last mile access to enterprises and minimal “AI middle mile”.
+ – Communications SPs (CSPs) own many customers relationships within the total enterprise community.
+ • Optical innovation continues along many dimensions
+ – IMDD continues to be the technology of choice inside the data center. However, many cloud SPs are intrigued
+ with coherent for longer distances as data rates increase.
+ – CPO and Optical Circuit Switches are also being evaluated by cloud SPs and may start to be deployed in some
+ data centers soon.
+ – More and faster adoption of coherent pluggables for both cloud SPs and CSPs
+
+ Intensity modulated, direct detect
+
+ Page 22 Copyright © 2025 Omdia by Informa TechTarget, Inc. or its subsidiaries. All rights reserved.
+
+ Page 23
+
+Optical Components Market Update October 2025
+
+Questions?
+
+PagePage 2323 CopyrightCopyright ©© 20252025 OmdiaOmdia byby InformaInforma TechTarget,TechTarget, Inc.Inc. oror itsits subsidiaries.subsidiaries. AllAll rightsrights reserved.reserved.

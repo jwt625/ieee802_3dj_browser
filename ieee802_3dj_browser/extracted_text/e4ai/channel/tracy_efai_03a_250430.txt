@@ -1,0 +1,14 @@
+Next Generation IO Enabling 400 Gb/s CR Channels
+
+ Archive Contents
+
+ File Size Compressed 
+ : : 
+ tracy efai 03a 250430 DAC FEXT1.s4p 7783477 2660180 
+ tracy efai 03a 250430 DAC FEXT2.s4p 7784570 2657053 
+ tracy efai 03a 250430 DAC FEXT3.s4p 7784187 2635634 
+ tracy efai 03a 250430 DAC NEXT1.s4p 7728796 2628915 
+ tracy efai 03a 250430 DAC NEXT2.s4p 7753092 2609375 
+ tracy efai 03a 250430 DAC NEXT3.s4p 7781090 2602240 
+ tracy efai 03a 250430 DAC NEXT4.s4p 7783602 2598100 
+ tracy efai 03a 250430 DAC THRU.s4p 7603826 2558859

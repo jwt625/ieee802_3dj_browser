@@ -1,0 +1,312 @@
+UALink 200G 1.0 Specification Overview: Data Link Layer (DL) and Physical Layer (PL)
+
+ Page 1
+
+UALink 200G 1.0 Specification Overview:
+ Data Link Layer (DL) and Physical Layer (PL)
+
+ Dave Brown, UALink DL/PL Technical Working Group co Chair, AMD
+ Kent Lusted, UALink DL/PL Technical Working Group co Chair, Synopsys
+
+6/24/2025 Ultra Accelerator Link 2025
+
+ Page 2
+
+Introduction
+
+6/24/2025 Ultra Accelerator Link 2025 2
+
+ Page 3
+
+Advancing AI Across Data Centers
+
+AI models continue to grow requiring more compute and memory
+to efficiently execute training and inference on large models
+
+ The industry needs an open solution that enables efficient
+ distribution of models across many accelerators within a pod
+
+ Large inference models will require scale up of 10’s – 100’s of
+ accelerators in pods
+
+ Large training models will require scale up and scale out from
+ 100’s – 10,000’s of accelerators by connecting multiple pods
+
+6/24/2025 3 Ultra Accelerator Link 2025
+
+ Page 4
+
+UALink Creates the Scale up Pod
+
+▪High performance
+ ▪Up to 800Gbps per Port, Ethernet Scale Out
+ scalable ports per accelerator,
+ Up to 1,024 accelerators
+
+▪Low latency
+ ▪ 1 RACK : UALink
+ ▪Optimized protocol, ▪1 RACK : UALink
+ transaction, link & physical ▪ 2 RACKS : UALink ▪2 RACKS : UALink
+▪Low power ▪3 4▪ 3 4RACKSRACKS :: UALinkUALink oror UEC
+ Ethernet
+ ▪The simplified UALink stack ▪ 4 RACKS : UEC
+ leads to lower power solutions ▪ 4 RACKS : Ethernet
+
+▪Low die area
+ ▪Optimized data layer and
+ transaction layer saves
+ significant die area
+
+ UALink 1.0 focus is to deliver optimized scale up solutions with single tier switching
+
+ 6/24/2025 Ultra Accelerator Link 2025 4
+
+ Page 5
+
+Scale up POD
+
+▪Single tier switches
+▪Number of switch planes scaled with bandwidth
+ per accelerator
+▪Number of Accelerators per POD is limited by
+ lanes per switch
+▪POD may be configured as many virtual pods
+▪Virtual POD reconfiguration does not impact each
+ other
+▪Error in one Virtual POD does not impact another
+▪Error recovery expected to be contained to a
+ Virtual POD through Port or Station Reset
+▪Internal Switch Errors may impact the entire POD.
+ Requires application restart
+
+6/24/2025 Ultra Accelerator Link 2025 5
+
+ Page 6
+
+UALink 200G 1.0 Specification
+
+▪The UALink interconnect enables Accelerator to Accelerator communication
+ ▪The initial focus is sharing memory among accelerators
+▪Direct load, store, and atomic operations between accelerators (i.e. GPUs)
+ ▪Low latency, high bandwidth fabric for 100’s of accelerators in a pod (up to 1K)
+ ▪Simple load/store/atomics semantics with software coherency
+▪The initial UALink specification taps into the experience of the Promoters developing and deploying a broad range
+ of accelerators and seeded with the proven Infinity Fabric protocol
+
+ 6/24/2025 Ultra Accelerator Link 2025 6
+
+ Page 7
+
+Architecture
+
+6/24/2025 Ultra Accelerator Link 2025 7
+
+ Page 8
+
+UALink Stack Features & Goals
+
+ Applications UALink TL / DL Features & Goals
+
+ OS/Drivers/Libraries • Fixed Payloads (64B/640B)
+ • Virtual Channels
+ Accelerator Core • Link Layer Retransmission (LLR)
+ • Credit Based Flow Control
+ Security • Same address ordering
+
+ unique to UALink TL / Protocol • cable length < 4 meters▪Standard Ethernet Physical TL/Protocol • Target Low Latency Operation
+ UALink • Req To Resp RTT < 1µs
+ • 1 4 racks▪UALink DL • end points <= 1K UALink Link Layer Support
+ • Requests & Responses for
+ DL is unique to Multiple src < dst pairs can be UALink Logical Link Control Layer
+ packed together▪UALink TL UALink UALink • E2E Encryption & Authentication Link Layer Retry (LLR ; incl. CRC) Link
+▪UALink Protocol
+
+ 200Gbps/lane & 100Gbps/lane
+ FEC Statistics IEEEIEEEP802.3djP802.3djLayerLayer1 1
+ • • StandardStandard FECFEC Standard Layer Physical Layer (incl. FEC) • • LowerLower latencylatency viavia1 way1 wayandand2 2 Ethernet PHY UALink wayway codecode wordword interleaveinterleave PMA PHY • • MinorMinor tweakstweaks forfor680 Byte640 ByteFLIT
+ FLITcodecodewordwordalignmentalignment PMD
+
+ 6/24/2025 Ultra Accelerator Link 2025 8
+
+ Page 9
+
+DL Overview
+
+6/24/2025 Ultra Accelerator Link 2025 9
+
+ Page 10
+
+DL Block Diagram
+
+ Transaction Layer
+
+ Data Link
+
+ Tx Pacing/Rx rate adaptaion
+
+ DL Message Service
+
+ Flit Packing
+
+ Link Level Replay
+
+ Physical Layer
+
+6/24/2025 Ultra Accelerator Link 2025 10
+
+ Page 11
+
+Data Link Layer (DL) – 640B
+
+▪640 Byte DL FLIT
+ ▪Flit Header = 3 Bytes
+ ▪Segment Hdr = 5 Bytes
+ ▪CRC = 4 Bytes
+ ▪Efficiency = 628/640 = 98.125%
+
+▪FEC Code Word = 680 Bytes
+ ▪Higher signaling rate (212.5 GHz) to
+ cover the FEC overhead
+
+ Simplifiedviewforillustration.
+
+ 6/24/2025 Ultra Accelerator Link 2025 11
+
+ Page 12
+
+Data Flow
+
+▪Accelerators finely interleave (256B) memory channels ▪TL packs requests and responses into same FLIT
+ ▪Requests and responses to many destination may be▪Maximizes bandwidth to local and peer GPU memory packed together
+▪Load/store/atomic memory accesses use small packets ▪Reduces latency and area
+▪Application may communicate with multiple peers ▪TL is a light weight implementation consuming
+ simultaneously 0.3 sqmm in N3 technology
+
+ TL Originator TL Completer Originator Completer
+ Layer Layer Transaction Transaction
+ Layer Layer
+
+ Transaction TL Completer Transaction TL Originator Completer Originator
+
+ 6/24/2025 Ultra Accelerator Link 2025 12
+
+ Page 13
+
+DL State Machine
+
+• Provide DL up/down status to TL
+• Provide TL and DL ability to force DL link down
+• Reuse existing Ethernet PCS/RS local/remote fault mechanisms
+• DL down sticks, need F/W interaction to enable DL up
+ • DL down triggers drop mode and isolation mode
+ • Application must restart
+
+6/24/2025 Ultra Accelerator Link 2025 13
+
+ Page 14
+
+RS, Remote/Local fault
+
+• RS clause 81
+• Link Fault Signaling state machine
+• Transmits remote fault on local fault received
+• Transmits Idle on remote fault received
+• Local fault could be
+ • Lost alignment
+ • Other Rx issue, LOS, etc.
+ • Not asserted on FEC correctable code word errors
+
+6/24/2025 Ultra Accelerator Link 2025 14
+
+ Page 15
+
+Physical Layer Specifications
+
+6/24/2025 Ultra Accelerator Link 2025 15
+
+ Page 16
+
+Overview
+
+• The UAL200 Physical Layer (PL) is based
+ on IEEE P802.3dj and IEEE 802.3
+ physical layer specifications
+• Supports 200GBASE KR1/CR1,
+ 400GBASE KR2/CR2, 800GBASE 
+ KR4/CR4
+• Also supports 100GBASE KR1/CR1,
+ 200GBASE KR2/CR2, 400GBASE 
+ KR4/CR4
+
+ indicates modifications from IEEE 802.3
+
+6/24/2025 Ultra Accelerator Link 2025 16
+
+ Page 17
+
+PCS/PMA Modifications
+
+• The various PCS/PMA clauses of 802.3 are modified in several ways:
+ • Alignment markers frequency is determined by the RS, and they are used in the
+ normal purpose of lane deskew and lane reorder, and in addition to align Flits
+ to RS(544, 514) codewords.
+ • Provide reduced codeword interleave ways to reduce latency.
+ • No decode encode, the interface is specified at 64B/66B encoding.
+• Details provided in Section 7.3 7.6
+
+6/24/2025 Ultra Accelerator Link 2025 17
+
+ Page 18
+
+Interleave Modes
+
+• Additional optional 200G/lane interleave modes are supported for
+ reduced latency, if desired
+
+6/24/2025 Ultra Accelerator Link 2025 18
+
+ Page 19
+
+Low Latency Interleave Details
+
+• 400GBASE KR2/CR2 (2 way)
+ • TX path: no two CW delay
+ • RX path: one FEC symbol delay, not 69 FEC symbols
+• 200GBASE KR1/CR1 (2 way)
+ • TX path: no two CW delay
+ • RX path: one FEC symbol delay, not 137 FEC symbols
+• 200GBASE KR1/CR1 (1 way)
+ • TX path: no two CW delay
+ • RX path: one FEC symbol delay, not 137 FEC symbols
+ • Also no 10 bit symbol distribution to two FEC encoders
+
+6/24/2025 Ultra Accelerator Link 2025 19
+
+ Page 20
+
+Summary
+
+• UALink addresses industry demand for a scale up fabric empowering
+ efficient, scalable AI applications
+ • Facilitates direct load/store for AI accelerators
+ • Open industry standard enables advanced models across multiple AI
+ accelerators
+ • Advances large AI model training & inference
+
+• UALink enables an efficient, low latency and high bandwidth
+ interconnect across hundreds of accelerators within a few racks
+
+• The UALink 200G 1.0 Specification is available for download at:
+ www.ualinkconsortium.org
+
+6/24/2025 Ultra Accelerator Link 2025 20
+
+ Page 21
+
+Q&A
+
+6/24/2025 Ultra Accelerator Link 2025 21
+
+ Page 22
+
+THANK YOU

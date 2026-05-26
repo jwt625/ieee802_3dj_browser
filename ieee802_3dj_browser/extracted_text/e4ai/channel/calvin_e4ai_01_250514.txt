@@ -1,0 +1,85 @@
+Supporting Presentation
+
+ Page 1
+
+NEA for AI Package model contribution for GZ41 and GL102 build up
+films on substrate, S Parameters: May 14, 2025
+
+Author: John Calvin (Keysight Technologies)
+
+Contributors: Mike Beyers, Jesse Rebeck, Ken Miller (Keysight Technologies)
+
+Abstract: Advanced PCB Microstrip and Stripline designs with via’s present significant resonant
+properties around 90GHz compromising their utility in serving 448Gbps applications for PAM4
+modulated signals. The Nyquist frequency of 106GHz requires packaging design concepts for CPC or
+NPO based signal transmission off a high performance substrate. This contribution re uses some older
+instrument grade test vehicles designed for mm wave applications, as an informative view on what is
+possible.
+
+ IEEE
+ 1 NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025
+
+ Page 2
+
+Substrate Material and package transmission line properties
+ These are thin dielectrics on
+ GZ41 and GL102 substrates,
+ with metal layers stacked
+ every 48u. The via drops
+ down two layers for a total of
+ 96u vertical. It is a controlled
+ impedance structure with
+ flanking ground vias and
+ tuned feeds. The package via
+ is 50u in diameter, with 100u
+ capture pads on each
+ layer. These via’s are
+ actually two vias side by side
+ in parallel to reduce the via
+ transition impedance. These
+ structures support 130GHz.
+ IEEE
+ 2 NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025
+
+ Page 3
+
+Microstrip Stripline Microstrip Ports 1/2
+ Microstrip Length = 6.8mm x 2
+ Stripline Length = 21.4
+
+Microstrip line
+Ports 3/4
+Line Length = 35mm
+
+ IEEE NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025 3
+
+ Page 4
+
+GZ41 Substrate Single Ended S Params
+
+Stripline
+
+Microstrip
+
+ IEEE NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025 4
+
+ Page 5
+
+GL102 Substrate Single Ended S Params
+
+Stripline
+
+Microstrip
+
+ IEEE NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025 5
+
+ Page 6
+
+IEEE NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025 6
+
+ Page 7
+
+Thank you
+
+ IEEE
+ 7 NEA4AI GZ41 GL102 Package Loss Supporting Contribution 05 2025

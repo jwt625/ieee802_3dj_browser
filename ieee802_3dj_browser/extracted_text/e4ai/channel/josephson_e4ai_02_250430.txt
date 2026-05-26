@@ -1,0 +1,10 @@
+EVB Measured Insertion Loss
+
+ Archive Contents
+
+ File Size Compressed 
+ : : 
+ evb cable 0000mm pcb 038mm cable 0100mm.s4p 7577693 1602259 
+ evb cable 0000mm pcb 038mm cable 0305mm.s4p 7585119 1629293 
+ evb cable 0000mm pcb 038mm cable 0610mm.s4p 7590048 1627555 
+ evb cable 0000mm pcb 038mm cable 1000mm.s4p 7597616 1633280

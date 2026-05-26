@@ -1,0 +1,229 @@
+Analysis of 448Gbps/lane optical signal transmission based on different types of fiber
+
+ Page 1
+
+Analysis of 448Gbps/lane optical signal
+transmission based on different types of fiber
+
+ Xiaojie Fan, Ping Liao
+ Huawei Technologies
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 1/11
+
+ Page 2
+
+Contributors
+
+Huijian Zhang
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 2/11
+
+ Page 3
+
+Introduction
+
+According to some market analyses，the growth investments driven by AI is already beyond our forecast.
+
+The need for higher speed connectivity has been emerged. The era of 400Gbps/lane is quietly dawning.
+
+Starting in 2027, 400Gbps/lane SERDES shipments will be in demand by AI market based on the proposal
+ weckel e4ai 01 250327.
+
+Currently, the technology for 400Gbps/lane is under continuous discussion. Optical interconnection plays a
+ key role in both scale out and scale up scenario.
+
+Generally, for optical interconnection, dispersion and attenuation are the main factors affecting the
+ transmission performance.
+
+Different types of optical fiber have different dispersion and attenuation characteristic.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 3/11
+
+ Page 4
+
+Comparison of different types of optical fibers
+
+ Standard single mode fiber(SSMF) Hollow core fiber(HCF) Multicore fiber(MCF)
+
+ Buffer Coating
+
+ Fiber Cladding
+
+ Fiber Core
+
+ Fiber Principle Advantages Disadvantages Typical Application Scenarios type
+ • Long Haul Backbone / Metro
+ • Long Transmission Distance； Networks • Extremely thin core(8 10μm), allowing • More Difficult Coupling; SSMF • High Capacity & Bandwidth； • Data Center Interconnect (DCI) only one mode of light to propagate • Nonlinearity • Mature Technology • 5G Backhaul
+ • Fiber to the Home (FTTH)
+ • Extremely High
+ Manufacturing Cost; • High potiential AI Data Center / • Light primarily propagates in air or • Ultra Low Latency; • Difficult Deployment & DCI Interconnects; MCF vacuum within the core, confined by a • Ultra Low Nonlinearity; Maintenance; • Scientific Research / Special specialized microstructured cladding. • Potentially Ultra Low Loss • Lack of Standards & Environments
+ Ecosystem
+ • Complex Process,
+ • Integrates multiple independent cores • High Cost; • High Potential Short Reach
+ within a single fiber cladding, achieving • Enormous Capacity； • Immature Supporting Interconnects in Data Centers; HCF Space Division Multiplexing (SDM) to • Good Compatibility Components; • Submarine Cable
+ multiply transmission capacity. • Inter Core Crosstalk; Communication
+ • Nonlinearity
+
+This work primarily analyzes the dispersion penalty of SSMF and HCF, as the dispersion characteristics of MCF are similar to those of
+ SSMF.
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 4/11
+
+ Page 5
+
+Simulation Setup
+
+ PAM M coder
+ RX
+ PRBS
+ Equalizer
+ PAM4 Mapping
+ Thermal
+ DAC EML Fiber VOA PD TIA ADC Noise
+ Transmitter Receiver
+
+ Transmitter para Value Receiver para Value
+ Number of symbols 2^20 PD Responsivity: 0.6
+ Samples per symbol 16 Thermal Noise 14 pA/sqrt(Hz)
+ PRBS15 4th order Bessel ADC PAM M coder baudrate 0.5
+ No Jitter
+ Equalizer 45tap FFE
+ Noise: 3.5mV
+ DAC 4th order Bessel
+ baudrate 0.5 Firstly, based on the existing
+ Linewidth= 3MHz 200G/lane of test data, we have
+ calibrated our simulation EML RIN= 148 dB/sqrt(Hz)
+ platform. Chirp=variable
+ Then we expanded the overall Fiber Value
+ bandwidth of the system for
+ Dispersion variable
+ 400G/lane simulation.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 5/11
+
+ Page 6
+
+Transmission analysis of 400Gbps/lane signals based on SSMF
+
+ Scenario Wavelength(nm) CD coef(ps/nm/km) 500m CD(ps/nm) 2km CD(ps/nm) 4km CD(ps/nm)
+ DR 1304.5 1317.5 1.85 1.6 0.925 0.8 3.7 3.2 7.4 6.4
+ LWDM 1294.53 1310.19 2.81 0.93 1.405 0.465 5.62 1.86 11.24 3.72
+ CWDM 1264.5 1337.5 5.87 3.31 2.935 1.655 11.74 6.62 23.48 13.24
+
+ Clearly, due to the interaction between device chirp and fiber dispersion, the dispersion penalty have benefits when CD<0.
+
+For DR scenario，the dispersion penalty is 0.6dB@500m; 8dB@2km; NaN@4km. If the dispersion penalty within 2 km is to be less than 1 dB, the device chirp needs
+ to be controlled below 0.4.
+
+For LWDM, the dispersion penalty is 0.4dB@500m; 2.9dB@2km, NAN@4km. If the dispersion penalty within 2 km is to be less than 1 dB, the device chirp needs to
+ be controlled between 0.2 0.6.
+
+For CWDM, the dispersion penalty is 1.3dB@500m, NaN@2km, NAN@4km. If the dispersion penalty within 500m is to be less than 1 dB, the device chirp needs to
+ be controlled below 0.8.
+
+Obviously, the 400Gbps/lane technology experiences a significant increase in dispersion penalty. When designing transmission distances, it is necessary to consider
+ the impact of device chirp.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 6/11
+
+ Page 7
+
+Dispersion analysis of HCF
+
+Currently, unlike single mode fiber, hollow core fiber does not have a unified standard structure since it has not been commercially
+ deployed on a large scale.
+
+A significant amount of academic research is focused on long distance transmission in hollow core fiber within the C band, due to
+ its significant dispersion advantages in this band.
+
+Research has found that its dispersion coefficient, zero dispersion wavelength (ZDW), and loss are related to its own structural
+ design. Through special design, ZDW has a distribution range of 500 1550nm; dispersion coefficient is less than 5ps/nm/km;
+ dispersion slope is generally less than 0.01, and loss is as low as 0.05 dB/km.
+
+Therefore, considering the ideal scenario, the theoretical dispersion of HCF is fitted based on existing references.
+
+ Reference Link:
+ https://onlinelibrary.wiley.com/doi/full/10.1002/lpor.202100102
+
+ HCF:
+ SMF CD coefficient(1550nm)
+ =2ps/nm/km
+ ZDW=1350nm
+ HCF Dispersion slope=0.01 CD(ps/nm/km)
+
+ Wavelength(nm)
+ Theoretical Dispersion Comparison Between Hollow Core Fiber and Solid Core Fiber
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 7/11
+
+ Page 8
+
+Transmission analysis of 400Gbps/lane signals based on HCF
+
+ Scenario Wavelength(nm) CD coef(ps/nm/km) 500m CD(ps/nm) 2km CD(ps/nm) 4km CD(ps/nm)
+ DR 1304.5 1317.5 0.455 0.325 0.23 0.16 0.91 0.65 1.82 1.3
+ LWDM 1294.53 1310.19 0.55 0.4 0.275 0.2 1.1 0.8 2.2 1.6
+ CWDM 1264.5 1337.5 0.855 0.125 0.428 0.063 1.71 0.25 3.42 0.5
+
+ For DR scenario，the dispersion penalty at chirp=0 is around 0.1dB@500m(2km, 4km). The device chirp brings some benefits.
+
+ For LWDM, the dispersion penalty at chirp=0 is around 0.1dB@500m(2km, 4km). Similarly, The device chirp brings some benefits.
+
+ For CWDM, the dispersion penalty at chirp=0 is around 0.1dB@500m(2km), 0.5dB@4km.
+
+ Obviously, hollow core fibers can support longer distance transmission for 400Gbps/lane optical signals due to its low dispersion.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 8/11
+
+ Page 9
+
+Comparison of the CD Penalties of Signal Transmission by the SMF and HCFs
+
+ Type Scenario CD coef(ps/nm/km) Rate Chirp range CD penalty@4.85e 3 Transmitted distance when CD penalty =1dB
+ 0.6dB@500m
+ DR 1.85 1.6 226 [0,1] 8dB@2km 2km@chirp 0.4
+ NAN@4km
+ 0.4dB@500m
+ SSMF LWDM 2.81 0.93 226 [0,1] 2.9dB@2km 2km@0.2<chirp<0.6
+ NAN@4km
+ 1.3dB@500m
+ CWDM 5.87 3.31 226 [0,1] NAN@2km 500m@chirp<0.8
+ NAN@4km
+ 0.1dB@500m
+ DR 0.455 0.325 226 [0,1] 0.1dB@2km 8.7km@chirp=0
+ 0.1dB@4kmm
+ 0.1dB@500m
+ HCF LWDM 0.55 0.4 226 [0,1] 0.1dB@2km 7.2km@chirp=0
+ 0.1dB@4km
+ 0.1dB@500m
+ CWDM 0.855 0.125 226 [0,1] 0.1dB@2km 4.6km@chirp=0
+ 0.5dB@4km
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 9/11
+
+ Page 10
+
+Conclusion
+
+For SSMF transmission, the 400Gbps/lane optical signals can reach a transmission distance of 500m in CWDM band and 2km in
+ LWDM band by optimizing the chirp of the device or the performance of the SSMF.
+
+For HCF transmission, the 400Gbps/lane optical signals can reach a transmission distance of 4km in CWDM due to its extremely low
+ dispersion at zero dispersion wavelength of 1350nm (beyond the CWDM band).
+
+The analysis of HCF in this work is based on ideal conditions. If the ZDW and dispersion slope of HCF change, the transmission
+ performance will also change. For example,
+① when ZDW is 1300nm (middle of the CWDM band), the CD penalty of 4km transmission will be 1.4dB (chirp=1) in CWDM band;
+② when ZDW is 1260nm(below the CWDM band), the CD penalty of 4km transmission will be NAN(chirp=1). Only by limiting the
+ chirp to 0, it is possible to achieve 4 km transmission in CWDM band.
+
+HCFs feature low dispersion, low latency and low loss, showing great potential in data center optical interconnect applications.
+ However, they currently suffer from high cost, insufficient commercial maturity, and high sensitivity to bend loss. Therefore, the
+ application of HCF in short reach scenarios requires careful trade offs.
+
+ IEEE 802.3 NEA “Ethernet for AI” Assessment 10/11
+
+ Page 11
+
+Thanks！
+
+IEEE 802.3 NEA “Ethernet for AI” Assessment 11/11

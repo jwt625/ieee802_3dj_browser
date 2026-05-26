@@ -1,0 +1,139 @@
+Supporting Presentation
+
+ Page 1
+
+Measured 400 Gb/s per lane channel files
+
+Andrew Josephson, Samtec
+
+Brandon Gore, Samtec
+
+Richard Mellitz, Samtec
+
+April 30th IEEE 802.3 NEA Ad hoc “802.3 Ethernet for AI” Assessment”
+
+ IEEE 802.3 New Ethernet Applications Ad Hoc
+
+ Page 2
+
+Cable to Board Evaluation Board (EVB)
+
+ C o a x i a l C a b l e d H o s t E m p i r i c a l U p p e r B o u n d
+
+• Generalize cabled C2M interconnect as 35mm of
+ planar routing to cable to front panel connector. Measurement Setup
+• Implementation agnostic high water performance
+ results can be harvested from today’s precision RF
+ test fixtures with 1.00mm cabling.
+• Leverage existing empirical characterization to
+ 110GHz.
+• Non scalable coaxial RF fixture design rules
+
+ 1.00mm Coaxial
+ C2M Empirical
+ Upper Bound 300mm RF047 Coax
+
+ Compression Stacked uVia
+ Coaxial Interface Coaxial BOR
+
+ 35mm Skip Layer HDI Routing
+
+ IEEE 802.3 New Ethernet Applications Ad Hoc 2
+
+ Page 3
+
+EVB Measured Insertion Loss
+
+ • 4.2dB to 14dB 212Gbps
+
+ 424 424 424 Channels
+ PAM8 PAM6 PAM4
+ • No notch filter response
+ to 110GHz
+ • 1dB ILD BW 95GHz
+ • 15dB RL BW 95GHz
+ • P/N Skew < 0.5ps
+ • 1.65dB/25mm PCB
+ Striplines @53GHz
+ Input PCB Output
+Platform
+ Cable Length Cable • Independently measured
+ coaxial 2 ports provided
+ as low skew 4 ports.
+
+Contents in : josephson e4ai 02 250430.zip
+
+IEEE 802.3 New Ethernet Applications Ad Hoc 3
+
+ Page 4
+
+ISI Loss Channel Emulator Measurements
+
+ 424 424 424
+ PAM8 PAM6 PAM4
+
+1.5dB/25mm PCB
+Striplines @ 53GHz
+ Input PCB Output
+ Platform
+ Cable Length Cable
+
+ Contents in: josephson e4ai 03 250430.zip
+
+IEEE 802.3 New Ethernet Applications Ad Hoc 4
+
+ Page 5
+
+File Key
+
+ Cable PCB Stripline Cable Meas. S21dd Meas. S21dd Meas. S21dd
+ Measurement File Name Platform Length Length Length @ 53 GHz @ 71 GHz @ 82 GHz
+ (mm) (mm) (mm) (dB) (dB) (dB)
+ evb cable 0000mm pcb 038mm cable 0100mm EVB 0 38 100 4.2 5.3 6.1
+ evb cable 0000mm pcb 038mm cable 0305mm EVB 0 38 305 6.4 8.0 9.0
+ evb cable 0000mm pcb 038mm cable 0610mm EVB 0 38 610 9.6 11.8 13.1
+ evb cable 0000mm pcb 038mm cable 1000mm EVB 0 38 1000 14.0 17.0 18.9
+chan em cable 0152mm pcb 040mm cable 0152mm Chan. Em. 152 40 152 6.8 8.4 9.9
+chan em cable 0152mm pcb 060mm cable 0152mm Chan. Em. 152 60 152 7.7 9.9 11.2
+chan em cable 0152mm pcb 080mm cable 0152mm Chan. Em. 152 80 152 9.0 11.4 13.2
+chan em cable 0152mm pcb 100mm cable 0152mm Chan. Em. 152 100 152 10.0 12.8 14.5
+chan em cable 0152mm pcb 120mm cable 0152mm Chan. Em. 152 120 152 11.2 14.1 16.1
+chan em cable 0152mm pcb 160mm cable 0152mm Chan. Em. 152 160 152 13.5 17.0 19.4
+chan em cable 0152mm pcb 200mm cable 0152mm Chan. Em. 152 200 152 15.8 19.8 22.6
+chan em cable 0152mm pcb 240mm cable 0152mm Chan. Em. 152 240 152 18.3 23.3 26.5
+chan em cable 0152mm pcb 280mm cable 0152mm Chan. Em. 152 280 152 20.4 25.8 29.6
+chan em cable 0152mm pcb 360mm cable 0152mm Chan. Em. 152 360 152 24.9 31.4 36.0
+chan em cable 0152mm pcb 442mm cable 0152mm Chan. Em. 152 442 152 29.6 37.5 42.5
+
+ IEEE 802.3 New Ethernet Applications Ad Hoc 5
+
+ Page 6
+
+Channel File zip Contents
+
+❑josephson e4ai 02 250430.zip ❑josephson e4ai 03 250430.zip
+
+ File Name File Name
+ chan em cable 0152mm pcb 040mm cable 0152mm evb cable 0000mm pcb 038mm cable 0100mm
+ chan em cable 0152mm pcb 060mm cable 0152mm evb cable 0000mm pcb 038mm cable 0305mm
+ chan em cable 0152mm pcb 080mm cable 0152mm evb cable 0000mm pcb 038mm cable 0610mm
+ chan em cable 0152mm pcb 100mm cable 0152mm evb cable 0000mm pcb 038mm cable 1000mm
+ chan em cable 0152mm pcb 120mm cable 0152mm
+ All measured files are 4 port thrus chan em cable 0152mm pcb 160mm cable 0152mm
+ chan em cable 0152mm pcb 200mm cable 0152mm
+ chan em cable 0152mm pcb 240mm cable 0152mm
+ chan em cable 0152mm pcb 280mm cable 0152mm
+ chan em cable 0152mm pcb 360mm cable 0152mm
+ Port mapping
+ p1 p2 chan em cable 0152mm pcb 442mm cable 0152mm
+ All measured files are 4 port thrus
+ [S]
+ p3 p4
+
+ IEEE 802.3 New Ethernet Applications Ad Hoc 6
+
+ Page 7
+
+Thank You!
+
+IEEE 802.3 New Ethernet Applications Ad Hoc

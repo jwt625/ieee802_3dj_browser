@@ -1,0 +1,9 @@
+Channels for determining 448G performance requirements
+
+ Archive Contents
+
+ File Size Compressed 
+ : : 
+ FEXT 448G Channel Models.zip 45442281 45442281 
+ NEXT 448G Channel Models.zip 52327647 52327647 
+ THRU 448G Channel Models.zip 11599822 11599822

@@ -1,0 +1,3514 @@
+{
+  "generated_at": "2026-05-26T05:40:08.487314+00:00",
+  "source_home_url": "https://ieee802.org/3/ad_hoc/E4AI/public/index.html",
+  "cache_root": "ieee802_e4ai_cache",
+  "document_count": 94,
+  "documents": [
+    {
+      "doc_id": "25_01__agenda_nea_250120",
+      "page_slug": "25_01",
+      "page_title": "Jan 2025 interim meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/agenda_nea_250120.pdf",
+      "source_parent_url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_01/index.html",
+      "path": "ieee802_e4ai_cache/25_01/agenda_nea_250120.pdf",
+      "status": "cached",
+      "size": 525967,
+      "sha256": "36924a16bcdaaab5110dbc52d148b08bae1b091d90350df3ce5755c26a20cee1",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_01/agenda_nea_250120.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_01/agenda_nea_250120.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_01__minutes_nea_250120_unapproved",
+      "page_slug": "25_01",
+      "page_title": "Jan 2025 interim meeting",
+      "page_kind": "meeting",
+      "title": "Unapproved Minutes",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/minutes_nea_250120_unapproved.pdf",
+      "source_parent_url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_01/index.html",
+      "path": "ieee802_e4ai_cache/25_01/minutes_nea_250120_unapproved.pdf",
+      "status": "cached",
+      "size": 162197,
+      "sha256": "90acfc1cdf29e5a353d5a2af873aa1f1f30eb494cc9e9c7ab194c8cdb4e014d9",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_01/minutes_nea_250120_unapproved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_01/minutes_nea_250120_unapproved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_01__dambrosia_nea_01a_2501",
+      "page_slug": "25_01",
+      "page_title": "Jan 2025 interim meeting",
+      "page_kind": "meeting",
+      "title": "Proposal –“802.3 Ethernet Interconnect for AI”Assessment (01a)",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/dambrosia_nea_01a_2501.pdf",
+      "source_parent_url": "https://www.ieee802.org/3/ad_hoc/ngrates/public/25_01/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_01/index.html",
+      "path": "ieee802_e4ai_cache/25_01/dambrosia_nea_01a_2501.pdf",
+      "status": "cached",
+      "size": 1885343,
+      "sha256": "ee3e5ae2de3df536ec581f66dc79c054f621d3447b8358f7e6886c92cbff9121",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_01/dambrosia_nea_01a_2501.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_01/dambrosia_nea_01a_2501.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0227__agenda_e4ai_b_250227",
+      "page_slug": "25_0227",
+      "page_title": "27 Feb 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/agenda_e4ai_b_250227.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0227/index.html",
+      "path": "ieee802_e4ai_cache/25_0227/agenda_e4ai_b_250227.pdf",
+      "status": "cached",
+      "size": 486146,
+      "sha256": "6e4f1e83db3cc7c0a42d22394a203bcfe466eae35b6532d4ef272a6be5671f01",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/agenda_e4ai_b_250227.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/agenda_e4ai_b_250227.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0227__minutes_e4ai_250227_approved",
+      "page_slug": "25_0227",
+      "page_title": "27 Feb 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/minutes_e4ai_250227_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0227/index.html",
+      "path": "ieee802_e4ai_cache/25_0227/minutes_e4ai_250227_approved.pdf",
+      "status": "cached",
+      "size": 189273,
+      "sha256": "c4fd3a1a11582748083c61c7bcbf641bfef1819cc102649ac6d3b3ff6968493f",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/minutes_e4ai_250227_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/minutes_e4ai_250227_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0227__ofelt_e4ai_01_250227",
+      "page_slug": "25_0227",
+      "page_title": "27 Feb 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Techniques for extending the MAC and Physical Layer with new services",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/ofelt_e4ai_01_250227.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0227/index.html",
+      "path": "ieee802_e4ai_cache/25_0227/ofelt_e4ai_01_250227.pdf",
+      "status": "cached",
+      "size": 264357,
+      "sha256": "531504ca797abef0870bbecb12f0d2258b727ad260815565fa477de91b497dc8",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/ofelt_e4ai_01_250227.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/ofelt_e4ai_01_250227.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0227__johnson_e4ai_01a_250227",
+      "page_slug": "25_0227",
+      "page_title": "27 Feb 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "400 Gbps Optical Transmission Simulations",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/johnson_e4ai_01a_250227.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0227/index.html",
+      "path": "ieee802_e4ai_cache/25_0227/johnson_e4ai_01a_250227.pdf",
+      "status": "cached",
+      "size": 806182,
+      "sha256": "8a38a2df1bd8ca89460fa474302b5148fdbab10221d4e1aa8560e405dd5256c7",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/johnson_e4ai_01a_250227.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/johnson_e4ai_01a_250227.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0227__dambrosia_e4ai_01_250227",
+      "page_slug": "25_0227",
+      "page_title": "27 Feb 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Going Forward",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/dambrosia_e4ai_01_250227.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0227/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0227/index.html",
+      "path": "ieee802_e4ai_cache/25_0227/dambrosia_e4ai_01_250227.pdf",
+      "status": "cached",
+      "size": 1204128,
+      "sha256": "9d34464e1462db77b59b74a22745ca15009102caab670b23fb902c004ffa9615",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/dambrosia_e4ai_01_250227.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0227/dambrosia_e4ai_01_250227.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0327__agenda_e4ai_a_250327",
+      "page_slug": "25_0327",
+      "page_title": "27 Mar 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "18-Apr-2025",
+      "presentation_date_iso": "2025-04-18",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/agenda_e4ai_a_250327.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "path": "ieee802_e4ai_cache/25_0327/agenda_e4ai_a_250327.pdf",
+      "status": "cached",
+      "size": 415264,
+      "sha256": "a803dbeecb7af2bffaaf6e0cffa2a9a3c21265de6f1a55871f0cd4ae4bc982fd",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/agenda_e4ai_a_250327.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/agenda_e4ai_a_250327.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0327__minutes_e4ai_250327_approved",
+      "page_slug": "25_0327",
+      "page_title": "27 Mar 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "01-May-2025",
+      "presentation_date_iso": "2025-05-01",
+      "presenters": [
+        "John D'Ambrosia",
+        "Kent Lusted"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei",
+        "Synopsys"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        },
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/minutes_e4ai_250327_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "path": "ieee802_e4ai_cache/25_0327/minutes_e4ai_250327_approved.pdf",
+      "status": "cached",
+      "size": 194899,
+      "sha256": "cb3d0c0b6719017023b6b929cbbf72049a15944f612d49baf393bd4ff9fff2c6",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/minutes_e4ai_250327_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/minutes_e4ai_250327_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0327__OCP_E4AI_Vision_v02",
+      "page_slug": "25_0327",
+      "page_title": "27 Mar 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "From OCP - \"E4AI Input from OCP\"",
+      "presentation_date": "28-Mar-2025",
+      "presentation_date_iso": "2025-03-28",
+      "presenters": [
+        "Bijan Nowroozi"
+      ],
+      "affiliations": [
+        "OCP"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Bijan Nowroozi",
+          "affiliation": "OCP"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/minutes/may25/incoming/OCP_E4AI_Vision_v02.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "path": "ieee802_e4ai_cache/25_0327/OCP_E4AI_Vision_v02.pdf",
+      "status": "cached",
+      "size": 2808357,
+      "sha256": "08b06687c13cd2e67fe7f0f6607f5f54b85960ec27a43bbe007fcb35ddd10f59",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/OCP_E4AI_Vision_v02.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/OCP_E4AI_Vision_v02.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0327__weckel_e4ai_01_250327",
+      "page_slug": "25_0327",
+      "page_title": "27 Mar 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "AI Networking: What do scaleup and scaleoutreally mean for networking demand",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Alan Weckel"
+      ],
+      "affiliations": [
+        "650 Group"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Alan Weckel",
+          "affiliation": "650 Group"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/weckel_e4ai_01_250327.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "path": "ieee802_e4ai_cache/25_0327/weckel_e4ai_01_250327.pdf",
+      "status": "cached",
+      "size": 947729,
+      "sha256": "a87439b172038ffea1a6cc1ae3215d4101b7b471b25073cc2e28d46649ad04db",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/weckel_e4ai_01_250327.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/weckel_e4ai_01_250327.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0327__yu_e4ai_01_250327",
+      "page_slug": "25_0327",
+      "page_title": "27 Mar 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Multi-Core Fiber (MCF) Option for 400G-PAM4 Data Center Connectivity",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Ryan Yu",
+        "Michael He"
+      ],
+      "affiliations": [
+        "Terahop"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Ryan Yu",
+          "affiliation": "Terahop"
+        },
+        {
+          "presenter": "Michael He",
+          "affiliation": "Terahop"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/yu_e4ai_01_250327.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "path": "ieee802_e4ai_cache/25_0327/yu_e4ai_01_250327.pdf",
+      "status": "cached",
+      "size": 796530,
+      "sha256": "1cddec02c75e07e977e033913c615aea00967be456de5771bad9b0f3f4568f59",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/yu_e4ai_01_250327.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/yu_e4ai_01_250327.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0327__kocsis_e4ai_01_250327",
+      "page_slug": "25_0327",
+      "page_title": "27 Mar 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Considerations for Electrical Interfaces Beyond 200Gb/s per lane",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Sam Kocsis"
+      ],
+      "affiliations": [
+        "Amphenol-TCS"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Sam Kocsis",
+          "affiliation": "Amphenol-TCS"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/kocsis_e4ai_01_250327.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0327/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0327/index.html",
+      "path": "ieee802_e4ai_cache/25_0327/kocsis_e4ai_01_250327.pdf",
+      "status": "cached",
+      "size": 866640,
+      "sha256": "3e2aa99d5ae65e919f04be8d1b6bb01437a1fd1323209ab5a9f4890642a85e79",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/kocsis_e4ai_01_250327.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0327/kocsis_e4ai_01_250327.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__agenda_e4ai_a_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/agenda_e4ai_a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/agenda_e4ai_a_250430.pdf",
+      "status": "cached",
+      "size": 470315,
+      "sha256": "833c98eaed72f61dc7a17f3873904feb41d002b0a79335a3734fd2c081ca9a9c",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/agenda_e4ai_a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/agenda_e4ai_a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__minutes_e4ai_250430_approved",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "30-May-2025",
+      "presentation_date_iso": "2025-05-30",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/minutes_e4ai_250430_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/minutes_e4ai_250430_approved.pdf",
+      "status": "cached",
+      "size": 155682,
+      "sha256": "ccb507457b23db7a6a335f82304623887b75e77627d00c893a0864311e9c1d15",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/minutes_e4ai_250430_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/minutes_e4ai_250430_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__huggahalli_e4ai_01b_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "448G Scenarios in Scale-up Optics",
+      "presentation_date": "01-May-2025",
+      "presentation_date_iso": "2025-05-01",
+      "presenters": [
+        "Ram Huggahali"
+      ],
+      "affiliations": [
+        "Microsoft"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Ram Huggahali",
+          "affiliation": "Microsoft"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/huggahalli_e4ai_01b_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/huggahalli_e4ai_01b_250430.pdf",
+      "status": "cached",
+      "size": 519161,
+      "sha256": "5b03776d53709c033c9223409ae0ece954f29de7b880cc2a2fadfe87b01bce59",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/huggahalli_e4ai_01b_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/huggahalli_e4ai_01b_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__tracy_e4ai_01_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Next Generation IO Enabling 400Gbps C2M and CR Channels",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/tracy_e4ai_01_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/tracy_e4ai_01_250430.pdf",
+      "status": "cached",
+      "size": 816118,
+      "sha256": "0726f06a45f983e554db96f83c9e9a8a76abf8deed18b76dee924ac6dbe071e3",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/tracy_e4ai_01_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/tracy_e4ai_01_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__tracy_e4ai_01a_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "update",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/tracy_e4ai_01a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/tracy_e4ai_01a_250430.pdf",
+      "status": "cached",
+      "size": 555866,
+      "sha256": "2e4140dcf9a851763a4a5bb86cdab39b17dc28e59ca8f46f41f2bf096a6e7949",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/tracy_e4ai_01a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/tracy_e4ai_01a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__josephson_e4ai_01a_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Measured 400 Gb/s per lane channel files",
+      "presentation_date": "30-Apr-2025",
+      "presentation_date_iso": "2025-04-30",
+      "presenters": [
+        "Andrew Josephson",
+        "Brandon Gore",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/josephson_e4ai_01a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/josephson_e4ai_01a_250430.pdf",
+      "status": "cached",
+      "size": 654981,
+      "sha256": "fcf0e1b22d471745156e6fa4438c665e921880b44cfd5ba71ebc241dafd100c3",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/josephson_e4ai_01a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/josephson_e4ai_01a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__shah_e4ai_01a_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Channels for determining 448G performance requirements",
+      "presentation_date": "29-Apr-20205",
+      "presentation_date_iso": "2020-04-29",
+      "presenters": [
+        "Vivek Shah",
+        "Scott Sommers"
+      ],
+      "affiliations": [
+        "Molex"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Vivek Shah",
+          "affiliation": "Molex"
+        },
+        {
+          "presenter": "Scott Sommers",
+          "affiliation": "Molex"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/shah_e4ai_01a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/shah_e4ai_01a_250430.pdf",
+      "status": "cached",
+      "size": 4122751,
+      "sha256": "8afd08195efe07d34bac874b0e63667829ae65b4205290e947c954dcf502f6f7",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/shah_e4ai_01a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/shah_e4ai_01a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__nowell_e4ai_01_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Path to successful and rapid 400G projects in Ethernet networking industry",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "Kent Lusted",
+        "Mark Nowell",
+        "Johnn D'Ambrosia"
+      ],
+      "affiliations": [
+        "Synopsys",
+        "Cisco",
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Mark Nowell",
+          "affiliation": "Cisco"
+        },
+        {
+          "presenter": "Johnn D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/nowell_e4ai_01_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/nowell_e4ai_01_250430.pdf",
+      "status": "cached",
+      "size": 229515,
+      "sha256": "72ca50ead9330d097a304eab35505fda35c0b19353e996c93848c2c9e8bd7179",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/nowell_e4ai_01_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/nowell_e4ai_01_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0430__lusted_e4ai_01a_250430",
+      "page_slug": "25_0430",
+      "page_title": "30 Apr 2025 Electonic Meeting",
+      "page_kind": "meeting",
+      "title": "Initial Thoughts on E4AI PHYs and Interfaces, by Phase",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "Kent Lusted",
+        "Mark Nowell"
+      ],
+      "affiliations": [
+        "Synopsys",
+        "Cisco"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Mark Nowell",
+          "affiliation": "Cisco"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/lusted_e4ai_01a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0430/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0430/index.html",
+      "path": "ieee802_e4ai_cache/25_0430/lusted_e4ai_01a_250430.pdf",
+      "status": "cached",
+      "size": 485171,
+      "sha256": "1277c3839b6b21ef1d048c35b75e7bfade95156b2479295a05afab4a62a4aa16",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/lusted_e4ai_01a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0430/lusted_e4ai_01a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__agenda_e4ai_a_250529",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "29-May-2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/agenda_e4ai_a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/agenda_e4ai_a_250529.pdf",
+      "status": "cached",
+      "size": 466958,
+      "sha256": "a7d9b351b7f12100fa2e6212d75f68193bd2040fa211d4f7bafbfb9f1e5414bd",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/agenda_e4ai_a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/agenda_e4ai_a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__minutes_e4ai_250529_approved",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "18-Jul-2025",
+      "presentation_date_iso": "2025-07-18",
+      "presenters": [
+        "John D'Ambrosia",
+        "Kent Lusted"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei",
+        "Synopsys"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        },
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/minutes_e4ai_250529_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/minutes_e4ai_250529_approved.pdf",
+      "status": "cached",
+      "size": 163660,
+      "sha256": "085c52ca3a46f39f072e6d8651b2da64f16fb32a241e2f3c22dfdb174549bfc6",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/minutes_e4ai_250529_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/minutes_e4ai_250529_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__cirit_e4ai_01a_250529",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "448G/Lane Modulation & FEC",
+      "presentation_date": "06-Jun-2025",
+      "presentation_date_iso": "2025-06-06",
+      "presenters": [
+        "Halil Cirit",
+        "Sanjeev Gupta"
+      ],
+      "affiliations": [
+        "Meta"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Halil Cirit",
+          "affiliation": "Meta"
+        },
+        {
+          "presenter": "Sanjeev Gupta",
+          "affiliation": "Meta"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/cirit_e4ai_01a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/cirit_e4ai_01a_250529.pdf",
+      "status": "cached",
+      "size": 1451986,
+      "sha256": "c890bf98450b2e94837aa4b405e9f56f75129c57b7de1bf44c620154f6577931",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/cirit_e4ai_01a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/cirit_e4ai_01a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__calvin_e4ai_01a_250529",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "High performance OSFP interconnect channel study with advanced equalization at NEA data-rates",
+      "presentation_date": "30-May-2025",
+      "presentation_date_iso": "2025-05-30",
+      "presenters": [
+        "John Calvin",
+        "Hadrien Louchet",
+        "Luis Boluna"
+      ],
+      "affiliations": [
+        "Keysight Technologies"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John Calvin",
+          "affiliation": "Keysight Technologies"
+        },
+        {
+          "presenter": "Hadrien Louchet",
+          "affiliation": "Keysight Technologies"
+        },
+        {
+          "presenter": "Luis Boluna",
+          "affiliation": "Keysight Technologies"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/calvin_e4ai_01a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/calvin_e4ai_01a_250529.pdf",
+      "status": "cached",
+      "size": 572314,
+      "sha256": "33a6d681ba89825959c1bad2df7a2cc0b40b72c2f1a39dad68692961fac6cd38",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/calvin_e4ai_01a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/calvin_e4ai_01a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__graumann_e4ai_01a_250529",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "A Modulation method to improve link margin at 448G",
+      "presentation_date": "29-May-2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "Peter Graumann"
+      ],
+      "affiliations": [
+        "Microchip"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Peter Graumann",
+          "affiliation": "Microchip"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/graumann_e4ai_01a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/graumann_e4ai_01a_250529.pdf",
+      "status": "cached",
+      "size": 456211,
+      "sha256": "f22253716eee1d99ebe421f58df64e1fcd5cd9da6b51395029843c964cdf0e1b",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/graumann_e4ai_01a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/graumann_e4ai_01a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__gore_e4ai_01a_250529",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "400 Gb/s per lane C2C channel files",
+      "presentation_date": "29-May-2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "Brandon Gore",
+        "Andrew Josephson",
+        "Richard Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Richard Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/gore_e4ai_01a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/gore_e4ai_01a_250529.pdf",
+      "status": "cached",
+      "size": 1583875,
+      "sha256": "7a81d73011a98f24f44a337d262563a6ba615e012fc4d19f3dcb610cb13e54ab",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/gore_e4ai_01a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/gore_e4ai_01a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0529__carusone_e4ai_01a_250529",
+      "page_slug": "25_0529",
+      "page_title": "29 May 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "425-448 Gb/s Electrical Feasibility for C2C and C2M Using COM",
+      "presentation_date": "29-May-2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "Behzad Dehlaghi",
+        "Tony Chan Carusone",
+        "Mike Klempa",
+        "Todd Bermensolo"
+      ],
+      "affiliations": [
+        "Alphawave Semi"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Behzad Dehlaghi",
+          "affiliation": "Alphawave Semi"
+        },
+        {
+          "presenter": "Tony Chan Carusone",
+          "affiliation": "Alphawave Semi"
+        },
+        {
+          "presenter": "Mike Klempa",
+          "affiliation": "Alphawave Semi"
+        },
+        {
+          "presenter": "Todd Bermensolo",
+          "affiliation": "Alphawave Semi"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/carusone_e4ai_01a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0529/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0529/index.html",
+      "path": "ieee802_e4ai_cache/25_0529/carusone_e4ai_01a_250529.pdf",
+      "status": "cached",
+      "size": 1161086,
+      "sha256": "af30df092ce68d9869f5a2d570a244faf18c2b98c1e32520a90a8486632b5e3a",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/carusone_e4ai_01a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0529/carusone_e4ai_01a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0624__agenda_e4ai_a_250624",
+      "page_slug": "25_0624",
+      "page_title": "24 Jun 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "24-Jun-2025",
+      "presentation_date_iso": "2025-06-24",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/agenda_e4ai_a_250624.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "path": "ieee802_e4ai_cache/25_0624/agenda_e4ai_a_250624.pdf",
+      "status": "cached",
+      "size": 426500,
+      "sha256": "2b8f10ce18f327c2e31ccbd5dadaac6767e31d6ea469bb2fe95257b251fee8da",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/agenda_e4ai_a_250624.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/agenda_e4ai_a_250624.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0624__minutes_e4ai_250624_approved",
+      "page_slug": "25_0624",
+      "page_title": "24 Jun 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "23-Oct-2025",
+      "presentation_date_iso": "2025-10-23",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/minutes_e4ai_250624_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "path": "ieee802_e4ai_cache/25_0624/minutes_e4ai_250624_approved.pdf",
+      "status": "cached",
+      "size": 202518,
+      "sha256": "efae81236c9de5e27c6bd2e3e7d04ac33791aaf2d5cb35dd7a808dbb2d7f0184",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/minutes_e4ai_250624_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/minutes_e4ai_250624_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0624__lusted_e4ai_01_250624",
+      "page_slug": "25_0624",
+      "page_title": "24 Jun 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "UALink 200G 1.0 Specification Overview: Data Link Layer (DL) and Physical Layer (PL)",
+      "presentation_date": "23-Jun-2025",
+      "presentation_date_iso": "2025-06-23",
+      "presenters": [
+        "Kent Lusted",
+        "Dave Brown"
+      ],
+      "affiliations": [
+        "Synopsys",
+        "AMD"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Dave Brown",
+          "affiliation": "AMD"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/lusted_e4ai_01_250624.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "path": "ieee802_e4ai_cache/25_0624/lusted_e4ai_01_250624.pdf",
+      "status": "cached",
+      "size": 979478,
+      "sha256": "f0d799b2b3d6bc03d1965e53d65b04350cd9deab12e0dda037d7aac33764894a",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/lusted_e4ai_01_250624.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/lusted_e4ai_01_250624.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0624__graumann_e4ai_01a_250624",
+      "page_slug": "25_0624",
+      "page_title": "24 Jun 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "PAMXmY Modulation Proposal for 448G",
+      "presentation_date": "24-Jun-2025",
+      "presentation_date_iso": "2025-06-24",
+      "presenters": [
+        "Peter Graumann"
+      ],
+      "affiliations": [
+        "Microchip"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Peter Graumann",
+          "affiliation": "Microchip"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/graumann_e4ai_01a_250624.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "path": "ieee802_e4ai_cache/25_0624/graumann_e4ai_01a_250624.pdf",
+      "status": "cached",
+      "size": 398226,
+      "sha256": "f0b036f1f264c0e07d20f3787bb0b0740b17cbfc04d6f228066af0ac83e23a7c",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/graumann_e4ai_01a_250624.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/graumann_e4ai_01a_250624.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0624__phadke_e4ai_01_250624",
+      "page_slug": "25_0624",
+      "page_title": "24 Jun 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Physical Considerations for Intrapair Skew Characterization and Measurement",
+      "presentation_date": "23-Jun-2025",
+      "presentation_date_iso": "2025-06-23",
+      "presenters": [
+        "Rohan Phadke",
+        "Jason Chan",
+        "Jim Weaver"
+      ],
+      "affiliations": [
+        "Arista Networks"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Rohan Phadke",
+          "affiliation": "Arista Networks"
+        },
+        {
+          "presenter": "Jason Chan",
+          "affiliation": "Arista Networks"
+        },
+        {
+          "presenter": "Jim Weaver",
+          "affiliation": "Arista Networks"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/phadke_e4ai_01_250624.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "path": "ieee802_e4ai_cache/25_0624/phadke_e4ai_01_250624.pdf",
+      "status": "cached",
+      "size": 468910,
+      "sha256": "6c55fe9a472edee03da59efdeb2a503f9a74462e5b16730435c940c38a3f3497",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/phadke_e4ai_01_250624.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/phadke_e4ai_01_250624.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0624__xu_e4ai_01a_250624",
+      "page_slug": "25_0624",
+      "page_title": "24 Jun 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "400 Gb/s+ Per Lane Transmission with PAM4, 6, 8",
+      "presentation_date": "24-Jun-2025",
+      "presentation_date_iso": "2025-06-24",
+      "presenters": [
+        "Yu Xu",
+        "Fangyi Tang",
+        "Ping Liao"
+      ],
+      "affiliations": [
+        "Huawei Technologies"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Yu Xu",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Fangyi Tang",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Ping Liao",
+          "affiliation": "Huawei Technologies"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/xu_e4ai_01a_250624.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0624/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0624/index.html",
+      "path": "ieee802_e4ai_cache/25_0624/xu_e4ai_01a_250624.pdf",
+      "status": "cached",
+      "size": 927340,
+      "sha256": "3df6e6f6acc38ba6ff30778d2c70a1c55c1cd9f17b9d2f9a804138e9fdc495c0",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/xu_e4ai_01a_250624.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0624/xu_e4ai_01a_250624.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0819__agenda_e4ai_250819",
+      "page_slug": "25_0819",
+      "page_title": "19 Aug 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "19-Aug-2025",
+      "presentation_date_iso": "2025-08-19",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/agenda_e4ai_250819.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "path": "ieee802_e4ai_cache/25_0819/agenda_e4ai_250819.pdf",
+      "status": "cached",
+      "size": 423655,
+      "sha256": "7086214f679194cb5b3aa539af7d90aff63b7184a6ac158009dcdacaf2773c7e",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/agenda_e4ai_250819.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/agenda_e4ai_250819.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0819__minutes_e4ai_250819_approved",
+      "page_slug": "25_0819",
+      "page_title": "19 Aug 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "24-Oct-2025",
+      "presentation_date_iso": "2025-10-24",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/minutes_e4ai_250819_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "path": "ieee802_e4ai_cache/25_0819/minutes_e4ai_250819_approved.pdf",
+      "status": "cached",
+      "size": 173216,
+      "sha256": "d39ac3dff860e6c24d1310a0f2ad2d49b9f6714f0c40c0237e66c56ed0effb1e",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/minutes_e4ai_250819_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/minutes_e4ai_250819_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0819__fan_e4ai_01_250819",
+      "page_slug": "25_0819",
+      "page_title": "19 Aug 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "400 Gb/s + per lane optical parameter discussion",
+      "presentation_date": "18-Aug-2025",
+      "presentation_date_iso": "2025-08-18",
+      "presenters": [
+        "Xiaojie Fan",
+        "Marti Sales-Llopis"
+      ],
+      "affiliations": [
+        "Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Xiaojie Fan",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Marti Sales-Llopis",
+          "affiliation": "Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/fan_e4ai_01_250819.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "path": "ieee802_e4ai_cache/25_0819/fan_e4ai_01_250819.pdf",
+      "status": "cached",
+      "size": 488591,
+      "sha256": "1861b7ac2dde45dd78fc06a568e870f73d7f24f8effc1b48fa9e2a3551f2b613",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/fan_e4ai_01_250819.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/fan_e4ai_01_250819.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0819__graumann_e4ai_01_250819",
+      "page_slug": "25_0819",
+      "page_title": "19 Aug 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "PAMXmY with LDPC Modulation Proposal for 448G",
+      "presentation_date": "18-Aug-2025",
+      "presentation_date_iso": "2025-08-18",
+      "presenters": [
+        "Peter Graumann",
+        "Chandra Varanasi"
+      ],
+      "affiliations": [
+        "Microchip"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Peter Graumann",
+          "affiliation": "Microchip"
+        },
+        {
+          "presenter": "Chandra Varanasi",
+          "affiliation": "Microchip"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/graumann_e4ai_01_250819.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "path": "ieee802_e4ai_cache/25_0819/graumann_e4ai_01_250819.pdf",
+      "status": "cached",
+      "size": 395553,
+      "sha256": "57be06ce2f2c22d6621bf4ef20f0b44e99be54e51a62f67db8a81b63bdc77c9c",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/graumann_e4ai_01_250819.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/graumann_e4ai_01_250819.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0819__phadke_e4ai_01a_250819",
+      "page_slug": "25_0819",
+      "page_title": "19 Aug 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Modifications and Enhancements to EIPS",
+      "presentation_date": "20-Aug-2025",
+      "presentation_date_iso": "2025-08-20",
+      "presenters": [
+        "Rohan Phadke",
+        "Jason Chan",
+        "Jim Weaver"
+      ],
+      "affiliations": [
+        "Arista Networks"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Rohan Phadke",
+          "affiliation": "Arista Networks"
+        },
+        {
+          "presenter": "Jason Chan",
+          "affiliation": "Arista Networks"
+        },
+        {
+          "presenter": "Jim Weaver",
+          "affiliation": "Arista Networks"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/phadke_e4ai_01a_250819.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "path": "ieee802_e4ai_cache/25_0819/phadke_e4ai_01a_250819.pdf",
+      "status": "cached",
+      "size": 1525248,
+      "sha256": "d796b529d3e76be88165bd6aaaadfe1ed3df81f225b95e550500f6ebb96837cb",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/phadke_e4ai_01a_250819.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/phadke_e4ai_01a_250819.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_0819__dambrosia_e4ai_01_250819",
+      "page_slug": "25_0819",
+      "page_title": "19 Aug 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Aug 2025 Progress Update – Moving Towards Multiple CFIs",
+      "presentation_date": "18-Aug-2025",
+      "presentation_date_iso": "2025-08-18",
+      "presenters": [
+        "John D'Ambrosia",
+        "Kent Lusted",
+        "Mark Nowel"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei",
+        "Synopsys",
+        "Cisco"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        },
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Mark Nowel",
+          "affiliation": "Cisco"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/dambrosia_e4ai_01_250819.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_0819/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_0819/index.html",
+      "path": "ieee802_e4ai_cache/25_0819/dambrosia_e4ai_01_250819.pdf",
+      "status": "cached",
+      "size": 1133650,
+      "sha256": "e90bb1cc797241fe7a28a899b83226678a8a55ca31f5d048b4e1672d88472450",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/dambrosia_e4ai_01_250819.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_0819/dambrosia_e4ai_01_250819.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__agenda_e4ai_a_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "23-Oct-2025",
+      "presentation_date_iso": "2025-10-23",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/agenda_e4ai_a_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/agenda_e4ai_a_251023.pdf",
+      "status": "cached",
+      "size": 423943,
+      "sha256": "f22426c805d3af07eec5417917f443b3a07e5832c63b176565b1e1e291b5573f",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/agenda_e4ai_a_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/agenda_e4ai_a_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__minutes_e4ai_251023_approved",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Approved Minutes",
+      "presentation_date": "21-Jan-2026",
+      "presentation_date_iso": "2026-01-21",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/minutes_e4ai_251023_approved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/minutes_e4ai_251023_approved.pdf",
+      "status": "cached",
+      "size": 209802,
+      "sha256": "82ede8288f6d6bc3e7c98de44e8012e3bab430ea12a751d8444c14db7edd458a",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/minutes_e4ai_251023_approved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/minutes_e4ai_251023_approved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__huff_e4ai_01a_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Market Update on AI Networks",
+      "presentation_date": "23-Oct-2025",
+      "presentation_date_iso": "2025-10-23",
+      "presenters": [
+        "Lisa Huff"
+      ],
+      "affiliations": [
+        "Omdia"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Lisa Huff",
+          "affiliation": "Omdia"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/huff_e4ai_01a_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/huff_e4ai_01a_251023.pdf",
+      "status": "cached",
+      "size": 1997593,
+      "sha256": "603ac7010fa649502c840aa8fd69c18a002a7f5fec0053cf1c1c9ed95e8c5ccb",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/huff_e4ai_01a_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/huff_e4ai_01a_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__lusted_e4ai_01a_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Coming Into Focus -- A 400 Gbps/lane Signaling Ethernet Project",
+      "presentation_date": "23-Oct-2025",
+      "presentation_date_iso": "2025-10-23",
+      "presenters": [
+        "Kent Lusted",
+        "Mark Nowell"
+      ],
+      "affiliations": [
+        "Synopsys",
+        "Cisco"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Mark Nowell",
+          "affiliation": "Cisco"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/lusted_e4ai_01a_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/lusted_e4ai_01a_251023.pdf",
+      "status": "cached",
+      "size": 212163,
+      "sha256": "1358f0204263a115bccc38cfe62abd17f376b704cd3477099e14ac711d4d6f1f",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/lusted_e4ai_01a_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/lusted_e4ai_01a_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__mellitz_e4ai_01a_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Refined Test Points for 400 Gb/s CPC AI Use Cases",
+      "presentation_date": "23-Oct-2025",
+      "presentation_date_iso": "2025-10-23",
+      "presenters": [
+        "Richard Mellitz",
+        "Brandon Gore",
+        "Adam Gregory",
+        "Steve Krooswyk"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Richard Mellitz",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Adam Gregory",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Steve Krooswyk",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/mellitz_e4ai_01a_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/mellitz_e4ai_01a_251023.pdf",
+      "status": "cached",
+      "size": 354418,
+      "sha256": "c274404be82f7da11e6df49566e512c7c3e23baddc8286240c201e88526274d3",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/mellitz_e4ai_01a_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/mellitz_e4ai_01a_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__he_e4ai_01_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "A Preliminary Study of Modulation and FEC for 400 Gb/s per Lane NPC Channels",
+      "presentation_date": "22-Oct-2025",
+      "presentation_date_iso": "2025-10-22",
+      "presenters": [
+        "Xiang He",
+        "Shuangxing Dai",
+        "Hal Ren",
+        "Xuebo Wang"
+      ],
+      "affiliations": [
+        "Huawei Technologies"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Xiang He",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Shuangxing Dai",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Hal Ren",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Xuebo Wang",
+          "affiliation": "Huawei Technologies"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/he_e4ai_01_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/he_e4ai_01_251023.pdf",
+      "status": "cached",
+      "size": 463928,
+      "sha256": "51d7aecc053eb03583f3cb2fb2793065c79a901c7b78e063c07570065442a93a",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/he_e4ai_01_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/he_e4ai_01_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__kuschnerov_e4ai_01_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Feasibility study of 1.6T FR4 PAM4 transceivers",
+      "presentation_date": "22-Oct-2025",
+      "presentation_date_iso": "2025-10-22",
+      "presenters": [
+        "Maxim Kuschnerov",
+        "Tom Wettlin",
+        "Qirui Fang",
+        "Xiang Liu"
+      ],
+      "affiliations": [
+        "Huawei Technologies"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Maxim Kuschnerov",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Tom Wettlin",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Qirui Fang",
+          "affiliation": "Huawei Technologies"
+        },
+        {
+          "presenter": "Xiang Liu",
+          "affiliation": "Huawei Technologies"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/kuschnerov_e4ai_01_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/kuschnerov_e4ai_01_251023.pdf",
+      "status": "cached",
+      "size": 1918891,
+      "sha256": "7f77b4ee02c71e083d3fd9c7ab73b8d9ce7524162bcb5c45f70f4770960c969e",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/kuschnerov_e4ai_01_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/kuschnerov_e4ai_01_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "25_1023__graumann_e4ai_01_251023",
+      "page_slug": "25_1023",
+      "page_title": "23 Oct 2025 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "PAMXmY: Options for extending performance",
+      "presentation_date": "22-Oct-2025",
+      "presentation_date_iso": "2025-10-22",
+      "presenters": [
+        "Peter Graumann",
+        "Chandra Varanasi"
+      ],
+      "affiliations": [
+        "Microchip"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Peter Graumann",
+          "affiliation": "Microchip"
+        },
+        {
+          "presenter": "Chandra Varanasi",
+          "affiliation": "Microchip"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/graumann_e4ai_01_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/25_1023/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/25_1023/index.html",
+      "path": "ieee802_e4ai_cache/25_1023/graumann_e4ai_01_251023.pdf",
+      "status": "cached",
+      "size": 479089,
+      "sha256": "1c18d587c26be956ada17e54bb719668c1c41886ad12906f38824d9b5bb94ed4",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/graumann_e4ai_01_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/25_1023/graumann_e4ai_01_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_01__agenda_e4ai_b_2601",
+      "page_slug": "26_01",
+      "page_title": "Jan 2026 Interim Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "21-Jan-2026",
+      "presentation_date_iso": "2026-01-21",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/agenda_e4ai_b_2601.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_01/index.html",
+      "path": "ieee802_e4ai_cache/26_01/agenda_e4ai_b_2601.pdf",
+      "status": "cached",
+      "size": 434796,
+      "sha256": "ead165e81e5af0edf7e67d229d2d54c0d3b4e5c04d5d37d48e60ca66bf7a8efc",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_01/agenda_e4ai_b_2601.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_01/agenda_e4ai_b_2601.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_01__minutes_e4ai_2601_unapproved",
+      "page_slug": "26_01",
+      "page_title": "Jan 2026 Interim Meeting",
+      "page_kind": "meeting",
+      "title": "Unapproved Minutes",
+      "presentation_date": "17-Feb-2026",
+      "presentation_date_iso": "2026-02-17",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/minutes_e4ai_2601_unapproved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_01/index.html",
+      "path": "ieee802_e4ai_cache/26_01/minutes_e4ai_2601_unapproved.pdf",
+      "status": "cached",
+      "size": 160386,
+      "sha256": "16f33df117d5706fbb53030b8cbf09a05b3594bddc4cb72c6c4d75df2c86ac06",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_01/minutes_e4ai_2601_unapproved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_01/minutes_e4ai_2601_unapproved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_01__CFIDraft_e4ai_a_2601",
+      "page_slug": "26_01",
+      "page_title": "Jan 2026 Interim Meeting",
+      "page_kind": "meeting",
+      "title": "DRAFT: 400 Gbps per lane Signaling PHYs and Interfaces: Call for Interest (CFI) Consensus Building",
+      "presentation_date": "20-Jan-2026",
+      "presentation_date_iso": "2026-01-20",
+      "presenters": [
+        "Kent Lusted",
+        "Mark Nowell"
+      ],
+      "affiliations": [
+        "Synopsys",
+        "Cisco"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Mark Nowell",
+          "affiliation": "Cisco"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/CFIDraft_e4ai_a_2601.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_01/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_01/index.html",
+      "path": "ieee802_e4ai_cache/26_01/CFIDraft_e4ai_a_2601.pdf",
+      "status": "cached",
+      "size": 3132235,
+      "sha256": "8272342f0d0878cd793c9a2cfb96cbcdd23c52a73d7bfcd9abedf0536d10e13d",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_01/CFIDraft_e4ai_a_2601.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_01/CFIDraft_e4ai_a_2601.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0219__agenda_e4ai_260219",
+      "page_slug": "26_0219",
+      "page_title": "19 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "18-Feb-2026",
+      "presentation_date_iso": "2026-02-18",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/agenda_e4ai_260219.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0219/index.html",
+      "path": "ieee802_e4ai_cache/26_0219/agenda_e4ai_260219.pdf",
+      "status": "cached",
+      "size": 436139,
+      "sha256": "5f381c3a13ea62e306369eb25c6e9f4d17f19aa363165ad4a286dd0e0a1cda10",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/agenda_e4ai_260219.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/agenda_e4ai_260219.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0219__minutes_e4ai_260219_unapproved",
+      "page_slug": "26_0219",
+      "page_title": "19 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Unapproved Minutes",
+      "presentation_date": "xx-Feb-2026",
+      "presentation_date_iso": "",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/minutes_e4ai_260219_unapproved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0219/index.html",
+      "path": "ieee802_e4ai_cache/26_0219/minutes_e4ai_260219_unapproved.pdf",
+      "status": "cached",
+      "size": 243079,
+      "sha256": "1db14a6c01fd35b1a7294de0ed178610238588a64bfcb118be283ea1c8be1f62",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/minutes_e4ai_260219_unapproved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/minutes_e4ai_260219_unapproved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0219__mi_e4ai_01_260219",
+      "page_slug": "26_0219",
+      "page_title": "19 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Upgrading Data Center for AI to 400G Signaling",
+      "presentation_date": "18-Feb-2026",
+      "presentation_date_iso": "2026-02-18",
+      "presenters": [
+        "Guangcan Mi",
+        "Xiang He"
+      ],
+      "affiliations": [
+        "Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Guangcan Mi",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Xiang He",
+          "affiliation": "Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/mi_e4ai_01_260219.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0219/index.html",
+      "path": "ieee802_e4ai_cache/26_0219/mi_e4ai_01_260219.pdf",
+      "status": "cached",
+      "size": 306209,
+      "sha256": "f384906a4e63e27b51d9effece6bce674408e2060ec59b4e8f58ae6c7e1139e9",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/mi_e4ai_01_260219.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/mi_e4ai_01_260219.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0219__lusted_e4ai_01a_260219",
+      "page_slug": "26_0219",
+      "page_title": "19 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Updated DRAFT: 400 Gbps per lane Signaling PHYs and Interfaces: Call for Interest (CFI) Consensus Building",
+      "presentation_date": "21-Feb-2026",
+      "presentation_date_iso": "2026-02-21",
+      "presenters": [
+        "Kent Lusted",
+        "Mark Nowell"
+      ],
+      "affiliations": [
+        "Synopsys",
+        "Cisco"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Kent Lusted",
+          "affiliation": "Synopsys"
+        },
+        {
+          "presenter": "Mark Nowell",
+          "affiliation": "Cisco"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/lusted_e4ai_01a_260219.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0219/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0219/index.html",
+      "path": "ieee802_e4ai_cache/26_0219/lusted_e4ai_01a_260219.pdf",
+      "status": "cached",
+      "size": 3412593,
+      "sha256": "d2192c7ac1feb7369631b6f89c6644c94f34106c5d1c107ccbc99c42d098338d",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/lusted_e4ai_01a_260219.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0219/lusted_e4ai_01a_260219.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__agenda_e4ai_a_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Agenda and General Information",
+      "presentation_date": "24-Feb-2026",
+      "presentation_date_iso": "2026-02-24",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/agenda_e4ai_a_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/agenda_e4ai_a_260224.pdf",
+      "status": "cached",
+      "size": 445039,
+      "sha256": "31b460c8ddf62d80207dd46addb1bcb6700c8a44da0c111757130a8c0474b372",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/agenda_e4ai_a_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/agenda_e4ai_a_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__minutes_e4ai_260224_unapproved",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Unapproved Minutes",
+      "presentation_date": "02-Mar-2026",
+      "presentation_date_iso": "2026-03-02",
+      "presenters": [
+        "John D'Ambrosia"
+      ],
+      "affiliations": [
+        "Futurewei, U.S. Subsidiary of Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/minutes_e4ai_260224_unapproved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/minutes_e4ai_260224_unapproved.pdf",
+      "status": "cached",
+      "size": 202452,
+      "sha256": "e72476bece39f9b5f9f8bbe48419e9b240226dd7bc07a6c40f6c96712fc83007",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/minutes_e4ai_260224_unapproved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/minutes_e4ai_260224_unapproved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__mi_e4ai_01a_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Specifying the optical channel for Ethernet optical PMDs",
+      "presentation_date": "24-Feb-2026",
+      "presentation_date_iso": "2026-02-24",
+      "presenters": [
+        "Guangcan Mi",
+        "John D'Ambrosia",
+        "David Law",
+        "Vince Ferretti"
+      ],
+      "affiliations": [
+        "Huawei",
+        "Futurewei, U.S. Subsidiary of Huawei",
+        "HPE",
+        "Corning"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Guangcan Mi",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "John D'Ambrosia",
+          "affiliation": "Futurewei, U.S. Subsidiary of Huawei"
+        },
+        {
+          "presenter": "David Law",
+          "affiliation": "HPE"
+        },
+        {
+          "presenter": "Vince Ferretti",
+          "affiliation": "Corning"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/mi_e4ai_01a_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/mi_e4ai_01a_260224.pdf",
+      "status": "cached",
+      "size": 513217,
+      "sha256": "2b971987041d4f84a0584a3406d54f0abe008efd9990b46adba4fe2de97e236b",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/mi_e4ai_01a_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/mi_e4ai_01a_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__castro_e4ai_01_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Scaling AI Networks with Multicore and Hollow-Core Fiber",
+      "presentation_date": "23-Feb-2026",
+      "presentation_date_iso": "2026-02-23",
+      "presenters": [
+        "Jose Castro",
+        "Bulent Kose",
+        "Paul Huang"
+      ],
+      "affiliations": [
+        "Panduit"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Jose Castro",
+          "affiliation": "Panduit"
+        },
+        {
+          "presenter": "Bulent Kose",
+          "affiliation": "Panduit"
+        },
+        {
+          "presenter": "Paul Huang",
+          "affiliation": "Panduit"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/castro_e4ai_01_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/castro_e4ai_01_260224.pdf",
+      "status": "cached",
+      "size": 2588178,
+      "sha256": "9a3dae1a6ca861cfec7e9f22641ace05eed542504e1251eaee97f72651954553",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/castro_e4ai_01_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/castro_e4ai_01_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__ferretti_e4ai_01_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Fiber Overview for datacenter / CDI Links",
+      "presentation_date": "23-Feb-2026",
+      "presentation_date_iso": "2026-02-23",
+      "presenters": [
+        "Duane Robbins",
+        "Vince Feretti"
+      ],
+      "affiliations": [
+        "Corning"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Duane Robbins",
+          "affiliation": "Corning"
+        },
+        {
+          "presenter": "Vince Feretti",
+          "affiliation": "Corning"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/ferretti_e4ai_01_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/ferretti_e4ai_01_260224.pdf",
+      "status": "cached",
+      "size": 1407098,
+      "sha256": "54304e7ed5416b448cd1926f9be4862bea427414cf3a8a85b973aefc24c93adf",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/ferretti_e4ai_01_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/ferretti_e4ai_01_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__sun_e4ai_01_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Fibers for AI Data Centers - 400 Gbps+ per Lane Applications",
+      "presentation_date": "23-Feb-2026",
+      "presentation_date_iso": "2026-02-23",
+      "presenters": [
+        "Yi Sun",
+        "John George"
+      ],
+      "affiliations": [
+        "Lightera"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Yi Sun",
+          "affiliation": "Lightera"
+        },
+        {
+          "presenter": "John George",
+          "affiliation": "Lightera"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/sun_e4ai_01_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/sun_e4ai_01_260224.pdf",
+      "status": "cached",
+      "size": 970536,
+      "sha256": "d4f7209c416dbee9e00a9f6b4c235aaf62a941a0632915bd3aeada3cafb74d2d",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/sun_e4ai_01_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/sun_e4ai_01_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__mi_e4ai_02a_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Using MCF and HCF for 1.6TE transmission over single pair fiber",
+      "presentation_date": "24-Feb-2026",
+      "presentation_date_iso": "2026-02-24",
+      "presenters": [
+        "Guangcan Mi",
+        "Haiyun Xin",
+        "Youxi Lin"
+      ],
+      "affiliations": [
+        "Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Guangcan Mi",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Haiyun Xin",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Youxi Lin",
+          "affiliation": "Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/mi_e4ai_02a_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/mi_e4ai_02a_260224.pdf",
+      "status": "cached",
+      "size": 701280,
+      "sha256": "3aef7e575bdf360a1f64efe09411897a09040ba3c2a9547dbd4c29c3962215d5",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/mi_e4ai_02a_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/mi_e4ai_02a_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__fan_e4ai_01_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Analysis of 448Gbps/lane optical signal transmission based on different types of fiber",
+      "presentation_date": "23-Feb-2026",
+      "presentation_date_iso": "2026-02-23",
+      "presenters": [
+        "Xiaojie Fan",
+        "Ping Liao"
+      ],
+      "affiliations": [
+        "Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Xiaojie Fan",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Ping Liao",
+          "affiliation": "Huawei"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/fan_e4ai_01_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/fan_e4ai_01_260224.pdf",
+      "status": "cached",
+      "size": 570495,
+      "sha256": "ea1b749cf38f4b82494c757bc3eb13bd9bfe3adbde14fdab940af33e91ab0d4c",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/fan_e4ai_01_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/fan_e4ai_01_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "26_0224__castro_e4ai_02_260224",
+      "page_slug": "26_0224",
+      "page_title": "24 Feb 2026 Electronic Meeting",
+      "page_kind": "meeting",
+      "title": "Optical shuffle Architectures for Large AI Networks",
+      "presentation_date": "23-Feb-2026",
+      "presentation_date_iso": "2026-02-23",
+      "presenters": [
+        "Jose Castro"
+      ],
+      "affiliations": [
+        "Panduit"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Jose Castro",
+          "affiliation": "Panduit"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/castro_e4ai_02_260224.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/26_0224/index.html",
+      "path": "ieee802_e4ai_cache/26_0224/castro_e4ai_02_260224.pdf",
+      "status": "cached",
+      "size": 3297620,
+      "sha256": "5b1ec45e9c4d1550e4114edef58c91ae15c67266b0149d29ba31390067e2f49d",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/castro_e4ai_02_260224.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/26_0224/castro_e4ai_02_260224.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__he_e4ai_01_251023",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "21 Oct 2025",
+      "presentation_date_iso": "2025-10-21",
+      "presenters": [
+        "Xiang He",
+        "Shuangxing Dai",
+        "Hao Ren",
+        "Xuebo Wang"
+      ],
+      "affiliations": [
+        "Huawei"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Xiang He",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Shuangxing Dai",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Hao Ren",
+          "affiliation": "Huawei"
+        },
+        {
+          "presenter": "Xuebo Wang",
+          "affiliation": "Huawei"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_1023/he_e4ai_01_251023.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/he_e4ai_01_251023.pdf",
+      "status": "cached",
+      "size": 463928,
+      "sha256": "51d7aecc053eb03583f3cb2fb2793065c79a901c7b78e063c07570065442a93a",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/he_e4ai_01_251023.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/he_e4ai_01_251023.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__gore_e4ai_02a_250529",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "400 Gb/s per lane C2C channel files",
+      "presentation_date": "29 May 2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "Brandon Gore",
+        "Andrew Josephson",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2C/gore_e4ai_02a_250529.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/gore_e4ai_02a_250529.zip",
+      "status": "cached",
+      "size": 39017719,
+      "sha256": "c6baa9c8b5610122169d4a6b897119d73045ffb36d5b846cf9db0e32e78d8050",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/gore_e4ai_02a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/gore_e4ai_02a_250529.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__gore_e4ai_02_250529",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "400 Gb/s per lane C2C channel files",
+      "presentation_date": "29 May 2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "Brandon Gore",
+        "Andrew Josephson",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2C/gore_e4ai_02_250529.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/gore_e4ai_02_250529.zip",
+      "status": "cached",
+      "size": 31321813,
+      "sha256": "b916aa72aa78e8964fa4cc8f04636a2c2db7378b2546f42a8b9902906ef50314",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/gore_e4ai_02_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/gore_e4ai_02_250529.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__gore_e4ai_01a_250529",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "29 May 2025",
+      "presentation_date_iso": "2025-05-29",
+      "presenters": [
+        "Brandon Gore",
+        "Andrew Josephson",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_0529/gore_e4ai_01a_250529.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/gore_e4ai_01a_250529.pdf",
+      "status": "cached",
+      "size": 1583875,
+      "sha256": "7a81d73011a98f24f44a337d262563a6ba615e012fc4d19f3dcb610cb13e54ab",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/gore_e4ai_01a_250529.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/gore_e4ai_01a_250529.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__tracy_efai_02a_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Next Generation IO Enabling 400 Gb/s C2M Channels",
+      "presentation_date": "21 May 2025",
+      "presentation_date_iso": "2025-05-21",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/tracy_efai_02a_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/tracy_efai_02a_250430.zip",
+      "status": "cached",
+      "size": 21246501,
+      "sha256": "25e6d10c039701cf4556ffe514a4de2cbe18217200004965f94a8fea0d5e7cba",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_02a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_02a_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__tracy_e4ai_01a_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "21 May 2025",
+      "presentation_date_iso": "2025-05-21",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_0430/tracy_e4ai_01a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/tracy_e4ai_01a_250430.pdf",
+      "status": "cached",
+      "size": 555866,
+      "sha256": "2e4140dcf9a851763a4a5bb86cdab39b17dc28e59ca8f46f41f2bf096a6e7949",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_e4ai_01a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_e4ai_01a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__tracy_efai_02_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Next Generation IO Enabling 400 Gb/s C2M Channels",
+      "presentation_date": "02 May 2025",
+      "presentation_date_iso": "2025-05-02",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/tracy_efai_02_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/tracy_efai_02_250430.zip",
+      "status": "cached",
+      "size": 12616330,
+      "sha256": "d55c314ca5ded30893a15b2264e787ff0f53c2861ebdaaddee56bbaa7d4a010e",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_02_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_02_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__tracy_e4ai_01_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "02 May 2025",
+      "presentation_date_iso": "2025-05-02",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_0430/tracy_e4ai_01_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/tracy_e4ai_01_250430.pdf",
+      "status": "cached",
+      "size": 816118,
+      "sha256": "0726f06a45f983e554db96f83c9e9a8a76abf8deed18b76dee924ac6dbe071e3",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_e4ai_01_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_e4ai_01_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__shah_e4ai_02_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Channels for determining 448G performance requirements",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "Vivek Shah",
+        "Scott Sommers"
+      ],
+      "affiliations": [
+        "Molex"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Vivek Shah",
+          "affiliation": "Molex"
+        },
+        {
+          "presenter": "Scott Sommers",
+          "affiliation": "Molex"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/shah_e4ai_02_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "",
+      "status": "external-only",
+      "size": 109370270,
+      "sha256": "d9f2f938dab2b91c2ce50749159f62d7a283297c3dc4abb803354d866943ec10",
+      "note": " Cached locally but not committed to the deployed repo because the file is over GitHub's 100 MB limit; use the IEEE source URL.",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/shah_e4ai_02_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/shah_e4ai_02_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__shah_e4ai_01a_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "29-Apr-2025",
+      "presentation_date_iso": "2025-04-29",
+      "presenters": [
+        "Vivek Shah",
+        "Scott Sommers"
+      ],
+      "affiliations": [
+        "Molex"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Vivek Shah",
+          "affiliation": "Molex"
+        },
+        {
+          "presenter": "Scott Sommers",
+          "affiliation": "Molex"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_0430/shah_e4ai_01a_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/shah_e4ai_01a_250430.pdf",
+      "status": "cached",
+      "size": 4122751,
+      "sha256": "8afd08195efe07d34bac874b0e63667829ae65b4205290e947c954dcf502f6f7",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/shah_e4ai_01a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/shah_e4ai_01a_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__josephson_e4ai_02_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "EVB Measured Insertion Loss",
+      "presentation_date": "23-Apr-2025",
+      "presentation_date_iso": "2025-04-23",
+      "presenters": [
+        "Andrew Josephson",
+        "Brandon Gore",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/josephson_e4ai_02_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/josephson_e4ai_02_250430.zip",
+      "status": "cached",
+      "size": 6493057,
+      "sha256": "c0cecf1b398d0f78ad87e4ad78cceb754aca92ea39c783b93a707a65bbdf11d3",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/josephson_e4ai_02_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/josephson_e4ai_02_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__josephson_e4ai_03_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "ISI Loss Channel Emulator Measurements",
+      "presentation_date": "23-Apr-2025",
+      "presentation_date_iso": "2025-04-23",
+      "presenters": [
+        "Andrew Josephson",
+        "Brandon Gore",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/josephson_e4ai_03_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/josephson_e4ai_03_250430.zip",
+      "status": "cached",
+      "size": 19472143,
+      "sha256": "cc32bfd603f61fb8899dff6fd01a5aa86878f7392a09e16eab2ae56d49f3bb1b",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/josephson_e4ai_03_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/josephson_e4ai_03_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__josephson_e4ai_01_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "23-Apr-2025",
+      "presentation_date_iso": "2025-04-23",
+      "presenters": [
+        "Andrew Josephson",
+        "Brandon Gore",
+        "Rich Mellitz"
+      ],
+      "affiliations": [
+        "Samtec"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Andrew Josephson",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Brandon Gore",
+          "affiliation": "Samtec"
+        },
+        {
+          "presenter": "Rich Mellitz",
+          "affiliation": "Samtec"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_0430/josephson_e4ai_01_250430.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/josephson_e4ai_01_250430.pdf",
+      "status": "cached",
+      "size": 665299,
+      "sha256": "3f68fd286296f2bdf3aab03af0ae537ae791e2fee2aa466fc4bd679d24df53c9",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/josephson_e4ai_01_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/josephson_e4ai_01_250430.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__Kocsis_E4AI_2503_C2M_CH_A_25mmPKG_400mmCPC",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Channel A",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Sam Kocsis"
+      ],
+      "affiliations": [
+        "Amphenol"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Sam Kocsis",
+          "affiliation": "Amphenol"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/Kocsis_E4AI_2503_C2M_CH_A_25mmPKG_400mmCPC.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/Kocsis_E4AI_2503_C2M_CH_A_25mmPKG_400mmCPC.zip",
+      "status": "cached",
+      "size": 3703443,
+      "sha256": "53d122be6bf36ddf17a73bd284d02654167174f8df764a5d9b1588ffefb725e7",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/Kocsis_E4AI_2503_C2M_CH_A_25mmPKG_400mmCPC.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/Kocsis_E4AI_2503_C2M_CH_A_25mmPKG_400mmCPC.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__Kocsis_E4AI_2503_C2M_CH_B_25mmPKG_400mmCPC",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Channel B",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Sam Kocsis"
+      ],
+      "affiliations": [
+        "Amphenol"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Sam Kocsis",
+          "affiliation": "Amphenol"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/Kocsis_E4AI_2503_C2M_CH_B_25mmPKG_400mmCPC.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/Kocsis_E4AI_2503_C2M_CH_B_25mmPKG_400mmCPC.zip",
+      "status": "cached",
+      "size": 3710316,
+      "sha256": "7fc969f215f15ddb3ac7cad0562e7a600fd0c0362ef3ae357a2590777a984c2b",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/Kocsis_E4AI_2503_C2M_CH_B_25mmPKG_400mmCPC.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/Kocsis_E4AI_2503_C2M_CH_B_25mmPKG_400mmCPC.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__Kocsis_E4AI_2503_C2M_CH_C_25mmPKG_400mmCPC",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Channel C",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Sam Kocsis"
+      ],
+      "affiliations": [
+        "Amphenol"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Sam Kocsis",
+          "affiliation": "Amphenol"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/C2M/Kocsis_E4AI_2503_C2M_CH_C_25mmPKG_400mmCPC.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/Kocsis_E4AI_2503_C2M_CH_C_25mmPKG_400mmCPC.zip",
+      "status": "cached",
+      "size": 4539331,
+      "sha256": "0289ddf3e792f9ee0d611f925f8a4c2b56f6c0461566098c3a53981a0bbf21ba",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/Kocsis_E4AI_2503_C2M_CH_C_25mmPKG_400mmCPC.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/Kocsis_E4AI_2503_C2M_CH_C_25mmPKG_400mmCPC.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__kocsis_e4ai_01_250327",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "26-Mar-2025",
+      "presentation_date_iso": "2025-03-26",
+      "presenters": [
+        "Sam Kocsis"
+      ],
+      "affiliations": [
+        "Amphenol"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Sam Kocsis",
+          "affiliation": "Amphenol"
+        }
+      ],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/25_0327/kocsis_e4ai_01_250327.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/kocsis_e4ai_01_250327.pdf",
+      "status": "cached",
+      "size": 866640,
+      "sha256": "3e2aa99d5ae65e919f04be8d1b6bb01437a1fd1323209ab5a9f4890642a85e79",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/kocsis_e4ai_01_250327.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/kocsis_e4ai_01_250327.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__tracy_efai_03a_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Next Generation IO Enabling 400 Gb/s CR Channels",
+      "presentation_date": "21 May 2025",
+      "presentation_date_iso": "2025-05-21",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/CR/tracy_efai_03a_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/tracy_efai_03a_250430.zip",
+      "status": "cached",
+      "size": 20952120,
+      "sha256": "bfed01046065281a9cacfc658ae78136c1bf587cd42f7399fe21347c6854ff91",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_03a_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_03a_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__tracy_efai_03_250430",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Next Generation IO Enabling 400 Gb/s CR Channels",
+      "presentation_date": "02 May 2025",
+      "presentation_date_iso": "2025-05-02",
+      "presenters": [
+        "Nathan Tracy",
+        "Megha Shanbhag",
+        "Howard Heck"
+      ],
+      "affiliations": [
+        "TE Connectivity"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "Nathan Tracy",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Megha Shanbhag",
+          "affiliation": "TE Connectivity"
+        },
+        {
+          "presenter": "Howard Heck",
+          "affiliation": "TE Connectivity"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/CR/tracy_efai_03_250430.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/tracy_efai_03_250430.zip",
+      "status": "cached",
+      "size": 12653715,
+      "sha256": "082d872f458dc29e975c88d580aa2b565d9d4e9b4462b7874b476d29381fd5f3",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_03_250430.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/tracy_efai_03_250430.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__calvin_e4ai_02_250514",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "AI Package model contribution for GZ41 and GL102 build-up films on substrate",
+      "presentation_date": "20 May 2025",
+      "presentation_date_iso": "2025-05-20",
+      "presenters": [
+        "John Calvin"
+      ],
+      "affiliations": [
+        "Keysight"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John Calvin",
+          "affiliation": "Keysight"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/Package/calvin_e4ai_02_250514.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/calvin_e4ai_02_250514.zip",
+      "status": "cached",
+      "size": 2096288,
+      "sha256": "91cff102a12b9678693fd0770e9558d0e9580036612420cf23011695b8198efd",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/calvin_e4ai_02_250514.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/calvin_e4ai_02_250514.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__calvin_e4ai_01_250514",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "20 May 2025",
+      "presentation_date_iso": "2025-05-20",
+      "presenters": [
+        "John Calvin"
+      ],
+      "affiliations": [
+        "Keysight"
+      ],
+      "presenter_affiliations": [
+        {
+          "presenter": "John Calvin",
+          "affiliation": "Keysight"
+        }
+      ],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/Package/calvin_e4ai_01_250514.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/calvin_e4ai_01_250514.pdf",
+      "status": "cached",
+      "size": 1354868,
+      "sha256": "2da266750fe854157fe2d421c1299f3dc84855133fbb6e2b45a43476fc369737",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/calvin_e4ai_01_250514.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/calvin_e4ai_01_250514.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__sekel_3dj_02_2503",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Data Submitted to IEEE P802.3dj, Released for Use for E4AI Analysis",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/3/dj/public/tools/MTF/sekel_3dj_02_2503.zip",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/sekel_3dj_02_2503.zip",
+      "status": "cached",
+      "size": 92864721,
+      "sha256": "12f14632a51cd05086cf1dea52569d4a1f48ae90e6047cb8fef2cab6ab7578de",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/sekel_3dj_02_2503.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/sekel_3dj_02_2503.txt",
+      "extraction_method": "zip-listing",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "channel__sekel_3dj_01_2503",
+      "page_slug": "channel",
+      "page_title": "\"E4AI\" Channel Data",
+      "page_kind": "meeting",
+      "title": "Supporting Presentation",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/3/dj/public/25_03/sekel_3dj_01_2503.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/channel/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/channel/index.html",
+      "path": "ieee802_e4ai_cache/channel/sekel_3dj_01_2503.pdf",
+      "status": "cached",
+      "size": 272472,
+      "sha256": "f931daf7ded129122b57e02abd1e210f007f99b770b71b6d35ae03bcbbdda278",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/sekel_3dj_01_2503.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/channel/sekel_3dj_01_2503.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "public_index__minutes_e4ai_260423_unapproved",
+      "page_slug": "public_index",
+      "page_title": "E4AI public index",
+      "page_kind": "index",
+      "title": "Unapproved Minutes",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://ieee802.org/3/ad_hoc/E4AI/public/26_0423/minutes_e4ai_260423_unapproved.pdf",
+      "source_parent_url": "https://ieee802.org/3/ad_hoc/E4AI/public/index.html",
+      "source_parent_path": "ieee802_e4ai_cache/public_index/index.html",
+      "path": "ieee802_e4ai_cache/public_index/minutes_e4ai_260423_unapproved.pdf",
+      "status": "downloaded",
+      "size": 121471,
+      "sha256": "ab509f98a90f6c39bd6c6d8df717fe5fd08f6061079b76abc6d4f0a024082466",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/public_index/minutes_e4ai_260423_unapproved.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/public_index/minutes_e4ai_260423_unapproved.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "workshop-agenda-2026-04-23__admin-prePAR-intro-0326-v01",
+      "page_slug": "workshop-agenda-2026-04-23",
+      "page_title": "23 Apr 2026 Electronic Meeting",
+      "page_kind": "workshop",
+      "title": "link",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/1/files/public/templates/admin-prePAR-intro-0326-v01.pdf",
+      "source_parent_url": "https://1.ieee802.org/workshop-agenda-2026-04-23/",
+      "source_parent_path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/index.html",
+      "path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/admin-prePAR-intro-0326-v01.pdf",
+      "status": "downloaded",
+      "size": 1381017,
+      "sha256": "a94a2a204ac654636bbcfc09a10cd4320b47604475401e00d3740a58ed2abbea",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/admin-prePAR-intro-0326-v01.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/admin-prePAR-intro-0326-v01.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "workshop-agenda-2026-04-23__dambrosia_e4ai_260423",
+      "page_slug": "workshop-agenda-2026-04-23",
+      "page_title": "23 Apr 2026 Electronic Meeting",
+      "page_kind": "workshop",
+      "title": "Introduction to IEEE 802.3 NEA “Ethernet for AI” Assessment",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0423/dambrosia_e4ai_260423.pdf",
+      "source_parent_url": "https://1.ieee802.org/workshop-agenda-2026-04-23/",
+      "source_parent_path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/index.html",
+      "path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/dambrosia_e4ai_260423.pdf",
+      "status": "downloaded",
+      "size": 212372,
+      "sha256": "c52f14ab33485c148504dfff5d140e620806374f0e62addd6a90b4ee857fbf82",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/dambrosia_e4ai_260423.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/dambrosia_e4ai_260423.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "workshop-agenda-2026-04-23__15-26-0182-00-0mag-802-15-4-and-6lowpan-frame-header-compression",
+      "page_slug": "workshop-agenda-2026-04-23",
+      "page_title": "23 Apr 2026 Electronic Meeting",
+      "page_kind": "workshop",
+      "title": "802.15.4 and 6lowpan frame header compression",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://mentor.ieee.org/802.15/dcn/26/15-26-0182-00-0mag-802-15-4-and-6lowpan-frame-header-compression.pptx",
+      "source_parent_url": "https://1.ieee802.org/workshop-agenda-2026-04-23/",
+      "source_parent_path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/index.html",
+      "path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/15-26-0182-00-0mag-802-15-4-and-6lowpan-frame-header-compression.pptx",
+      "status": "downloaded",
+      "size": 111356,
+      "sha256": "36b0dd47a254f4b25c7ba17d4e26abf968f5b5393875d6c833a9f13a9cbfb96f",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/15-26-0182-00-0mag-802-15-4-and-6lowpan-frame-header-compression.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/15-26-0182-00-0mag-802-15-4-and-6lowpan-frame-header-compression.txt",
+      "extraction_method": "pptx-xml",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    },
+    {
+      "doc_id": "workshop-agenda-2026-04-23__liaision-ESUN-OverviewIEEEworkshop-0426",
+      "page_slug": "workshop-agenda-2026-04-23",
+      "page_title": "23 Apr 2026 Electronic Meeting",
+      "page_kind": "workshop",
+      "title": "ESUN 1.0 Overview",
+      "presentation_date": "",
+      "presentation_date_iso": "",
+      "presenters": [],
+      "affiliations": [],
+      "presenter_affiliations": [],
+      "url": "https://www.ieee802.org/1/files/public/docs2026/liaision-ESUN-OverviewIEEEworkshop-0426.pdf",
+      "source_parent_url": "https://1.ieee802.org/workshop-agenda-2026-04-23/",
+      "source_parent_path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/index.html",
+      "path": "ieee802_e4ai_cache/workshop-agenda-2026-04-23/liaision-ESUN-OverviewIEEEworkshop-0426.pdf",
+      "status": "downloaded",
+      "size": 1220592,
+      "sha256": "e1e10408ad08908d1d1481df327b58deb95260039662c31c3576e6d928ec3cae",
+      "note": "",
+      "markdown_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/liaision-ESUN-OverviewIEEEworkshop-0426.md",
+      "text_path": "ieee802_3dj_browser/extracted_text/e4ai/workshop-agenda-2026-04-23/liaision-ESUN-OverviewIEEEworkshop-0426.txt",
+      "extraction_method": "pymupdf",
+      "extraction_status": "ok",
+      "extraction_error": ""
+    }
+  ],
+  "tool_info": {
+    "python": "3.12.11 (main, Jun 26 2025, 21:44:36) [Clang 20.1.4 ]",
+    "pymupdf_available": true,
+    "pptx_method": "stdlib zip/xml",
+    "zip_method": "stdlib zipfile central directory listing"
+  }
+}
