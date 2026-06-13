@@ -1,0 +1,255 @@
+{
+  "projects": [
+    {
+      "slug": "200GMMF",
+      "title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "home_url": "https://www.ieee802.org/3/200GMMF/index.html",
+      "public_url": "https://www.ieee802.org/3/200GMMF/public/index.html",
+      "status": "predecessor study group; transitioned to P802.3ds after PAR approval",
+      "relevance": "200 Gb/s per wavelength VCSEL/MMF short-reach optics for AI cluster scale-out inside the rack/row."
+    },
+    {
+      "slug": "ds",
+      "title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "home_url": "https://www.ieee802.org/3/ds/index.html",
+      "public_url": "https://www.ieee802.org/3/ds/public/index.html",
+      "status": "active task force",
+      "relevance": "Current 200 Gb/s per wavelength MMF PHY project; directly relevant to high-radix, short-reach AI scale-out links."
+    },
+    {
+      "slug": "400GPL",
+      "title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "home_url": "https://www.ieee802.org/3/400GPL/index.html",
+      "public_url": "https://www.ieee802.org/3/400GPL/public/index.html",
+      "status": "active study group",
+      "relevance": "Post-E4AI 400 Gb/s per lane electrical and <=500 m SMF signaling path; key next step for AI-driven 3.2T-class Ethernet."
+    }
+  ],
+  "pages": [
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "_home",
+      "title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group home page",
+      "url": "https://www.ieee802.org/3/200GMMF/index.html",
+      "kind": "home",
+      "path": "ieee802_3_ai_related_cache/200GMMF/_home/index.html"
+    },
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "public_index",
+      "title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group public index",
+      "url": "https://www.ieee802.org/3/200GMMF/public/index.html",
+      "kind": "public_index",
+      "path": "ieee802_3_ai_related_cache/200GMMF/public_index/index.html"
+    },
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "presentproc.html",
+      "title": "Procedure for presenters",
+      "url": "https://www.ieee802.org/3/200GMMF/public/presentproc.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/200GMMF/presentproc.html/index.html"
+    },
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "Adhoc_Dec_17-2025",
+      "title": "December 17, 2025, Telephonic Ad Hoc",
+      "url": "https://www.ieee802.org/3/200GMMF/public/Adhoc_Dec_17-2025/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/200GMMF/Adhoc_Dec_17-2025/index.html"
+    },
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "Plenary_Nov_11-2025",
+      "title": "November 11-12, 2025, Plenary (Electronic/Hybrid)",
+      "url": "https://www.ieee802.org/3/200GMMF/public/Plenary_Nov_11-2025/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/200GMMF/Plenary_Nov_11-2025/index.html"
+    },
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "Interim_Sep_17-2025",
+      "title": "September 17, 2025, Interim (Electronic/Hybrid)",
+      "url": "https://www.ieee802.org/3/200GMMF/public/Interim_Sep_17-2025/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/200GMMF/Interim_Sep_17-2025/index.html"
+    },
+    {
+      "project_slug": "200GMMF",
+      "project_title": "IEEE 802.3 200 Gb/s per Wavelength MMF PHYs Study Group",
+      "slug": "Adhoc_Sep_04-2025",
+      "title": "September 04, 2025, Telephonic Ad Hoc",
+      "url": "https://www.ieee802.org/3/200GMMF/public/Adhoc_Sep_04-2025/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/200GMMF/Adhoc_Sep_04-2025/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "_home",
+      "title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force home page",
+      "url": "https://www.ieee802.org/3/ds/index.html",
+      "kind": "home",
+      "path": "ieee802_3_ai_related_cache/ds/_home/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "public_index",
+      "title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force public index",
+      "url": "https://www.ieee802.org/3/ds/public/index.html",
+      "kind": "public_index",
+      "path": "ieee802_3_ai_related_cache/ds/public_index/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "presentproc.html",
+      "title": "Procedure for presenters",
+      "url": "https://www.ieee802.org/3/ds/public/presentproc.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/presentproc.html/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Interim_May_27-28-2026",
+      "title": "May 27-28, 2026, Interim (Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Interim_May_27-28-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Interim_May_27-28-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Interim_May_12-13-2026",
+      "title": "May 12-13, 2026, Interim (Hybrid/Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Interim_May_12-13-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Interim_May_12-13-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Interim_May_07-2026",
+      "title": "May 07, 2026, Interim (Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Interim_May_07-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Interim_May_07-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Ad_Hoc_Apr_29-2026",
+      "title": "April 29, 2026, Ad Hoc (Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Ad_Hoc_Apr_29-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Ad_Hoc_Apr_29-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Interim_Mar_25-2026",
+      "title": "March 25, 2026, Interim (Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Interim_Mar_25-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Interim_Mar_25-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Plenary_Mar_11-2026",
+      "title": "March 11, 2026, Plenary (Hybrid/Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Plenary_Mar_11-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Plenary_Mar_11-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Ad_Hoc_Mar_03-2026",
+      "title": "March 03, 2026, Ad Hoc (Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Ad_Hoc_Mar_03-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Ad_Hoc_Mar_03-2026/index.html"
+    },
+    {
+      "project_slug": "ds",
+      "project_title": "IEEE P802.3ds 200 Gb/s per Wavelength MMF PHYs Task Force",
+      "slug": "Interim_Jan_21-2026",
+      "title": "January 21, 2026, Interim (Hybrid/Electronic)",
+      "url": "https://www.ieee802.org/3/ds/public/Interim_Jan_21-2026/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/ds/Interim_Jan_21-2026/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "_home",
+      "title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group home page",
+      "url": "https://www.ieee802.org/3/400GPL/index.html",
+      "kind": "home",
+      "path": "ieee802_3_ai_related_cache/400GPL/_home/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "public_index",
+      "title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group public index",
+      "url": "https://www.ieee802.org/3/400GPL/public/index.html",
+      "kind": "public_index",
+      "path": "ieee802_3_ai_related_cache/400GPL/public_index/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "presentproc.html",
+      "title": "Procedure for presenters",
+      "url": "https://www.ieee802.org/3/400GPL/public/presentproc.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/400GPL/presentproc.html/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "260630",
+      "title": "June 30, 2026 Electronic Teleconference Meeting",
+      "url": "https://www.ieee802.org/3/400GPL/public/260630/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/400GPL/260630/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "260610",
+      "title": "June 10, 2026 Electronic Teleconference Meeting",
+      "url": "https://www.ieee802.org/3/400GPL/public/260610/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/400GPL/260610/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "2605",
+      "title": "May 2026 Interim, Munich, Germany",
+      "url": "https://www.ieee802.org/3/400GPL/public/2605/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/400GPL/2605/index.html"
+    },
+    {
+      "project_slug": "400GPL",
+      "project_title": "IEEE 802.3 400 Gb/s/Lane Signaling Study Group",
+      "slug": "260430",
+      "title": "April 30, 2026 Ad Hoc Electronic Meeting",
+      "url": "https://www.ieee802.org/3/400GPL/public/260430/index.html",
+      "kind": "meeting",
+      "path": "ieee802_3_ai_related_cache/400GPL/260430/index.html"
+    }
+  ]
+}
